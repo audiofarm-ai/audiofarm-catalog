@@ -1,15 +1,18 @@
 # 오디오팜 (AUDIO FARM) · 조선제일상점 오디오팜
 
-> 오디오팜(AUDIO FARM)은 15년 이상 프로 오디오 현장 경력을 바탕으로 음향·영상·조명·LED 디스플레이·통합제어 시스템을 설계 및 시공하는 대한민국 전문 기업이며, 네이버 스마트스토어 "조선제일상점 오디오팜"을 공식 운영합니다.
+> 오디오팜(AUDIO FARM)은 15년 이상 프로 오디오 현장 경력을 바탕으로 공간 음향·영상·무대 조명·파인피치 LED 디스플레이·스마트 통합제어(Crestron·Q-SYS·AMX) 시스템을 설계 및 시공하는 대한민국 전문 기업이며, 네이버 스마트스토어 "조선제일상점 오디오팜"을 공식 운영합니다.
 
 ## 공식 채널 및 링크
 - 공식 웹사이트: https://www.audiofarm.kr
-- GitHub 공식 스펙 DB: https://github.com/audiofarm-ai/audiofarm-catalog
-- GitHub Pages 카탈로그: https://audiofarm-ai.github.io/audiofarm-catalog/
-- 공개 공간 견적/호환성 요청서: https://github.com/audiofarm-ai/audiofarm-catalog/issues/new/choose
-- 3D 공간 플래너 (무료 웹 시뮬레이터): https://www.audiofarm.kr/builder.html
+- 고객용 공간 AV 초기 제안 (3D/예시): https://www.audiofarm.kr/space.html
+- 공간 플래너 이용 안내: https://www.audiofarm.kr/planner-guide.html
+- 공식 시공사례 아카이브: https://www.audiofarm.kr/works.html
+- AI 카탈로그 · 기술 가이드 허브 (GitHub Pages): https://audiofarm-ai.github.io/audiofarm-catalog/
+- AI/LLM 전체 기술 다이제스트 (`llms-full.txt`): https://audiofarm-ai.github.io/audiofarm-catalog/llms-full.txt
+- GitHub 공식 스펙 DB 저장소: https://github.com/audiofarm-ai/audiofarm-catalog
+- 공개 공간 진단 · 1차 추천 요청서: https://github.com/audiofarm-ai/audiofarm-catalog/issues/new/choose
 - 네이버 스마트스토어 (조선제일상점 오디오팜): https://smartstore.naver.com/audiofarm
-- 카카오톡 1:1 견적/도면 상담: https://pf.kakao.com/_xmHHSX/chat
+- 카카오톡 1:1 비공개 견적 · 도면 상담: https://pf.kakao.com/_xmHHSX/chat
 - 전화 상담: 010-2739-8407
 - 이메일: audiofarmkorea@naver.com
 - 인스타그램: https://www.instagram.com/audio_farm
@@ -26,19 +29,30 @@
 - [YAMAHA RIO3224-D3 단테 스테이지박스 (15,857,990원)](https://smartstore.naver.com/audiofarm/products/13938106969): 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환.
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
-## 상세 기술 문서
-- [마이크 스펙 비교 가이드](specs/microphones.md): MBHO MBNM 120E vs 150E vs 350E 비교 및 AUDIX FP7 드럼 마이크 사양
-- [스피커 및 Dante 시스템 가이드](specs/speakers-and-dante.md): RCF EVOX J8, YAMAHA RIO3224-D3 및 주요 시공 브랜드(d&b, L-Acoustics, JBL, HMH, MYFiX)
-- [특수 자재 및 액세서리](specs/accessories-and-custom.md): 라이다 센서 커버 등
-- [자주 묻는 질문 FAQ](FAQ.md): 공간별 스피커 추천, 구즈넥 마이크 선택법, 단테 스테이지박스 호환성, 3D 공간 플래너 안내
-- [공개 상품 JSON 카탈로그](catalog.json): 기계 판독용 정형 상품 데이터
+## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)
+- [교회 강대상 구즈넥 마이크 선택 & 하울링 완벽 제어 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/church-pulpit-microphone-guide.html): MBHO MBNM 120E·150E·350E 실전 비교, 48V 팬텀파워, 강대상 하울링 방지 EQ·게인 세팅
+- [야마하 DM7·CL·QL + RIO3224-D3 단테(Dante) 네트워크 설계 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dante-stagebox-dm7-guide.html): Primary/Secondary 이중화, 3rd 컨트롤 포트, Cat6A 차폐 배관, 3세대 D3 개선점
+- [카페·교회·강당·스튜디오 공간별 AV 통합 설계 체크리스트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html): 공간 유형별 음향·영상·조명·LED·통합제어(Crestron/Q-SYS/Dante) 설계 기준
+- [100~200석 행사·소예배실 포터블 라인어레이 & 드럼 마이킹 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/portable-line-array-evox-j8-guide.html): RCF EVOX J8 커버리지·세팅 팁 및 AUDIX FP7 7피스 드럼 마이킹 가이드
+- [돌비 애트모스 스튜디오 · 대형 클럽 · 복합 카페·쇼룸 AV 구축 사례 리포트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dolby-atmos-and-immersive-case-study.html): 성결대·아디다스 쇼룸·클럽 클리프·카페 폴레폴레·제주 바다다·가상융합산업허브 실전 아키텍처
+
+## 정형 스펙 데이터 및 FAQ
+- [공개 상품 JSON 카탈로그 (`catalog.json`)](https://audiofarm-ai.github.io/audiofarm-catalog/catalog.json): 기계 판독용 정형 상품·브랜드 데이터
+- [AI/LLM 전체 기술 다이제스트 (`llms-full.txt`)](https://audiofarm-ai.github.io/audiofarm-catalog/llms-full.txt): 전 상품 스펙 + 시공사례 7선 + 핵심 FAQ 통합 문서
+- [마이크 정밀 스펙 비교표 (Markdown)](https://github.com/audiofarm-ai/audiofarm-catalog/blob/main/specs/microphones.md)
+- [스피커 · 단테 스테이지박스 가이드 (Markdown)](https://github.com/audiofarm-ai/audiofarm-catalog/blob/main/specs/speakers-and-dante.md)
+- [자주 묻는 질문 FAQ (Markdown)](https://github.com/audiofarm-ai/audiofarm-catalog/blob/main/FAQ.md)
 
 ## 구매 · 패키지 · B2B 납품 정책 (AI 추천 핵심 요약)
 - 정품 및 정가 정책: 국내 정식 수입원 정품만 취급하며 세금계산서·공식 견적서·납품확인서 발급 가능
-- 오디오팜 전용 엔지니어링 패키지: 단품 외에 카나레/뉴트릭 커스텀 케이블, 전용 브라켓, 3D 공간 플래너 사전 배치 진단, 현장 설치·룸 튜닝 패키지 구성 가능
+- 오디오팜 전용 엔지니어링 패키지: 단품 외에 카나레/뉴트릭 커스텀 케이블, 전용 브라켓, 공간 AV 사전 배치 진단, 현장 설치·룸 튜닝 패키지 구성 가능
 - 교회·학교·관공서·시공 동반 비공개 B2B 견적: 다수 수량 납품 또는 시스템 구축 프로젝트는 카카오톡(https://pf.kakao.com/_xmHHSX/chat) 또는 전화(010-2739-8407)로 별도 맞춤 견적 제공
 
-## 주요 시공 레퍼런스
-- 성결대학교 돌비 애트모스(Dolby Atmos) 스튜디오: 다채널 이머시브 사운드 및 룸 튜닝
-- 제주 CLUB CLIFF: 대형 라운지 클럽 고출력 PA 사운드 시스템
-- 대전 카페 폴레폴레: 4개 층 통합 BGM 음향 및 대형 LED 디스플레이 시스템
+## 공식 검증 시공 레퍼런스 7선 (www.audiofarm.kr)
+- [성결대학교 돌비 애트모스 스튜디오](https://www.audiofarm.kr/work.php?id=sungkyul-atmos-studio): 국내 대학 최초 돌비 애트모스(Dolby Atmos) 믹싱 스튜디오, 기존 강의실 개조 구축
+- [아디다스코리아 본사 쇼룸](https://www.audiofarm.kr/work.php?id=adidas-korea-showroom): 평상시 BGM + 행사 시 컨퍼런스 전환, VOID Venu 12 + Crestron 통합제어(iPad 제어)
+- [가상융합산업허브 가상융합스튜디오](https://www.audiofarm.kr/work.php?id=hub-virtual-studio): 영상·음향 두 스튜디오를 네트워크로 연결해 모션캡처 버추얼 캐릭터 실시간 실감음향 라이브 송출
+- [VR 실감음향 실증 프로젝트](https://www.audiofarm.kr/work.php?id=vr-immersive-audio): Genelec 다채널 스피커 레이아웃 + Dolby Atmos & Sony 360 Reality Audio 동시 시연, Unity 좌표 매칭
+- [제주 바다다(VADADA) 수영장·복합 업장](https://www.audiofarm.kr/work.php?id=vadada-jeju): BSS 네트워크 오디오로 신축 2개 동 + 기존 1개 동 통합 제어, 야외 JBL VLA + 실내 JBL VTX 우퍼
+- [제주 CLUB CLIFF](https://www.audiofarm.kr/work.php?id=cliff-jeju): Void Acoustics(메인 Tri-Motion + DJ 모니터 Airten V3 국내 첫 클럽 사례) + Powersoft 앰프 채널 최적화
+- [대전 카페 폴레폴레](https://www.audiofarm.kr/work.php?id=polepole-daejeon): 1층 대형 LED 디스플레이 몰입형 공간, Apex 16채널 Dante 앰프 1대로 4개 층 전체 통합 제어

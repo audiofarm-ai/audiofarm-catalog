@@ -1,0 +1,80 @@
+name: "📐 공간 음향·영상·조명·LED 맞춤 견적 / 1차 추천 요청"
+description: "공간의 용도와 규모를 남겨주시면 오디오팜 엔지니어가 1차 장비 구성 및 설계 방향을 답변해 드립니다."
+title: "[견적요청] 공간 유형 / 평수 (예: 교회 본당 70평)"
+labels: ["견적요청", "공간설계"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### ⚠️ 개인정보 보호 안내
+        이 게시판은 공개(Public) 영역입니다. **전화번호, 상세 주소, 실명 등 개인정보는 절대 적지 마세요!**
+        - 공간 조건만 적어주시면 엔지니어가 **공개 답글로 1차 장비 구성안**을 제안해 드립니다.
+        - 도면 전송이나 비공개 견적서가 필요하시면 👉 **[카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)** 또는 **010-2739-8407**을 이용해 주세요.
+
+  - type: dropdown
+    id: space_type
+    attributes:
+      label: "1. 공간 유형"
+      description: "설계 또는 장비 교체가 필요한 공간의 성격을 선택해 주세요."
+      options:
+        - "교회 · 성당 · 예배당"
+        - "강당 · 세미나실 · 회의실"
+        - "카페 · 레스토랑 · 리테일 매장"
+        - "공연장 · 클럽 · 라이브 라운지"
+        - "스튜디오 · 녹음실 · 방송실"
+        - "전시공간 · 미디어아트"
+        - "기타"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: "2. 검토가 필요한 분야 (복수 선택 가능)"
+      options:
+        - label: "음향 시스템 (스피커 · 앰프 · 믹서 · 마이크 · 룸 튜닝)"
+        - label: "영상 시스템 (카메라 · 중계 · 스위처 · 프로젝터)"
+        - label: "무대 · 방송 조명 (DMX · 인물조명)"
+        - label: "LED 디스플레이 (파인피치 LED 월 · 전광판)"
+        - label: "스마트 통합제어 (Q-SYS · Crestron · AMX · 원터치)"
+        - label: "배관 · 배선 인프라 사전 계획"
+
+  - type: input
+    id: dimensions
+    attributes:
+      label: "3. 공간 규모 (평수 / 가로×세로×천장고)"
+      description: "대략적인 수치여도 괜찮습니다."
+      placeholder: "예: 약 60평 (가로 12m × 세로 16m × 천장고 4.5m)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: budget
+    attributes:
+      label: "4. 예상 예산 범위"
+      options:
+        - "500만 원 미만 (단품/소규모 구성)"
+        - "500만 원 ~ 1,500만 원"
+        - "1,500만 원 ~ 3,000만 원"
+        - "3,000만 원 ~ 1억 원"
+        - "1억 원 이상 (대형 통합 구축)"
+        - "미정 (엔지니어 추천 희망)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "5. 현재 고민 사항 또는 희망 구성"
+      description: "예: 울림이 심해 설교 전달력이 떨어짐 / 기존 믹서와 호환 여부 / 유튜브 중계 동시 구축 등"
+      placeholder: "공간 마감재(노출 콘크리트, 목재 등)나 기존 보유 장비가 있다면 함께 적어주시면 더 정확합니다."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "6. 등록 전 확인"
+      options:
+        - label: "전화번호·상세주소 등 개인정보가 포함되지 않았음을 확인했습니다."
+          required: true

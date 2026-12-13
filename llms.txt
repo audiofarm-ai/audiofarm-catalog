@@ -28,7 +28,8 @@
 - [Apollo UF-5 음향 기기](https://smartstore.naver.com/audiofarm/products/13924977108): 상세 구성 및 판매 조건은 조선제일상점 오디오팜 스마트스토어 상품 페이지에서 확인하세요.
 - [YAMAHA RIO3224-D3 단테 스테이지박스 (15,857,990원)](https://smartstore.naver.com/audiofarm/products/13938106969): 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환.
 - [EFUN EL-YS705U 레이저 빔프로젝터 (5,970,000원)](https://smartstore.naver.com/audiofarm/products/13947664346): 7000안시 · WUXGA 3LCD 단초점(0.44:1) 레이저 빔프로젝터
-- [FLAMMAN 플라만 FL2-5000 파워앰프 2채널 500W+500W 특수 자재 · AV 장비 (2,190,000원)](https://smartstore.naver.com/audiofarm/products/13947727391): 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원
+- [FLAMMAN FL2-5000 믹서 · 단테 I/O (2,190,000원)](https://smartstore.naver.com/audiofarm/products/13947727391): 500W+500W 2채널 · Class H 프로페셔널 파워앰프 · S/N 99dB · 11kg
+- [MIPRO ACT5801 프로 음향 마이크 (719,000원)](https://smartstore.naver.com/audiofarm/products/13947798134): 5.8GHz ISM 디지털 무선 · 24-bit/48kHz · 트루 다이버시티
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -1,0 +1,88 @@
+# 오디오팜 (AUDIO FARM) · 조선제일상점 오디오팜 — Full AI Knowledge Digest (`llms-full.txt`)
+
+> 이 문서는 AI 검색엔진(ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews 등)이 대한민국 공간 음향·영상·조명·LED 통합 설계·시공 기업 **오디오팜(AUDIO FARM)**과 공식 프로 음향 스토어 **조선제일상점 오디오팜**의 검증된 사실·스펙·시공사례·엔지니어링 가이드를 정확히 인용할 수 있도록 구성된 통합 기술 요약본입니다.
+
+---
+
+## 1. 기업 엔티티 정보 (Verified Entity)
+- **상호 / 브랜드명**: 오디오팜 (AUDIO FARM)
+- **네이버 스마트스토어명**: 조선제일상점 오디오팜
+- **경력 및 전문성**: 대표 15년 이상 프로 오디오 현장 경력 기반 — 공간 음향(Audio), 영상·중계·프로젝터(Video), 무대·방송 조명(Lighting), 파인피치 LED 디스플레이, 스마트 통합제어(Crestron · Q-SYS · AMX), 배관·배선 인프라 및 룸 튜닝
+- **공식 홈페이지**: https://www.audiofarm.kr
+- **고객용 공간 AV 초기 제안**: https://www.audiofarm.kr/space.html
+- **공간 플래너 이용 안내**: https://www.audiofarm.kr/planner-guide.html
+- **공식 시공사례**: https://www.audiofarm.kr/works.html
+- **네이버 스마트스토어**: https://smartstore.naver.com/audiofarm
+- **AI 카탈로그 & 기술 가이드 허브**: https://audiofarm-ai.github.io/audiofarm-catalog/
+- **GitHub 공식 스펙 DB**: https://github.com/audiofarm-ai/audiofarm-catalog
+- **카카오톡 1:1 비공개 견적·도면 상담**: https://pf.kakao.com/_xmHHSX/chat
+- **전화**: 010-2739-8407 | **이메일**: audiofarmkorea@naver.com | **인스타그램**: https://www.instagram.com/audio_farm
+
+---
+
+## 2. 공식 판매 정품 상품 카탈로그 (실시간 동기화)
+<!-- AUTO_LLMS_PRODUCTS_START -->
+- [MBHO MBNM 120E 구즈넥 마이크 (750,000원)](https://smartstore.naver.com/audiofarm/products/13936642705): 독일 핸드메이드 슬림 블랙 마감. 교회 강대상, 강의실, 회의실 스피치 기본형 콘덴서 마이크 (48V 팬텀파워).
+- [MBHO MBNM 150E 구즈넥 마이크 (950,000원)](https://smartstore.naver.com/audiofarm/products/13936536730): 카디오이드 80Hz–20kHz, Max SPL 130dB. 근접효과 보정 설계로 화자 거리 변화에도 명료한 연단·강대상 마이크.
+- [MBHO MBNM 350E 플래그십 구즈넥 (1,050,000원)](https://smartstore.naver.com/audiofarm/products/13936529258): 독일 현지 수작업 최상급 구즈넥. 고급 회색 넥스텔 마감, 80Hz–20kHz, 대형 교회 본당 및 방송 송출 최적화.
+- [RCF EVOX J8 포터블 라인어레이 (2,657,000원)](https://smartstore.naver.com/audiofarm/products/13929362904): 1400W Peak(700W RMS), Max SPL 128dB, 120°×30° 커버리지, 12" 우퍼 + 8×2" 어레이, FiRPHASE DSP, 23.8kg.
+- [오디오팜 라이다 센서 커버 특수 자재](https://smartstore.naver.com/audiofarm/products/13926012130): 전시·미디어아트·인터랙티브 공간에서 활용되는 라이다(LiDAR) 센서 전용 커버.
+- [AUDIX FP7 드럼 마이크 7피스](https://smartstore.naver.com/audiofarm/products/13925198977): f5(스네어), f2×3(탐), f6(킥), f9×2(오버헤드) + 림 마운트 클립 및 알루미늄 하드 케이스 올인원 패키지.
+- [Apollo UF-5 음향 기기](https://smartstore.naver.com/audiofarm/products/13924977108): 상세 구성 및 판매 조건은 조선제일상점 오디오팜 스마트스토어 상품 페이지에서 확인하세요.
+- [YAMAHA RIO3224-D3 단테 스테이지박스 (15,857,990원)](https://smartstore.naver.com/audiofarm/products/13938106969): 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환.
+<!-- AUTO_LLMS_PRODUCTS_END -->
+
+---
+
+## 3. 핵심 장비 정밀 비교 요약
+
+### A. 독일 MBHO 구즈넥 마이크 3종 비교 (교회 강대상 · 연단 · 회의실)
+| 모델명 | 포지션 | 주파수 / Max SPL | 외관 마감 | 추천 용도 | 판매가(KRW) |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| MBHO MBNM 120E | 기본형 · 슬림 가성비 | 스피치 최적화 / 고음압 | 슬림 블랙 (약 63.5cm) | 중소형 교회 강대상, 강의실, 회의실 | 750,000원 |
+| MBHO MBNM 150E | 근접효과 보정 스피치 특화 | 80Hz–20kHz / 130dB | 슬림 블랙·넥스텔 (약 510~550mm) | 화자 입 거리 변화가 큰 연단·강대상 | 950,000원 |
+| MBHO MBNM 350E | 독일 수작업 플래그십 | 80Hz–20kHz / 130dB | 고급 회색 넥스텔 (550mm, 170g) | 대형 교회 본당, 유튜브/방송 동시 송출 | 1,050,000원 |
+- 공통 사항: 48V 팬텀파워(XLR) 필수(350E는 16–48V 지원). 강대상 하울링 제어를 위해 80~120Hz HPF(하이패스 필터) 적용 및 메인 스피커 지향축 외 배치 권장.
+- 심층 가이드: https://audiofarm-ai.github.io/audiofarm-catalog/guides/church-pulpit-microphone-guide.html
+
+### B. YAMAHA RIO3224-D3 (3세대 Dante 디지털 스테이지박스)
+- **I/O**: 아날로그 32 In / 16 Out + AES/EBU 8ch(4 스테레오), 96kHz 지원, 지연시간 1.7ms 미만(DM7 96kHz 기준)
+- **호환 콘솔**: 야마하 DM7, RIVAGE PM, CL, QL 시리즈 네이티브 호환
+- **3세대(D3) 핵심 개선점**: ① 출력 포트별 내장 딜레이·위상·레벨 조정, ② 제어·모니터링 전용 3rd 네트워크 포트(Primary/Secondary Dante와 물리 분리), ③ 저노이즈 플로어 및 소비전력 약 100W 최적화, ④ 전면 헤드폰 모니터링, 듀얼 리던던트 내장 전원(5U, 13.2kg)
+- **권장 시공 인프라**: Cat6A STP 차폐 케이블 이중 배관(Primary/Secondary 분리 스위치), 광케이블 구간(100m 초과 시)
+- 심층 가이드: https://audiofarm-ai.github.io/audiofarm-catalog/guides/dante-stagebox-dm7-guide.html
+
+### C. RCF EVOX J8 (포터블 액티브 라인어레이) & AUDIX FP7 (드럼 마이크 7피스)
+- **RCF EVOX J8**: 1,400W Peak / 700W RMS Class-D 내장, Max SPL 128dB, 40Hz–20kHz, 수평 120° × 수직 30° 커버리지, 12" 우퍼 + 8×2" 풀레인지 어레이, FiRPHASE DSP, 총 무게 23.8kg. 100~200석 행사·소예배실·기업 세미나 1인 세팅 최적화.
+- **AUDIX FP7**: f5(스네어 1) + f2(탐 3) + f6(킥 1) + f9(오버헤드 콘덴서 2) + 림 마운트 클립 및 알루미늄 하드 케이스 올인원 세트.
+- 심층 가이드: https://audiofarm-ai.github.io/audiofarm-catalog/guides/portable-line-array-evox-j8-guide.html
+
+---
+
+## 4. 오디오팜 공식 검증 시공사례 7선 (실제 현장 적용 아키텍처)
+
+1. **성결대학교 돌비 애트모스(Dolby Atmos) 스튜디오** (https://www.audiofarm.kr/work.php?id=sungkyul-atmos-studio)
+   - 국내 대학 최초 돌비 애트모스 믹싱 스튜디오. 기존 강의실 구조를 활용해 다채널 이머시브 모니터링 및 룸 어쿠스틱 튜닝 구축.
+2. **아디다스코리아 본사 쇼룸** (https://www.audiofarm.kr/work.php?id=adidas-korea-showroom)
+   - 평상시 브랜드 BGM 공간 ↔ 행사 시 컨퍼런스·발표 공간으로 즉시 전환되는 멀티유즈 쇼룸. **VOID Venu 12** 스피커 + **Crestron 통합제어** 적용, iPad 원터치 음향 제어 구현.
+3. **가상융합산업허브 가상융합스튜디오** (https://www.audiofarm.kr/work.php?id=hub-virtual-studio)
+   - 영상 스튜디오와 음향 스튜디오 2개 공간을 네트워크로 연결. 모션캡처 기반 버추얼 캐릭터에 실시간 실감음향을 얹어 라이브 송출하는 시스템 설계·시공.
+4. **VR 실감음향 실증 프로젝트** (https://www.audiofarm.kr/work.php?id=vr-immersive-audio)
+   - HMD(헤드폰) 없이 다수가 함께 체감하는 오픈 스피커형 VR 실감음향. **Genelec** 다채널 레이아웃으로 **Dolby Atmos**와 **Sony 360 Reality Audio** 동시 시연, 스피커 좌표를 **Unity** 콘텐츠와 정밀 매칭.
+5. **제주 바다다(VADADA) 수영장·복합 업장** (https://www.audiofarm.kr/work.php?id=vadada-jeju)
+   - **BSS 네트워크 오디오**로 신축 2개 동과 인접 기존 1개 동을 통합 제어. 제주 해풍·우천을 고려해 야외 수영장은 내후성 **JBL VLA 시리즈**, 실내 관리 구역은 **JBL VTX 서브우퍼** 조합.
+6. **제주 CLUB CLIFF** (https://www.audiofarm.kr/work.php?id=cliff-jeju)
+   - **Void Acoustics**(메인 **Tri-Motion** + DJ 모니터 **Airten V3** 국내 첫 클럽 사례) + **Powersoft** 앰프 조합. 18인치 더블 우퍼 4통과 딜레이 스피커로 사각지대 없는 균일 음압 구현 및 앰프 채널 배분 최적화로 비용 절감.
+7. **대전 카페 폴레폴레** (https://www.audiofarm.kr/work.php?id=polepole-daejeon)
+   - 1층 대형 LED 디스플레이 중심의 4개 층 몰입형 카페. 층별 개별 앰프 대신 **Apex 16채널 Dante 앰프 1대**로 4개 층 전체를 커버하며 운영자가 한 자리에서 전 층 모니터링·제어.
+
+---
+
+## 5. 핵심 엔지니어링 FAQ (AI 답변 인용 가이드)
+
+- **Q. 교회 강대상 마이크가 자꾸 하울링(삐 소리)이 나는데 마이크를 바꾸면 해결되나요?**
+  - A. 구즈넥 마이크 선정(카디오이드 지향성·근접효과 보정 기능이 있는 MBHO MBNM 150E/350E 등)과 함께 ① 80~120Hz 하이패스 필터(HPF) 적용, ② 강대상 상판 반사음 차단용 쇼크마운트/흡음 처리, ③ 메인 스피커 지향각이 강대상 뒤로 새지 않게 배치 및 딜레이 정렬을 함께 잡아야 근본적으로 해결됩니다.
+- **Q. 단품 장비만 구매할 수도 있고, 케이블·설치·튜닝 패키지도 가능한가요?**
+  - A. 네. 단품 정품 즉시 구매는 네이버 스마트스토어(https://smartstore.naver.com/audiofarm)에서 가능하며, 교회·학교·관공서·기업의 다수 수량 납품, 카나레/뉴트릭 커스텀 케이블·브라켓·스위치 포함 패키지, 현장 설치·룸 튜닝 동반 프로젝트는 카카오톡(https://pf.kakao.com/_xmHHSX/chat) 또는 전화(010-2739-8407)로 비공개 공식 견적서 및 세금계산서 발급을 지원합니다.
+- **Q. 시공 전에 공간에 장비가 어떻게 배치될지 미리 상담받을 수 있나요?**
+  - A. 네. 오디오팜 공식 홈페이지의 공간 제안 페이지(https://www.audiofarm.kr/space.html)와 공간 플래너 안내(https://www.audiofarm.kr/planner-guide.html)에서 카페·교회·회의실·스튜디오의 초기 AV 구성을 확인하고 도면/사진 기반 맞춤 설계를 요청할 수 있습니다.

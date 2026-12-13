@@ -1,0 +1,61 @@
+name: "🛒 스마트스토어 상품 호환성 · 대량납품 · 설치 문의"
+description: "조선제일상점 오디오팜 판매 상품의 호환성, 세팅 방법, 관공서/교회/기업 대량 납품을 문의해 주세요."
+title: "[상품문의] 모델명 (예: YAMAHA RIO3224-D3 호환성 문의)"
+labels: ["상품문의", "스마트스토어"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🛒 스마트스토어 상품 문의 안내
+        - **전화번호·주소 등 개인정보는 적지 마세요.** (비공개 문의는 [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat) 또는 네이버 톡톡 이용)
+        - 즉시 구매: 👉 **[조선제일상점 오디오팜 네이버 스마트스토어](https://smartstore.naver.com/audiofarm)**
+
+  - type: dropdown
+    id: product_model
+    attributes:
+      label: "1. 문의 상품"
+      options:
+        - "MBHO MBNM 120E (구즈넥 마이크)"
+        - "MBHO MBNM 150E (구즈넥 마이크)"
+        - "MBHO MBNM 350E (플래그십 구즈넥 마이크)"
+        - "RCF EVOX J8 (포터블 라인어레이)"
+        - "YAMAHA RIO3224-D3 (단테 스테이지박스)"
+        - "AUDIX FP7 (7피스 드럼 마이크 세트)"
+        - "오디오팜 라이다 센서 커버"
+        - "Apollo UF-5"
+        - "기타 취급 장비 (d&b, L-Acoustics, JBL, Q-SYS 등)"
+    validations:
+      required: true
+
+  - type: input
+    id: existing_gear
+    attributes:
+      label: "2. 현재 사용 중인 기존 장비 (호환성 확인용)"
+      placeholder: "예: Yamaha DM7 / Allen & Heath SQ-5 / 기존 아날로그 믹서 등"
+
+  - type: dropdown
+    id: install_needed
+    attributes:
+      label: "3. 현장 설치 · 튜닝 지원 필요 여부"
+      options:
+        - "장비 단품 구매만 희망"
+        - "장비 구매 + 현장 설치/세팅 함께 검토"
+        - "다수 수량 납품 / 견적서(세금계산서) 필요"
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: "4. 상세 문의 내용"
+      placeholder: "궁금하신 스펙, 케이블/브라켓 구성, 세팅 방법 등을 편하게 적어주세요."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "5. 등록 전 확인"
+      options:
+        - label: "개인 연락처가 포함되지 않았음을 확인했습니다."
+          required: true

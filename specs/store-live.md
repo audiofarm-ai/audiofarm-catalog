@@ -3,16 +3,16 @@
 > 자동 동기화 일자: **2026-12-13** · 총 **8종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
-| 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 공식 구매 링크 |
+| 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **MBHO** | **MBNM 120E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 750,000원 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13936642705) |
-| **MBHO** | **MBNM 150E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 950,000원 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13936536730) |
-| **MBHO** | **MBNM 350E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 1,050,000원 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13936529258) |
-| **RCF** | **EVOX J8** | 스피커 · PA 시스템 | 2,657,000원 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13929362904) |
-| **오디오팜** | **라이다 센서 커버** | 특수 자재 · 음향 액세서리 | 스토어 확인 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13926012130) |
-| **AUDIX** | **FP7** | 프로 음향 마이크 | 스토어 확인 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13925198977) |
-| **Apollo** | **UF-5** | 특수 자재 · 음향 액세서리 | 스토어 확인 | 무료배송 | [구매하기](https://smartstore.naver.com/audiofarm/products/13924977108) |
-| **YAMAHA** | **RIO3224-D3** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,857,990원 | 무료배송 (설치비 별도) | [구매하기](https://smartstore.naver.com/audiofarm/products/13938106969) |
+| **MBHO** | **MBNM 120E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936642705) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MBHO** | **MBNM 150E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936536730) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MBHO** | **MBNM 350E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 1,050,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936529258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **RCF** | **EVOX J8** | 스피커 · PA 시스템 | 2,657,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13929362904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **라이다 센서 커버** | 특수 자재 · 음향 액세서리 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13926012130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **AUDIX** | **FP7** | 프로 음향 마이크 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Apollo** | **UF-5** | 특수 자재 · 음향 액세서리 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **YAMAHA** | **RIO3224-D3** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,857,990원 | 무료배송 (설치비 별도) | [구매](https://smartstore.naver.com/audiofarm/products/13938106969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

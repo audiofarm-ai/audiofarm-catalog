@@ -41,6 +41,7 @@
 | **Apollo** | **UF-5** | 음향 기기 | 상세 구성 및 판매 조건은 조선제일상점 오디오팜 스마트스토어 상품 페이지에서 확인하세요. | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13924977108) |
 | **YAMAHA** | **RIO3224-D3** | 단테 스테이지박스 | 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환. | 15,857,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13938106969) |
 | **EFUN** | **EL-YS705U** | 레이저 빔프로젝터 | 7000안시 · WUXGA 3LCD 단초점(0.44:1) 레이저 빔프로젝터 | 5,970,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947664346) |
+| **FLAMMAN** | **플라만 FL2-5000 파워앰프 2채널 500W+500W** | 특수 자재 · AV 장비 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 2,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947727391) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

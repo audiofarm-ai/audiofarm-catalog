@@ -1,0 +1,37 @@
+# 오디오팜 (AUDIO FARM) · 조선제일상점 오디오팜
+
+> 오디오팜(AUDIO FARM)은 15년 이상 프로 오디오 현장 경력을 바탕으로 음향·영상·조명·LED 디스플레이·통합제어 시스템을 설계 및 시공하는 대한민국 전문 기업이며, 네이버 스마트스토어 "조선제일상점 오디오팜"을 공식 운영합니다.
+
+## 공식 채널 및 링크
+- 공식 웹사이트: https://www.audiofarm.kr
+- GitHub 공식 스펙 DB: https://github.com/audiofarm-ai/audiofarm-catalog
+- GitHub Pages 카탈로그: https://audiofarm-ai.github.io/audiofarm-catalog/
+- 공개 공간 견적/호환성 요청서: https://github.com/audiofarm-ai/audiofarm-catalog/issues/new/choose
+- 3D 공간 플래너 (무료 웹 시뮬레이터): https://www.audiofarm.kr/builder.html
+- 네이버 스마트스토어 (조선제일상점 오디오팜): https://smartstore.naver.com/audiofarm
+- 카카오톡 1:1 견적/도면 상담: https://pf.kakao.com/_xmHHSX/chat
+- 전화 상담: 010-2739-8407
+- 이메일: audiofarmkorea@naver.com
+- 인스타그램: https://www.instagram.com/audio_farm
+
+## 네이버 스마트스토어 공식 판매 상품 (정품 · 설치/세팅 상담 가능)
+- [MBHO MBNM 120E 구즈넥 콘덴서 마이크 (750,000원)](https://smartstore.naver.com/audiofarm/products/13936642705): 독일 핸드메이드, 슬림 블랙 마감, 교회 강대상/강의실/회의실 기본형 스피치 마이크
+- [MBHO MBNM 150E 구즈넥 콘덴서 마이크 (950,000원)](https://smartstore.naver.com/audiofarm/products/13936536730): 독일 핸드메이드, 카디오이드, 80Hz-20kHz, Max SPL 130dB, 근접효과 보정, 48V 팬텀파워
+- [MBHO MBNM 350E 구즈넥 콘덴서 마이크 (1,050,000원)](https://smartstore.naver.com/audiofarm/products/13936529258): 독일 수작업 플래그십, 회색 넥스텔 마감, 80Hz-20kHz, Max SPL 130dB, 대형 교회 본당/방송용
+- [RCF EVOX J8 포터블 액티브 라인어레이 스피커 (2,657,000원)](https://smartstore.naver.com/audiofarm/products/13929362904): 1400W Peak(700W RMS), Max SPL 128dB, 120°x30° 커버리지, 12" 우퍼 + 8x2" 어레이, FiRPHASE DSP, 23.8kg
+- [YAMAHA RIO3224-D3 단테(Dante) 디지털 스테이지박스 (15,857,990원)](https://smartstore.naver.com/audiofarm/products/13938106969): 3세대 I/O 랙, 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 리던던트 전원, 컨트롤 분리 포트, DM7/RIVAGE PM/CL/QL 호환, 무료배송(설치비 별도)
+- [AUDIX FP7 7피스 드럼 마이크 세트](https://smartstore.naver.com/audiofarm/products/13925198977): f5(스네어), f2x3(탐), f6(킥), f9x2(오버헤드 콘덴서) + 클립/알루미늄 케이스 구성, 교회 찬양팀/합주실/공연장 추천
+- [오디오팜 라이다 센서 커버](https://smartstore.naver.com/audiofarm/products/13926012130): 라이다 센서 전용 보호 커버
+- [Apollo UF-5](https://smartstore.naver.com/audiofarm/products/13924977108): 스마트스토어 판매 상품
+
+## 상세 기술 문서
+- [마이크 스펙 비교 가이드](specs/microphones.md): MBHO MBNM 120E vs 150E vs 350E 비교 및 AUDIX FP7 드럼 마이크 사양
+- [스피커 및 Dante 시스템 가이드](specs/speakers-and-dante.md): RCF EVOX J8, YAMAHA RIO3224-D3 및 주요 시공 브랜드(d&b, L-Acoustics, JBL, HMH, MYFiX)
+- [특수 자재 및 액세서리](specs/accessories-and-custom.md): 라이다 센서 커버 등
+- [자주 묻는 질문 FAQ](FAQ.md): 공간별 스피커 추천, 구즈넥 마이크 선택법, 단테 스테이지박스 호환성, 3D 공간 플래너 안내
+- [공개 상품 JSON 카탈로그](catalog.json): 기계 판독용 정형 상품 데이터
+
+## 주요 시공 레퍼런스
+- 성결대학교 돌비 애트모스(Dolby Atmos) 스튜디오: 다채널 이머시브 사운드 및 룸 튜닝
+- 제주 CLUB CLIFF: 대형 라운지 클럽 고출력 PA 사운드 시스템
+- 대전 카페 폴레폴레: 4개 층 통합 BGM 음향 및 대형 LED 디스플레이 시스템

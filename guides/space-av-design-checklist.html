@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>카페 · 교회 · 강당 · 스튜디오 · 쇼룸 공간별 음향·영상·조명·LED 통합 설계 체크리스트 | 오디오팜</title>
+  <meta name="description" content="공간의 용도·천고·잔향·운영 동선에 맞춘 음향·영상·조명·LED·통합제어(Crestron·Q-SYS·Dante·BSS) 설계 기준표. 실제 시공 실패를 막는 15년 현장 엔지니어 체크리스트.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="공간별 음향·영상·조명·LED 통합 설계 체크리스트 | 오디오팜 AUDIO FARM">
+  <meta property="og:description" content="장비 스펙보다 공간의 쓰임이 먼저입니다. 카페·교회·쇼룸·클럽·스튜디오별 실패 없는 AV 설계 기준.">
+  <meta property="og:url" content="https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html#article",
+        "headline": "카페·교회·강당·쇼룸·스튜디오 공간별 음향·영상·조명·LED 통합 설계 체크리스트",
+        "description": "공간 유형별 음향·영상·조명·LED 및 Crestron·Q-SYS·Dante·BSS 통합제어 설계 기준과 인테리어 착공 전 반드시 확인해야 할 배관·전원·음향 체크리스트.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "author": { "@type": "Organization", "@id": "https://www.audiofarm.kr/#organization", "name": "오디오팜 AUDIO FARM", "url": "https://www.audiofarm.kr/" },
+        "publisher": { "@type": "Organization", "@id": "https://www.audiofarm.kr/#organization", "name": "오디오팜 AUDIO FARM", "url": "https://www.audiofarm.kr/" },
+        "mainEntityOfPage": "https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html",
+        "about": ["공간 음향 설계", "카페 음향 시공", "교회 음향 시공", "LED 디스플레이 시공", "Crestron 통합제어", "Dante 통합제어"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "오디오팜 AI 카탈로그", "item": "https://audiofarm-ai.github.io/audiofarm-catalog/" },
+          { "@type": "ListItem", "position": 2, "name": "공간별 AV 통합 설계 체크리스트", "item": "https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "인테리어 공사가 끝나기 전에 음향·영상·LED 설계를 먼저 잡아야 하는 이유는 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "천장 마감 전 스피커 보강재(행잉 포인트), LED 벽체 철골 구조 및 전용 전원 용량, 방송실–무대 간 Cat6A STP 및 스피커 배관 루트를 먼저 반영해야 재시공 비용과 전선 노출을 막을 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "여러 층으로 나뉜 대형 카페나 복합 매장은 어떻게 음향을 제어하는 것이 효율적인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "층마다 앰프를 따로 두면 관리가 복잡해집니다. 대전 카페 폴레폴레 사례처럼 Apex 16채널 Dante 앰프 1대 또는 BSS 네트워크 오디오·Crestron 통합제어를 적용하면 카운터나 iPad 한 곳에서 층별 볼륨·소스 전환·모니터링을 일괄 제어할 수 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#fbfbfd; --card:#ffffff; --text:#1d1d1f; --muted:#6e6e73; --line:#e5e5ea; --orange:#e4900f; --orange-dark:#b86e04; --naver:#03c75a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; background:var(--bg); color:var(--text); line-height:1.72; }
+    .wrap { max-width:920px; margin:0 auto; padding:0 20px; }
+    header { position:sticky; top:0; background:rgba(255,255,255,0.94); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); z-index:20; }
+    .nav { display:flex; align-items:center; justify-content:space-between; height:58px; gap:12px; }
+    .brand { font-weight:800; font-size:16px; color:var(--text); text-decoration:none; display:flex; align-items:center; gap:8px; }
+    .dot { width:9px; height:9px; border-radius:50%; background:var(--orange); }
+    .nav-links { display:flex; gap:14px; font-size:13px; font-weight:600; flex-wrap:wrap; }
+    .nav-links a { color:var(--muted); text-decoration:none; }
+    .nav-links a:hover { color:var(--text); }
+    article { padding:40px 0 60px; }
+    .crumb { font-size:12px; color:var(--muted); margin-bottom:14px; }
+    .crumb a { color:var(--muted); text-decoration:none; }
+    .eyebrow { display:inline-block; font-size:12px; font-weight:700; color:var(--orange-dark); background:#fff6e8; border:1px solid #f0ce9c; padding:4px 12px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-size:clamp(24px, 4.2vw, 36px); line-height:1.25; letter-spacing:-0.03em; margin:0 0 14px; }
+    .lead { font-size:16px; color:var(--muted); margin:0 0 26px; }
+    h2 { font-size:22px; letter-spacing:-0.02em; margin:34px 0 12px; padding-top:8px; border-top:1px solid #f0f0f4; }
+    .table-wrap { overflow-x:auto; margin:16px 0 22px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    table { width:100%; border-collapse:collapse; font-size:14px; min-width:640px; }
+    th, td { padding:12px 14px; text-align:left; border-bottom:1px solid #efeff4; vertical-align:top; }
+    th { background:#f7f7fa; font-weight:700; }
+    tr:last-child td { border-bottom:none; }
+    .check-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin:16px 0 24px; }
+    .check-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+    .check-card strong { display:block; color:var(--orange-dark); margin-bottom:6px; }
+    .check-card p { margin:0; font-size:14px; color:var(--muted); }
+    .cta-box { background:#1d1d1f; color:#fff; border-radius:20px; padding:26px; margin-top:36px; }
+    .cta-box h2 { color:#fff; border:none; margin:0 0 8px; padding:0; }
+    .cta-box p { color:#c7c7cc; margin:0 0 18px; font-size:14px; }
+    .cta-actions { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn { display:inline-flex; align-items:center; padding:11px 18px; border-radius:999px; font-size:14px; font-weight:700; text-decoration:none; }
+    .btn-orange { background:var(--orange); color:#fff; }
+    .btn-light { background:#fff; color:#1d1d1f; }
+    .btn-ghost { background:rgba(255,255,255,0.12); color:#fff; border:1px solid rgba(255,255,255,0.22); }
+    .related { margin-top:28px; padding-top:20px; border-top:1px solid var(--line); font-size:14px; }
+    .related a { color:var(--orange-dark); text-decoration:none; font-weight:600; }
+    footer { border-top:1px solid var(--line); padding:24px 0 40px; font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../index.html"><span class="dot"></span>AUDIO FARM · 기술 가이드</a>
+      <nav class="nav-links">
+        <a href="../index.html">전체 카탈로그</a>
+        <a href="https://www.audiofarm.kr/space.html" target="_blank" rel="noopener">내 공간 AV 제안</a>
+        <a href="https://www.audiofarm.kr/works.html" target="_blank" rel="noopener">시공사례 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <div class="crumb"><a href="../index.html">오디오팜 AI 카탈로그</a> &rsaquo; 공간 AV 통합 설계 가이드</div>
+      <div class="eyebrow">ENGINEERING GUIDE · INTEGRATED AV DESIGN</div>
+      <h1>카페 · 교회 · 강당 · 쇼룸 · 스튜디오 공간별 음향·영상·조명·LED 통합 설계 기준표</h1>
+      <p class="lead">비싼 장비를 따로 사서 붙이는 것보다, <strong>공간의 쓰임·천고·마감재·운영자의 동선</strong>을 먼저 설계하는 것이 예산과 음질을 동시에 지키는 가장 확실한 방법입니다.</p>
+
+      <h2>1. 공간 유형별 핵심 설계 기준 &amp; 검증 레퍼런스</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>공간 유형</th>
+              <th>가장 흔한 실패 원인</th>
+              <th>오디오팜 핵심 설계 기준</th>
+              <th>실제 시공사례</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>교회 · 대강당</strong></td>
+              <td>긴 잔향으로 설교 뭉개짐, 강대상 하울링, 찬양·중계 밸런스 붕괴</td>
+              <td>지향각 제어 메인/딜레이 스피커 + MBHO 구즈넥 + YAMAHA DM7/RIO3224-D3 Dante + 4K PTZ/LED + 원터치 제어</td>
+              <td><a href="church-pulpit-microphone-guide.html">강대상 마이크 가이드</a> · <a href="dante-stagebox-dm7-guide.html">Dante 설계 가이드</a></td>
+            </tr>
+            <tr>
+              <td><strong>대형 카페 · 복합 매장</strong></td>
+              <td>스피커 앞만 시끄럽고 구석은 안 들림, 층별 앰프 분산으로 관리 불가</td>
+              <td>분산 배치 균일 음압 + 다채널 Dante/BSS 네트워크 앰프로 1곳에서 전 층·다개동 통합 제어 + 대형 LED 연동</td>
+              <td><a href="https://www.audiofarm.kr/work.php?id=polepole-daejeon" target="_blank" rel="noopener">대전 카페 폴레폴레</a> · <a href="https://www.audiofarm.kr/work.php?id=vadada-jeju" target="_blank" rel="noopener">제주 바다다</a></td>
+            </tr>
+            <tr>
+              <td><strong>기업 쇼룸 · 컨퍼런스</strong></td>
+              <td>평소 BGM과 행사/발표 모드 전환이 어려워 담당자 없이는 운용 불가</td>
+              <td>고음질 BGM·스피치 겸용 스피커(VOID 등) + Crestron·Q-SYS 기반 <strong>iPad 원터치 모드 전환</strong></td>
+              <td><a href="https://www.audiofarm.kr/work.php?id=adidas-korea-showroom" target="_blank" rel="noopener">아디다스코리아 본사 쇼룸</a></td>
+            </tr>
+            <tr>
+              <td><strong>클럽 · 라운지 · 공연장</strong></td>
+              <td>플로어 사각지대 발생, 과도한 앰프 수량으로 예산·발열 증가</td>
+              <td>고출력 메인·서브·딜레이 음압 균일 설계 + Powersoft 등 고효율 앰프 채널 배분 최적화 + 무대 조명 연동</td>
+              <td><a href="https://www.audiofarm.kr/work.php?id=cliff-jeju" target="_blank" rel="noopener">제주 CLUB CLIFF</a></td>
+            </tr>
+            <tr>
+              <td><strong>스튜디오 · 실감음향</strong></td>
+              <td>건축 잔향·룸모드 미고려, 영상·모션캡처·다채널 오디오 동기화 실패</td>
+              <td>Genelec 다채널 레이아웃 + 룸 어쿠스틱 튜닝 + Dolby Atmos / Sony 360RA / 네트워크 실시간 라이브 연동</td>
+              <td><a href="https://www.audiofarm.kr/work.php?id=sungkyul-atmos-studio" target="_blank" rel="noopener">성결대 돌비 애트모스</a> · <a href="https://www.audiofarm.kr/work.php?id=hub-virtual-studio" target="_blank" rel="noopener">가상융합산업허브</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. 인테리어 착공 전 반드시 확인해야 할 4가지 체크리스트</h2>
+      <div class="check-grid">
+        <div class="check-card">
+          <strong>01. 천장 보강 및 리깅 포인트</strong>
+          <p>스피커·프로젝터·조명 바튼이 걸릴 위치는 천장 석고보드 마감 전에 반드시 슬라브 앵커나 각파이프 보강을 선반영해야 합니다.</p>
+        </div>
+        <div class="check-card">
+          <strong>02. 배관·배선 분리 (강전 vs 약전)</strong>
+          <p>마이크/Dante/영상 신호 배관은 조명 디머·에어컨 전원선과 이격 포설해야 험(Hum) 노이즈와 신호 끊김을 예방할 수 있습니다.</p>
+        </div>
+        <div class="check-card">
+          <strong>03. LED 디스플레이 시야거리 &amp; 전력</strong>
+          <p>파인피치 LED(P1.5/P1.8/P2.5)는 최소 시청 거리에 맞춰 픽셀 피치를 정하고, 전용 분전반 용량과 방열·전면 유지보수 공간을 확보해야 합니다.</p>
+        </div>
+        <div class="check-card">
+          <strong>04. 비전문가도 켜고 끄는 통합제어</strong>
+          <p>최고급 시스템도 조작이 어려우면 방치됩니다. 순차전원 + Crestron/Q-SYS/iPad 프리셋 버튼 하나로 예배·회의·BGM 모드를 전환하도록 설계하세요.</p>
+        </div>
+      </div>
+
+      <div class="cta-box">
+        <h2>내 공간 도면이나 사진으로 초기 AV 구성안 받아보기</h2>
+        <p>정해진 사양이 없어도 괜찮습니다. 공간의 용도, 대략적인 가로·세로·천고, 고민되는 점만 알려주시면 오디오팜 엔지니어가 1차 방향을 함께 잡아드립니다.</p>
+        <div class="cta-actions">
+          <a class="btn btn-orange" href="https://www.audiofarm.kr/space.html" target="_blank" rel="noopener">내 공간 AV 초기 제안 받기 ↗</a>
+          <a class="btn btn-light" href="https://pf.kakao.com/_xmHHSX/chat" target="_blank" rel="noopener">카카오톡 도면 · 사진 상담 ↗</a>
+          <a class="btn btn-ghost" href="dolby-atmos-and-immersive-case-study.html">오디오팜 7대 시공사례 리포트</a>
+        </div>
+      </div>
+
+      <div class="related">
+        <strong>함께 읽으면 좋은 오디오팜 기술 가이드:</strong>
+        <a href="dolby-atmos-and-immersive-case-study.html">성결대·아디다스·클럽 클리프·폴레폴레 시공 리포트</a> ·
+        <a href="church-pulpit-microphone-guide.html">교회 강대상 구즈넥 마이크 가이드</a> ·
+        <a href="dante-stagebox-dm7-guide.html">야마하 RIO3224-D3 단테 설계 가이드</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>오디오팜 AUDIO FARM · 조선제일상점 오디오팜</strong> | 공식 홈페이지: <a href="https://www.audiofarm.kr" style="color:inherit;">www.audiofarm.kr</a> | 전화: 010-2739-8407 | 이메일: audiofarmkorea@naver.com
+    </div>
+  </footer>
+</body>
+</html>

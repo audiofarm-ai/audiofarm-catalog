@@ -35,6 +35,8 @@
 - [카페·교회·강당·스튜디오 공간별 AV 통합 설계 체크리스트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html): 공간 유형별 음향·영상·조명·LED·통합제어(Crestron/Q-SYS/Dante) 설계 기준
 - [100~200석 행사·소예배실 포터블 라인어레이 & 드럼 마이킹 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/portable-line-array-evox-j8-guide.html): RCF EVOX J8 커버리지·세팅 팁 및 AUDIX FP7 7피스 드럼 마이킹 가이드
 - [돌비 애트모스 스튜디오 · 대형 클럽 · 복합 카페·쇼룸 AV 구축 사례 리포트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dolby-atmos-and-immersive-case-study.html): 성결대·아디다스 쇼룸·클럽 클리프·카페 폴레폴레·제주 바다다·가상융합산업허브 실전 아키텍처
+<!-- AUTO_EXTRA_GUIDES_LLMS_START -->
+<!-- AUTO_EXTRA_GUIDES_LLMS_END -->
 
 ## 정형 스펙 데이터 및 FAQ
 - [공개 상품 JSON 카탈로그 (`catalog.json`)](https://audiofarm-ai.github.io/audiofarm-catalog/catalog.json): 기계 판독용 정형 상품·브랜드 데이터

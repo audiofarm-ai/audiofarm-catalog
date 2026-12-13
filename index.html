@@ -6,6 +6,7 @@
   <title>오디오팜 AUDIO FARM · 조선제일상점 공식 장비 스펙 카탈로그 &amp; B2B 납품 견적</title>
   <meta name="description" content="오디오팜(AUDIO FARM) · 조선제일상점 공식 프로 음향 정품 카탈로그(MBHO MBNM 120E/150E/350E, RCF EVOX J8, YAMAHA RIO3224-D3, AUDIX FP7). 공식 정품 구매, 케이블·브라켓·세팅 패키지 구성, 교회·학교·관공서 비공개 B2B 납품 견적 지원.">
   <link rel="canonical" href="https://audiofarm-ai.github.io/audiofarm-catalog/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://audiofarm-ai.github.io/audiofarm-catalog/llms.txt">
   <!-- SEARCH_CONSOLE_VERIFICATION_START -->
   <meta name="google-site-verification" content="aY--4MiJZqTna8h53Xz-IFK7pEkkhnDLXsAo7DiCPx4" />
   <!-- SEARCH_CONSOLE_VERIFICATION_END -->
@@ -19,17 +20,36 @@
     "@graph":  [
                    {
                        "@type":  "Organization",
+                       "@id":  "https://www.audiofarm.kr/#organization",
                        "name":  "오디오팜 AUDIO FARM",
-                       "alternateName":  "조선제일상점 오디오팜",
+                       "alternateName":  [
+                                             "오디오팜",
+                                             "AUDIO FARM",
+                                             "조선제일상점 오디오팜"
+                                         ],
                        "url":  "https://www.audiofarm.kr",
                        "telephone":  "+82-10-2739-8407",
                        "email":  "audiofarmkorea@naver.com",
+                       "areaServed":  {
+                                          "@type":  "Country",
+                                          "name":  "KR"
+                                      },
                        "sameAs":  [
                                       "https://smartstore.naver.com/audiofarm",
+                                      "https://audiofarm-ai.github.io/audiofarm-catalog/",
                                       "https://github.com/audiofarm-ai/audiofarm-catalog",
                                       "https://www.instagram.com/audio_farm",
                                       "https://pf.kakao.com/_xmHHSX/chat"
-                                  ]
+                                  ],
+                       "knowsAbout":  [
+                                          "공간 음향 설계 및 시공",
+                                          "교회·강당 음향 및 구즈넥 마이크 하울링 제어",
+                                          "돌비 애트모스(Dolby Atmos) 스튜디오 구축",
+                                          "Dante 네트워크 오디오 및 스테이지박스",
+                                          "파인피치 LED 디스플레이",
+                                          "Crestron·Q-SYS·AMX·BSS 통합제어",
+                                          "프로 음향 정품 유통"
+                                      ]
                    },
                    {
                        "@type":  "ItemList",
@@ -293,8 +313,10 @@
       <a class="brand" href="https://www.audiofarm.kr"><span class="dot"></span>AUDIO FARM · 조선제일상점</a>
       <nav class="nav-links">
         <a href="#catalog">공식 상품</a>
+        <a href="#guides">기술 가이드</a>
         <a href="#quote">B2B · 패키지 견적</a>
         <a href="llms.txt">llms.txt</a>
+        <a href="llms-full.txt">llms-full.txt</a>
         <a href="catalog.json">catalog.json</a>
         <a href="https://smartstore.naver.com/audiofarm" target="_blank" rel="noopener">스마트스토어 ↗</a>
       </nav>
@@ -309,7 +331,7 @@
       <div class="actions">
         <a class="btn btn-orange" href="https://pf.kakao.com/_xmHHSX/chat" target="_blank" rel="noopener">카카오톡 비공개 납품가 · 패키지 견적 ↗</a>
         <a class="btn btn-naver" href="https://smartstore.naver.com/audiofarm" target="_blank" rel="noopener">네이버 스마트스토어 바로가기 ↗</a>
-        <a class="btn btn-dark" href="https://www.audiofarm.kr/builder.html" target="_blank" rel="noopener">3D 공간 플래너 열기</a>
+        <a class="btn btn-dark" href="https://www.audiofarm.kr/space.html" target="_blank" rel="noopener">내 공간 AV 초기 제안</a>
         <a class="btn btn-light" href="https://www.audiofarm.kr" target="_blank" rel="noopener">공식 홈페이지</a>
       </div>
 
@@ -448,6 +470,67 @@
       </div>
     </section>
 
+    <section class="section" id="guides">
+      <h2>현장 엔지니어 심층 기술 가이드 &amp; 시공 리포트</h2>
+      <p class="section-desc">단순 스펙 나열이 아닌, 15년 현장 시공 경험으로 정리한 장비 선택 기준·하울링 제어·Dante 이중화·실제 7대 시공사례 아키텍처입니다.</p>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <span class="tag">GUIDE 01 · CHURCH &amp; SPEECH</span>
+            <h3>교회 강대상 구즈넥 마이크 선택 &amp; 하울링 제어 가이드</h3>
+            <p>MBHO MBNM 120E·150E·350E 정밀 비교표, 48V 팬텀파워, 강대상 반사음 차단 및 좁은 Q값 EQ 하울링 제어법.</p>
+          </div>
+          <div class="card-foot">
+            <a class="b2b-link" href="guides/church-pulpit-microphone-guide.html">기술 가이드 읽기 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">GUIDE 02 · DANTE NETWORK</span>
+            <h3>야마하 DM7·CL·QL + RIO3224-D3 단테 이중화 설계 가이드</h3>
+            <p>3세대 D3 개선점, Primary/Secondary 물리 분리, 3rd 컨트롤 포트, Cat6A STP 차폐 배관 설계 기준.</p>
+          </div>
+          <div class="card-foot">
+            <a class="b2b-link" href="guides/dante-stagebox-dm7-guide.html">기술 가이드 읽기 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">GUIDE 03 · INTEGRATED AV</span>
+            <h3>카페·교회·강당·쇼룸 공간별 AV 통합 설계 체크리스트</h3>
+            <p>인테리어 착공 전 반드시 챙겨야 할 리깅 보강·배관 분리·LED 전력·Crestron/Q-SYS 원터치 통합제어 기준표.</p>
+          </div>
+          <div class="card-foot">
+            <a class="b2b-link" href="guides/space-av-design-checklist.html">기술 가이드 읽기 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">GUIDE 04 · PORTABLE PA &amp; DRUM</span>
+            <h3>100~200석 포터블 라인어레이(EVOX J8) &amp; 드럼 마이킹(FP7)</h3>
+            <p>RCF EVOX J8 수평 120° 커버리지·1인 세팅 팁과 AUDIX FP7 7피스 드럼 파트별 배치 노하우.</p>
+          </div>
+          <div class="card-foot">
+            <a class="b2b-link" href="guides/portable-line-array-evox-j8-guide.html">기술 가이드 읽기 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">GUIDE 05 · 7 VERIFIED CASE STUDIES</span>
+            <h3>돌비 애트모스 · 클럽 · 쇼룸 · 4층 카페 7대 시공사례 리포트</h3>
+            <p>성결대(Atmos), 아디다스 쇼룸(VOID+Crestron), 클럽 클리프(Tri-Motion), 카페 폴레폴레(Apex 16ch Dante), 제주 바다다(BSS+JBL) 실제 아키텍처.</p>
+          </div>
+          <div class="card-foot">
+            <a class="b2b-link" href="guides/dolby-atmos-and-immersive-case-study.html">시공 리포트 읽기 →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="section" id="quote">
       <div class="quote-box">
         <div>
@@ -475,8 +558,8 @@
             <span>📝 GitHub 공개 공간 진단 · 1차 추천 요청서<small>평수·용도만 남기면 엔지니어 1차 추천안 답변 (개인정보 미기재)</small></span>
             <span>↗</span>
           </a>
-          <a class="q-btn" href="https://www.audiofarm.kr/builder.html" target="_blank" rel="noopener">
-            <span>📐 3D 공간 플래너로 미리 배치해보기<small>DXF 도면 업로드 또는 가로·세로 치수 입력</small></span>
+          <a class="q-btn" href="https://www.audiofarm.kr/space.html" target="_blank" rel="noopener">
+            <span>📐 내 공간 AV 초기 제안 받아보기<small>카페·교회·회의실·스튜디오 용도별 초기 구성 안내</small></span>
             <span>↗</span>
           </a>
         </div>

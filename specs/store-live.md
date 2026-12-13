@@ -8,10 +8,10 @@
 | **MBHO** | **MBNM 120E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936642705) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MBHO** | **MBNM 150E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936536730) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MBHO** | **MBNM 350E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 1,050,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936529258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **RCF** | **EVOX J8** | 스피커 · PA 시스템 | 2,657,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13929362904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **오디오팜** | **라이다 센서 커버** | 특수 자재 · 음향 액세서리 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13926012130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **AUDIX** | **FP7** | 프로 음향 마이크 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Apollo** | **UF-5** | 특수 자재 · 음향 액세서리 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **RCF** | **EVOX J8** | 포터블 라인어레이 | 2,657,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13929362904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **라이다 센서 커버** | 특수 자재 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13926012130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **AUDIX** | **FP7** | 드럼 마이크 7피스 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Apollo** | **UF-5** | 음향 기기 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **RIO3224-D3** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,857,990원 | 무료배송 (설치비 별도) | [구매](https://smartstore.naver.com/audiofarm/products/13938106969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---

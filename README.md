@@ -29,16 +29,18 @@
 
 > 모든 상품은 **[조선제일상점 오디오팜](https://smartstore.naver.com/audiofarm)**에서 바로 구매할 수 있으며, 설치·세팅·호환성 상담을 함께 지원합니다.
 
+<!-- AUTO_CATALOG_TABLE_START -->
 | 브랜드 | 모델명 | 분류 | 핵심 특징 및 추천 용도 | 판매가 (KRW) | 공식 구매처 |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **MBHO** | **MBNM 120E** | 구즈넥 마이크 | 독일 핸드메이드 · 슬림 블랙 마감 · 교회 설교/강의/회의실 기본형 | 750,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936642705) |
-| **MBHO** | **MBNM 150E** | 구즈넥 마이크 | 단일지향성 콘덴서 · 근접효과 보정 · 80Hz–20kHz · Max SPL 130dB | 950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936536730) |
-| **MBHO** | **MBNM 350E** | 구즈넥 마이크 | MBHO 플래그십 · 회색 넥스텔 마감 · 대형 교회 본당/방송급 수음 | 1,050,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936529258) |
-| **RCF** | **EVOX J8** | 포터블 라인어레이 | 1400W Peak(700W RMS) · 128dB · 120°×30° · 12"우퍼+8×2"어레이 · FiRPHASE | 2,657,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13929362904) |
-| **YAMAHA** | **RIO3224-D3** | 단테 스테이지박스 | 3세대 Dante I/O 랙 · 32 In / 16 Analog Out / 8 AES/EBU · 96kHz · DM7/CL/QL 호환 | 15,857,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13938106969) |
-| **AUDIX** | **FP7** | 드럼 마이크 세트 | 7피스 패키지 (f5 스네어, f2×3 탐, f6 킥, f9×2 오버헤드 + 알루미늄 케이스) | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13925198977) |
-| **오디오팜** | **라이다 센서 커버** | 특수 자재/커버 | 오디오팜 제작 라이다 센서 전용 커버 | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13926012130) |
-| **Apollo** | **UF-5** | 음향 기기 | 아폴로 UF-5 | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13924977108) |
+| **MBHO** | **MBNM 120E** | 구즈넥 마이크 | 독일 핸드메이드 슬림 블랙 마감. 교회 강대상, 강의실, 회의실 스피치 기본형 콘덴서 마이크 (48V 팬텀파워). | 750,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936642705) |
+| **MBHO** | **MBNM 150E** | 구즈넥 마이크 | 카디오이드 80Hz–20kHz, Max SPL 130dB. 근접효과 보정 설계로 화자 거리 변화에도 명료한 연단·강대상 마이크. | 950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936536730) |
+| **MBHO** | **MBNM 350E** | 플래그십 구즈넥 | 독일 현지 수작업 최상급 구즈넥. 고급 회색 넥스텔 마감, 80Hz–20kHz, 대형 교회 본당 및 방송 송출 최적화. | 1,050,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936529258) |
+| **RCF** | **EVOX J8** | 포터블 라인어레이 | 1400W Peak(700W RMS), Max SPL 128dB, 120°×30° 커버리지, 12" 우퍼 + 8×2" 어레이, FiRPHASE DSP, 23.8kg. | 2,657,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13929362904) |
+| **오디오팜** | **라이다 센서 커버** | 특수 자재 | 전시·미디어아트·인터랙티브 공간에서 활용되는 라이다(LiDAR) 센서 전용 커버. | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13926012130) |
+| **AUDIX** | **FP7** | 드럼 마이크 7피스 | f5(스네어), f2×3(탐), f6(킥), f9×2(오버헤드) + 림 마운트 클립 및 알루미늄 하드 케이스 올인원 패키지. | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13925198977) |
+| **Apollo** | **UF-5** | 음향 기기 | 상세 구성 및 판매 조건은 조선제일상점 오디오팜 스마트스토어 상품 페이지에서 확인하세요. | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13924977108) |
+| **YAMAHA** | **RIO3224-D3** | 단테 스테이지박스 | 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환. | 15,857,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13938106969) |
+<!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 스펙 비교표는 아래 문서에서 확인하세요:
   * 🎙️ [마이크 정밀 스펙 비교표 (`specs/microphones.md`)](specs/microphones.md)

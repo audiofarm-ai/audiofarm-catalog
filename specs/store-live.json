@@ -1,0 +1,149 @@
+{
+    "brand":  {
+                  "name":  "오디오팜 (AUDIO FARM)",
+                  "storeName":  "조선제일상점 오디오팜",
+                  "website":  "https://www.audiofarm.kr",
+                  "plannerUrl":  "https://www.audiofarm.kr/builder.html",
+                  "smartstoreUrl":  "https://smartstore.naver.com/audiofarm",
+                  "kakaoChatUrl":  "https://pf.kakao.com/_xmHHSX/chat",
+                  "phone":  "010-2739-8407",
+                  "email":  "audiofarmkorea@naver.com"
+              },
+    "updated":  "2026-12-13",
+    "count":  8,
+    "products":  [
+                     {
+                         "brand":  "MBHO",
+                         "model":  "MBNM 120E",
+                         "category":  "디지털/가전 \u003e 음향가전 \u003e 마이크 \u003e 유선마이크",
+                         "origin":  "독일",
+                         "priceKRW":  750000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13936642705",
+                         "tags":  [
+                                      "강의용마이크",
+                                      "안내방송마이크",
+                                      "연설용마이크",
+                                      "단상마이크",
+                                      "회의용마이크"
+                                  ]
+                     },
+                     {
+                         "brand":  "MBHO",
+                         "model":  "MBNM 150E",
+                         "category":  "디지털/가전 \u003e 음향가전 \u003e 마이크 \u003e 유선마이크",
+                         "origin":  "독일",
+                         "priceKRW":  950000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13936536730",
+                         "tags":  [
+                                      "연단마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "연설용마이크",
+                                      "강대상마이크"
+                                  ]
+                     },
+                     {
+                         "brand":  "MBHO",
+                         "model":  "MBNM 350E",
+                         "category":  "디지털/가전 \u003e 음향가전 \u003e 마이크 \u003e 유선마이크",
+                         "origin":  "독일",
+                         "priceKRW":  1050000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13936529258",
+                         "tags":  [
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "설교용마이크",
+                                      "연설용마이크",
+                                      "강대상마이크",
+                                      "단상마이크",
+                                      "연단마이크"
+                                  ]
+                     },
+                     {
+                         "brand":  "RCF",
+                         "model":  "EVOX J8",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2657000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13929362904",
+                         "tags":  [
+                                      "RCF",
+                                      "EVOX J8",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "라이다 센서 커버",
+                         "category":  "특수 자재 · 음향 액세서리",
+                         "origin":  null,
+                         "priceKRW":  null,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13926012130",
+                         "tags":  [
+                                      "오디오팜",
+                                      "라이다 센서 커버",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "AUDIX",
+                         "model":  "FP7",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  null,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13925198977",
+                         "tags":  [
+                                      "AUDIX",
+                                      "FP7",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Apollo",
+                         "model":  "UF-5",
+                         "category":  "특수 자재 · 음향 액세서리",
+                         "origin":  null,
+                         "priceKRW":  null,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13924977108",
+                         "tags":  [
+                                      "Apollo",
+                                      "UF-5",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "YAMAHA",
+                         "model":  "RIO3224-D3",
+                         "category":  "디지털/가전 \u003e 음향가전 \u003e 방송음향기기",
+                         "origin":  null,
+                         "priceKRW":  15857990,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송 (설치비 별도)",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13938106969",
+                         "tags":  [
+                                      "단테스테이지박스",
+                                      "RIO3224D3",
+                                      "디지털스테이지박스",
+                                      "DM7",
+                                      "교회음향",
+                                      "공연장음향",
+                                      "야마하IO랙",
+                                      "오디오팜"
+                                  ]
+                     }
+                 ]
+}

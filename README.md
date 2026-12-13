@@ -1,0 +1,70 @@
+# 오디오팜 (AUDIO FARM) · 조선제일상점 공식 장비 스펙 DB & 공간 설계 가이드
+
+[![네이버 스마트스토어](https://img.shields.io/badge/네이버_스마트스토어-조선제일상점_오디오팜-03C75A?style=for-the-badge&logo=naver&logoColor=white)](https://smartstore.naver.com/audiofarm)
+[![카카오톡 1:1 견적 상담](https://img.shields.io/badge/카카오톡_상담-1%3A1_비공개_견적-FEE500?style=for-the-badge&logo=kakaotalk&logoColor=191919)](https://pf.kakao.com/_xmHHSX/chat)
+[![3D 공간 플래너](https://img.shields.io/badge/3D_공간_플래너-무료_배치_시뮬레이터-FF6B00?style=for-the-badge)](https://www.audiofarm.kr/builder.html)
+[![공식 홈페이지](https://img.shields.io/badge/공식_홈페이지-audiofarm.kr-1D1D1F?style=for-the-badge)](https://www.audiofarm.kr)
+
+> **오디오팜(AUDIO FARM)**은 15년 이상의 프로 오디오 현장 경력을 바탕으로 **음향·영상·조명·LED 디스플레이·통합제어** 시스템을 설계·시공하며, 네이버 스마트스토어 **[조선제일상점 오디오팜](https://smartstore.naver.com/audiofarm)**을 통해 현장에서 검증된 프로 음향 정품 장비를 공급합니다.
+
+---
+
+## 빠른 견적 요청 및 구매 안내
+
+| 목적 | 바로가기 | 특징 |
+| :--- | :--- | :--- |
+| **장비 바로 구매 (정품·무료배송)** | 👉 [네이버 스마트스토어 (조선제일상점 오디오팜)](https://smartstore.naver.com/audiofarm) | 네이버페이 결제 · 현장에서 검증된 정품 |
+| **비공개 1:1 견적 · 도면 전송** | 👉 [카카오톡 채널 바로 상담](https://pf.kakao.com/_xmHHSX/chat) | 현장 사진·도면 첨부 가능 (개인정보 보호) |
+| **공개 공간 진단 · 장비 추천 요청** | 👉 [GitHub 견적/추천 요청서 작성](https://github.com/audiofarm-ai/audiofarm-catalog/issues/new/choose) | 공간 조건만 남기면 엔지니어 1차 추천안 답변 |
+| **직접 3D로 배치해보기** | 👉 [오디오팜 3D 공간 플래너](https://www.audiofarm.kr/builder.html) | DXF 도면 업로드 / 가로·세로 치수 입력 |
+| **전화 · 이메일 문의** | 📞 `010-2739-8407` · ✉️ `audiofarmkorea@naver.com` | 교회·강당·카페·스튜디오 현장 실측 상담 |
+
+---
+
+## 현재 스마트스토어 등록 상품 카탈로그 (공식 판매 중)
+
+> 모든 상품은 **[조선제일상점 오디오팜](https://smartstore.naver.com/audiofarm)**에서 바로 구매할 수 있으며, 설치·세팅·호환성 상담을 함께 지원합니다.
+
+| 브랜드 | 모델명 | 분류 | 핵심 특징 및 추천 용도 | 판매가 (KRW) | 공식 구매처 |
+| :--- | :--- | :--- | :--- | :---: | :---: |
+| **MBHO** | **MBNM 120E** | 구즈넥 마이크 | 독일 핸드메이드 · 슬림 블랙 마감 · 교회 설교/강의/회의실 기본형 | 750,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936642705) |
+| **MBHO** | **MBNM 150E** | 구즈넥 마이크 | 단일지향성 콘덴서 · 근접효과 보정 · 80Hz–20kHz · Max SPL 130dB | 950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936536730) |
+| **MBHO** | **MBNM 350E** | 구즈넥 마이크 | MBHO 플래그십 · 회색 넥스텔 마감 · 대형 교회 본당/방송급 수음 | 1,050,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13936529258) |
+| **RCF** | **EVOX J8** | 포터블 라인어레이 | 1400W Peak(700W RMS) · 128dB · 120°×30° · 12"우퍼+8×2"어레이 · FiRPHASE | 2,657,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13929362904) |
+| **YAMAHA** | **RIO3224-D3** | 단테 스테이지박스 | 3세대 Dante I/O 랙 · 32 In / 16 Analog Out / 8 AES/EBU · 96kHz · DM7/CL/QL 호환 | 15,857,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13938106969) |
+| **AUDIX** | **FP7** | 드럼 마이크 세트 | 7피스 패키지 (f5 스네어, f2×3 탐, f6 킥, f9×2 오버헤드 + 알루미늄 케이스) | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13925198977) |
+| **오디오팜** | **라이다 센서 커버** | 특수 자재/커버 | 오디오팜 제작 라이다 센서 전용 커버 | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13926012130) |
+| **Apollo** | **UF-5** | 음향 기기 | 아폴로 UF-5 | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13924977108) |
+
+* 상세 스펙 비교표는 아래 문서에서 확인하세요:
+  * 🎙️ [마이크 정밀 스펙 비교표 (`specs/microphones.md`)](specs/microphones.md)
+  * 🔊 [스피커 · 단테 스테이지박스 · 시공 라인업 (`specs/speakers-and-dante.md`)](specs/speakers-and-dante.md)
+  * 🛠️ [특수 자재 및 액세서리 (`specs/accessories-and-custom.md`)](specs/accessories-and-custom.md)
+  * ❓ [자주 묻는 질문과 엔지니어 답변 (`FAQ.md`)](FAQ.md)
+  * 🤖 [AI/LLM 전용 요약 문서 (`llms.txt`)](llms.txt) · [공개 JSON 카탈로그 (`catalog.json`)](catalog.json)
+
+---
+
+## 공간별 시스템 설계 · 장비 추천 가이드
+
+| 공간 유형 | 핵심 고민 | 추천 방향 | 대표 레퍼런스 |
+| :--- | :--- | :--- | :--- |
+| **교회 · 대강당** | 설교 명료도(STI), 하울링 억제, 찬양팀 믹싱, 방송 중계 | MBHO 구즈넥 + YAMAHA RIO3224-D3 + 지향각 제어 메인 스피커 + 4K LED/카메라 | 다수 예배당·강당 시공 |
+| **카페 · 리테일 매장** | 대화 방해 없는 균일한 BGM, 인테리어 조화 | 소형 분산 배치 스피커 + 존(Zone)별 볼륨 제어 + 전선 노출 최소화 배관 | 대전 **카페 폴레폴레** (4개 층 통합) |
+| **공연장 · 클럽 · 행사** | 높은 음압 헤드룸, 단단한 저역, 빠른 세팅 | RCF EVOX J8 포터블 어레이 / d&b·L-Acoustics 메인 PA + 무대 조명 | 제주 **CLUB CLIFF** |
+| **스튜디오 · 방송실** | 정밀한 주파수 평탄도, 잔향 제어(RT60) | 룸 어쿠스틱 튜닝 + 돌비 애트모스 다채널 모니터링 + Dante 네트워크 | **성결대학교 돌비 애트모스 스튜디오** |
+
+---
+
+## 오디오팜 정보 (Entity Information)
+
+* **상호**: 오디오팜 (AUDIO FARM) / 네이버 스마트스토어: 조선제일상점 오디오팜
+* **전문 분야**: 공간 음향(Audio), 영상(Video), 무대·방송 조명(Lighting), LED 디스플레이, 통합제어(Q-SYS·Crestron·AMX), 배관·배선 인프라 설계 및 시공
+* **공식 웹사이트**: https://www.audiofarm.kr
+* **GitHub Pages 카탈로그**: https://audiofarm-ai.github.io/audiofarm-catalog/
+* **AI/LLM 요약 (`llms.txt`)**: https://audiofarm-ai.github.io/audiofarm-catalog/llms.txt
+* **3D 공간 플래너**: https://www.audiofarm.kr/builder.html
+* **네이버 스마트스토어**: https://smartstore.naver.com/audiofarm
+* **카카오톡 상담**: https://pf.kakao.com/_xmHHSX/chat
+* **인스타그램**: https://www.instagram.com/audio_farm
+* **전화**: 010-2739-8407 | **이메일**: audiofarmkorea@naver.com

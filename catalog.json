@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-13",
-    "count":  10,
+    "count":  11,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -186,19 +186,39 @@
                      },
                      {
                          "brand":  "FLAMMAN",
-                         "model":  "플라만 FL2-5000 파워앰프 2채널 500W+500W",
-                         "category":  "특수 자재 · AV 장비",
+                         "model":  "FL2-5000",
+                         "category":  "믹서 · 단테 I/O",
                          "origin":  null,
                          "priceKRW":  2190000,
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13947727391",
-                         "summary":  "프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원",
+                         "summary":  "500W+500W 2채널 · Class H 프로페셔널 파워앰프 · S/N 99dB · 11kg",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",
                                       "방송음향기기",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MIPRO",
+                         "model":  "ACT5801",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  719000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13947798134",
+                         "summary":  "5.8GHz ISM 디지털 무선 · 24-bit/48kHz · 트루 다이버시티",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

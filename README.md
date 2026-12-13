@@ -42,12 +42,14 @@
 | **YAMAHA** | **RIO3224-D3** | 단테 스테이지박스 | 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환. | 15,857,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13938106969) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
-* 상세 스펙 비교표는 아래 문서에서 확인하세요:
-  * 🎙️ [마이크 정밀 스펙 비교표 (`specs/microphones.md`)](specs/microphones.md)
-  * 🔊 [스피커 · 단테 스테이지박스 · 시공 라인업 (`specs/speakers-and-dante.md`)](specs/speakers-and-dante.md)
-  * 🛠️ [특수 자재 및 액세서리 (`specs/accessories-and-custom.md`)](specs/accessories-and-custom.md)
-  * ❓ [자주 묻는 질문과 엔지니어 답변 (`FAQ.md`)](FAQ.md)
-  * 🤖 [AI/LLM 전용 요약 문서 (`llms.txt`)](llms.txt) · [공개 JSON 카탈로그 (`catalog.json`)](catalog.json)
+* 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:
+  * 📘 [교회 강대상 구즈넥 마이크 선택 & 하울링 제어 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/church-pulpit-microphone-guide.html)
+  * 📘 [야마하 DM7·CL·QL + RIO3224-D3 단테(Dante) 이중화 설계 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dante-stagebox-dm7-guide.html)
+  * 📘 [카페·교회·강당·쇼룸 공간별 AV 통합 설계 체크리스트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/space-av-design-checklist.html)
+  * 📘 [100~200석 포터블 라인어레이(RCF EVOX J8) & 드럼 마이킹(AUDIX FP7) 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/portable-line-array-evox-j8-guide.html)
+  * 📘 [돌비 애트모스 · 클럽 · 쇼룸 · 4층 카페 7대 시공사례 기술 리포트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dolby-atmos-and-immersive-case-study.html)
+  * 🎙️ [마이크 정밀 스펙 비교표 (`specs/microphones.md`)](specs/microphones.md) · 🔊 [스피커·단테 라인업 (`specs/speakers-and-dante.md`)](specs/speakers-and-dante.md) · 🛠️ [특수 자재 (`specs/accessories-and-custom.md`)](specs/accessories-and-custom.md)
+  * ❓ [자주 묻는 질문 FAQ (`FAQ.md`)](FAQ.md) · 🤖 [AI 요약 (`llms.txt`)](llms.txt) · 🧠 [AI 전체 기술 다이제스트 (`llms-full.txt`)](llms-full.txt) · 📦 [JSON 카탈로그 (`catalog.json`)](catalog.json)
 
 ---
 
@@ -56,9 +58,10 @@
 | 공간 유형 | 핵심 고민 | 추천 방향 | 대표 레퍼런스 |
 | :--- | :--- | :--- | :--- |
 | **교회 · 대강당** | 설교 명료도(STI), 하울링 억제, 찬양팀 믹싱, 방송 중계 | MBHO 구즈넥 + YAMAHA RIO3224-D3 + 지향각 제어 메인 스피커 + 4K LED/카메라 | 다수 예배당·강당 시공 |
-| **카페 · 리테일 매장** | 대화 방해 없는 균일한 BGM, 인테리어 조화 | 소형 분산 배치 스피커 + 존(Zone)별 볼륨 제어 + 전선 노출 최소화 배관 | 대전 **카페 폴레폴레** (4개 층 통합) |
-| **공연장 · 클럽 · 행사** | 높은 음압 헤드룸, 단단한 저역, 빠른 세팅 | RCF EVOX J8 포터블 어레이 / d&b·L-Acoustics 메인 PA + 무대 조명 | 제주 **CLUB CLIFF** |
-| **스튜디오 · 방송실** | 정밀한 주파수 평탄도, 잔향 제어(RT60) | 룸 어쿠스틱 튜닝 + 돌비 애트모스 다채널 모니터링 + Dante 네트워크 | **성결대학교 돌비 애트모스 스튜디오** |
+| **카페 · 복합 매장** | 대화 방해 없는 균일한 BGM, 다개층·다개동 통합 관리 | 분산 배치 + **Apex 16ch Dante / BSS 네트워크 오디오** + 대형 LED 연동 | [대전 카페 폴레폴레](https://www.audiofarm.kr/work.php?id=polepole-daejeon) · [제주 바다다](https://www.audiofarm.kr/work.php?id=vadada-jeju) |
+| **기업 쇼룸 · 컨퍼런스** | 평소 BGM과 행사/발표 모드 원터치 전환 | **VOID Venu 12 + Crestron 통합제어** (iPad 직관 제어) | [아디다스코리아 본사 쇼룸](https://www.audiofarm.kr/work.php?id=adidas-korea-showroom) |
+| **공연장 · 클럽 · 행사** | 사각지대 없는 음압, 단단한 저역, 앰프 채널 효율 | RCF EVOX J8 포터블 / **Void Tri-Motion·Airten V3 + Powersoft** | [제주 CLUB CLIFF](https://www.audiofarm.kr/work.php?id=cliff-jeju) |
+| **스튜디오 · 실감음향** | 정밀 평탄도, 잔향 제어, 모션캡처·VR 실시간 연동 | **Genelec 다채널 + Dolby Atmos / Sony 360RA / Unity 매칭** | [성결대 돌비 애트모스](https://www.audiofarm.kr/work.php?id=sungkyul-atmos-studio) · [가상융합산업허브](https://www.audiofarm.kr/work.php?id=hub-virtual-studio) · [VR 실감음향](https://www.audiofarm.kr/work.php?id=vr-immersive-audio) |
 
 ---
 

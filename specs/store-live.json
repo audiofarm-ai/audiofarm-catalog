@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-13",
-    "count":  9,
+    "count":  10,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -182,6 +182,24 @@
                                       "WUXGA",
                                       "오디오팜",
                                       "조선제일상점"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FL2-5000 파워앰프 2채널 500W+500W",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  2190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13947727391",
+                         "summary":  "프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

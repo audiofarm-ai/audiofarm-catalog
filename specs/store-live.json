@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-14",
-    "count":  12,
+    "count":  13,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -232,6 +232,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13949582492",
                          "summary":  "12",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13950087618",
+                         "summary":  "프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

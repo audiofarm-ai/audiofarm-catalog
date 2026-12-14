@@ -43,6 +43,7 @@
 | **EFUN** | **EL-YS705U** | 레이저 빔프로젝터 | 7000안시 · WUXGA 3LCD 단초점(0.44:1) 레이저 빔프로젝터 | 5,970,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947664346) |
 | **FLAMMAN** | **플라만 FL2-5000 파워앰프 2채널 500W+500W** | 특수 자재 · AV 장비 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 2,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947727391) |
 | **KANALS** | **MW-620** | 프로 음향 마이크 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 289,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949573714) |
+| **HMH** | **SQ12** | 스피커 · PA 시스템 | 12 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949582492) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

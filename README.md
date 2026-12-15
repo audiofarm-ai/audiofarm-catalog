@@ -46,6 +46,7 @@
 | **HMH** | **SQ12** | 스피커 · PA 시스템 | 12 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949582492) |
 | **SoundKing** | **사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통** | 스피커 · PA 시스템 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13950087618) |
 | **MACKIE** | **ProFX16v3** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,129,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13951283197) |
+| **ALTO** | **TMD16** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13952037085) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

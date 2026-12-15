@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-15** · 총 **15종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-15** · 총 **16종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -20,6 +20,7 @@
 | **SoundKing** | **사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13950087618) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX16v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,129,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13951283197) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TMD16** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952037085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HELVIA** | **PSQ200NET** | 디지털/가전 > 음향가전 > 방송음향기기 | 740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952090770) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

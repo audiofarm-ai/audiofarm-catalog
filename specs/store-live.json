@@ -18,8 +18,8 @@
                                       "프로 음향 정품 유통 (네이버 스마트스토어)"
                                   ]
               },
-    "updated":  "2026-12-14",
-    "count":  13,
+    "updated":  "2026-12-15",
+    "count":  14,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -258,6 +258,25 @@
                                       "교회스피커",
                                       "강당스피커",
                                       "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "ProFX16v3",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1129000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13951283197",
+                         "summary":  "프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
                                       "프로음향",
                                       "오디오팜"
                                   ]

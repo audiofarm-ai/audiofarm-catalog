@@ -18,8 +18,8 @@
                                       "프로 음향 정품 유통 (네이버 스마트스토어)"
                                   ]
               },
-    "updated":  "2026-12-15",
-    "count":  16,
+    "updated":  "2026-12-16",
+    "count":  18,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -316,6 +316,42 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MIPRO",
+                         "model":  "ACT5801",
+                         "category":  "프로 AV · 음향 장비",
+                         "origin":  null,
+                         "priceKRW":  null,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13947798134",
+                         "summary":  "MIPRO ACT5801 공식 정품. 조선제일상점 오디오팜에서 구매 및 설치·호환성 상담을 지원합니다.",
+                         "tags":  [
+                                      "MIPRO",
+                                      "ACT5801",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "HELVIA",
+                         "model":  "헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1590000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13955236104",
+                         "summary":  "4in/8out DSP · SHARC 32bit · 192kHz · FIR · 피드백캔슬 · USB/LAN",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

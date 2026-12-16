@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-16",
-    "count":  18,
+    "count":  19,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -344,6 +344,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13955236104",
                          "summary":  "4in/8out DSP · SHARC 32bit · 192kHz · FIR · 피드백캔슬 · USB/LAN",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Electro-Voice",
+                         "model":  "PXM-12MP",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2138000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13955236836",
+                         "summary":  "12인치 동축 · 700W Class-D · 최대 129dB · 64Hz-20kHz · 모니터각 55도",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

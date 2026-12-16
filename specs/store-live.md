@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-15** · 총 **16종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-16** · 총 **18종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -21,6 +21,8 @@
 | **MACKIE** | **ProFX16v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,129,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13951283197) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TMD16** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952037085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **PSQ200NET** | 디지털/가전 > 음향가전 > 방송음향기기 | 740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952090770) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MIPRO** | **ACT5801** | 프로 AV · 음향 장비 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947798134) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HELVIA** | **헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236104) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

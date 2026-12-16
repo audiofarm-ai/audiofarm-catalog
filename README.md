@@ -48,6 +48,8 @@
 | **MACKIE** | **ProFX16v3** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,129,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13951283197) |
 | **ALTO** | **TMD16** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13952037085) |
 | **HELVIA** | **PSQ200NET** | 특수 자재 · AV 장비 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13952090770) |
+| **MIPRO** | **ACT5801** | 프로 AV · 음향 장비 | MIPRO ACT5801 공식 정품. 조선제일상점 오디오팜에서 구매 및 설치·호환성 상담을 지원합니다. | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947798134) |
+| **HELVIA** | **헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out** | 스피커 · PA 시스템 | 4in/8out DSP · SHARC 32bit · 192kHz · FIR · 피드백캔슬 · USB/LAN | 1,590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13955236104) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

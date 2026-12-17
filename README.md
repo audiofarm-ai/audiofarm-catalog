@@ -93,6 +93,7 @@
 | **E&W** | **AMS-001B** | 스피커 · PA 시스템 | 강철 스탠드 · 설치높이 1050~2100mm · 길이 990mm | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003435) |
 | **E&W** | **SS-3U** | 특수 자재 · AV 장비 | 3U 랙선반 · 깊이 350mm · 블랙 | 39,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003865) |
 | **E&W** | **SS-2U** | 특수 자재 · AV 장비 | 2U 조립형 랙선반 · 깊이 350mm · 블랙 | 34,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004233) |
+| **E&W** | **KR-12UF** | 특수 자재 · AV 장비 | 12U · 앞뒤문 없음 · 바퀴 있음 · 실내설치용 | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004765) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

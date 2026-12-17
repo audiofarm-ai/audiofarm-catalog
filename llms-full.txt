@@ -70,6 +70,7 @@
 - [AUDIX D6X 프로 음향 마이크 (488,000원)](https://smartstore.naver.com/audiofarm/products/13957993465): 다이나믹 카디오이드 · 25Hz-17kHz · 3단 보이스 스위치(Deep/Balanced/Natural) · 최대 SPL 144dB
 - [HMH AVA-0620 프로 음향 마이크 (640,000원)](https://smartstore.naver.com/audiofarm/products/13957993878): 콘덴서 · 하이퍼카디오이드 · 30Hz-20kHz · 팬텀 11-52V · 스위칭 베이스 포함
 - [HELVIA ZEUS604X 믹서 · 단테 I/O (2,790,000원)](https://smartstore.naver.com/audiofarm/products/13957994323): 4x600W@8Ω · Class H · 채널별 로우패스 크로스오버 · 브리지 1900W · 2U
+- [E&W EPX-2000 믹서 · 단테 I/O (690,000원)](https://smartstore.naver.com/audiofarm/products/13957994886): 600W+600W @4Ω · 8채널 입력 · USB 플레이어/MP3 녹음 · Bluetooth · 32 DSP 이펙트
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

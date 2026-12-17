@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  121,
+    "count":  122,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2350,6 +2350,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "GMB500",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  140000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958051579",
+                         "summary":  "유선 구즈넥 · 콘덴서 · 단일지향성 · 베이스 일체형",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

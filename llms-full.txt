@@ -92,6 +92,7 @@
 - [E&W CM-300 프로 음향 마이크 (130,000원)](https://smartstore.naver.com/audiofarm/products/13958008504): 콘덴서 · 단일지향성 · 20Hz-20kHz · 300g
 - [SHURE ULXD4 프로 음향 마이크 (2,850,000원)](https://smartstore.naver.com/audiofarm/products/13958008984): 24bit/48kHz · 최대 100m · AES256 암호화 · 이더넷 네트워킹
 - [SHURE ULXD2 프로 음향 마이크 (1,790,000원)](https://smartstore.naver.com/audiofarm/products/13958009479): Beta 58A 슈퍼카디오이드 · 24bit/48kHz · AES256 · 최대 100m
+- [SOUNDSATION PSQ-250 특수 자재 · AV 장비 (540,000원)](https://smartstore.naver.com/audiofarm/products/13958010220): 8포트 순차 제어 · 터치스크린 · 타이머 · 전압 보호
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

@@ -136,6 +136,7 @@
 - [HMH HM205R 스피커 · PA 시스템 (890,000원)](https://smartstore.naver.com/audiofarm/products/13958046483): 설치형 컬럼 스피커 · 블랙/화이트 · U브라켓 설치
 - [E&W RD4UA 특수 자재 · AV 장비 (110,000원)](https://smartstore.naver.com/audiofarm/products/13958047008): E&W RD4UA
 - [HMH M10 스피커 · PA 시스템 (1,590,000원)](https://smartstore.naver.com/audiofarm/products/13958047504): 모니터 웨지형 스피커
+- [MIPRO ACT-5814A 프로 음향 마이크 (1,960,000원)](https://smartstore.naver.com/audiofarm/products/13958048698): ISM 5.8GHz · 4채널 쿼드 수신기 · True Diversity · OLED 디스플레이 · 모델명 ACT-5814A 추정
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

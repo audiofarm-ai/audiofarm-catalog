@@ -79,6 +79,7 @@
 | **AUDIX** | **ADX51** | 프로 음향 마이크 | 프리폴라라이즈드 콘덴서 · 카디오이드 · 40Hz-18kHz · -10dB 패드 · 150Hz 베이스 롤오프 | 363,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993047) |
 | **AUDIX** | **D6X** | 프로 음향 마이크 | 다이나믹 카디오이드 · 25Hz-17kHz · 3단 보이스 스위치(Deep/Balanced/Natural) · 최대 SPL 144dB | 488,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993465) |
 | **HMH** | **AVA-0620** | 프로 음향 마이크 | 콘덴서 · 하이퍼카디오이드 · 30Hz-20kHz · 팬텀 11-52V · 스위칭 베이스 포함 | 640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993878) |
+| **HELVIA** | **ZEUS604X** | 믹서 · 단테 I/O | 4x600W@8Ω · Class H · 채널별 로우패스 크로스오버 · 브리지 1900W · 2U | 2,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957994323) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

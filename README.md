@@ -67,6 +67,7 @@
 | **Electro-Voice** | **EVOLVE30M** | 스피커 · PA 시스템 | 1500W · 최대 125dB · 10인치 서브우퍼 · 8채널 디지털 믹서 · 블루투스 TWS | 3,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957950676) |
 | **Electro-Voice** | **EVOLVE50** | 스피커 · PA 시스템 | 1500W · 최대 129dB · 12인치 서브우퍼 · 블루투스 TWS · QuickSmart 앱 제어 | 4,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957951495) |
 | **JTS** | **SIEM-111** | 프로 음향 마이크 | UHF PLL · 961채널 · 스테레오/모노 전환 · AA 12시간 이상 | 1,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957986586) |
+| **JTS** | **CM-502WT** | 프로 음향 마이크 | 슈퍼카디오이드 · 100~18,000Hz · 7.5m 케이블 · 화이트 | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957987012) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

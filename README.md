@@ -115,6 +115,7 @@
 | **SHURE** | **SM58S** | 프로 음향 마이크 | 카디오이드 · 50Hz–15kHz · 온오프 스위치 · XLR | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015497) |
 | **ALTO** | **TX315** | 스피커 · PA 시스템 | 15인치 2웨이 · 700W Peak · 121dB · 모니터 겸용 | 448,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015969) |
 | **JTS** | **ST-5000T** | 프로 음향 마이크 | 카디오이드 콘덴서 · 로우컷/패드 · 팬텀 36–52V | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958016446) |
+| **ALTO** | **TX312** | 스피커 · PA 시스템 | 12인치 2웨이 · 700W Peak · 120dB | 685,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958017072) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -43,6 +43,7 @@
 - [Electro-Voice PXM-12MP 스피커 · PA 시스템 (2,138,000원)](https://smartstore.naver.com/audiofarm/products/13955236836): 12인치 동축 · 700W Class-D · 최대 129dB · 64Hz-20kHz · 모니터각 55도
 - [EFUN EL-DL906U 레이저 빔프로젝터 (5,255,000원)](https://smartstore.naver.com/audiofarm/products/13957812827): 9000안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트
 - [EFUN EL-M1107U 레이저 빔프로젝터 (17,490,000원)](https://smartstore.naver.com/audiofarm/products/13957813409): 11000안시 · WUXGA(1920x1200) · 3LCD 레이저 · 최대 500인치
+- [EFUN 이펀 EL-S526X+ 5200안시 XGA 3LCD 빔프로젝터 레이저 빔프로젝터 (1,006,990원)](https://smartstore.naver.com/audiofarm/products/13957813846): 5200안시 · XGA(1024x768) · 3LCD 램프 · 16W 스피커
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

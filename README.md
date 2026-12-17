@@ -120,6 +120,7 @@
 | **ALTO** | **TX310** | 스피커 · PA 시스템 | 10인치 2웨이 · 350W Peak · 6.1kg | 476,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958017862) |
 | **YAMAHA** | **DM3** | 믹서 · 단테 I/O | 16입력 · 9인치 터치 · Dante 16x16 · USB 18x18 · 96kHz | 2,860,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958018465) |
 | **Alto** | **ALTO TX308** | 스피커 · PA 시스템 | 8인치 2웨이 · 350W Peak · 5.6kg | 394,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958018900) |
+| **Behringer** | **S32** | 믹서 · 단테 I/O | 32 Midas 프리앰프 · 16 XLR 출력 · AES50 · Ultranet | 885,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958019417) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

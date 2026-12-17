@@ -13,7 +13,7 @@
 | **AUDIX** | **FP7** | 드럼 마이크 7피스 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Apollo** | **UF-5** | 음향 기기 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **RIO3224-D3** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,857,990원 | 무료배송 (설치비 별도) | [구매](https://smartstore.naver.com/audiofarm/products/13938106969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **EFUN** | **EL-YS705U** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 5,970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947664346) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **EFUN** | **EL-YS705U** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 3,803,920원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957829905) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FL2-5000 파워앰프 2채널 500W+500W** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947727391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KANALS** | **MW-620** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 289,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949573714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ12** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949582492) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

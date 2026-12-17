@@ -117,6 +117,7 @@
 | **JTS** | **ST-5000T** | 프로 음향 마이크 | 카디오이드 콘덴서 · 로우컷/패드 · 팬텀 36–52V | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958016446) |
 | **ALTO** | **TX312** | 스피커 · PA 시스템 | 12인치 2웨이 · 700W Peak · 120dB | 685,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958017072) |
 | **YAMAHA** | **Tio1608-D2** | 믹서 · 단테 I/O | 16입력/8출력 · Dante · D-PRE · 96kHz 지원 | 2,390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958017465) |
+| **ALTO** | **TX310** | 스피커 · PA 시스템 | 10인치 2웨이 · 350W Peak · 6.1kg | 476,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958017862) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

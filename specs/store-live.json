@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  137,
+    "count":  138,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2662,6 +2662,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958063788",
                          "summary":  "유선 핸드마이크 · 보컬·스피치용 · XLR 연결",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "HMH",
+                         "model":  "AVA056 마이크 하드케이스 세트",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  340000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958064516",
+                         "summary":  "하드케이스 수납 · 마이크/거치 액세서리 구성 (사진 기준)",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

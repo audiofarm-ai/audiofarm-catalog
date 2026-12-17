@@ -81,6 +81,7 @@
 - [E&W SS-3U 특수 자재 · AV 장비 (39,000원)](https://smartstore.naver.com/audiofarm/products/13958003865): 3U 랙선반 · 깊이 350mm · 블랙
 - [E&W SS-2U 특수 자재 · AV 장비 (34,000원)](https://smartstore.naver.com/audiofarm/products/13958004233): 2U 조립형 랙선반 · 깊이 350mm · 블랙
 - [E&W KR-12UF 특수 자재 · AV 장비 (240,000원)](https://smartstore.naver.com/audiofarm/products/13958004765): 12U · 앞뒤문 없음 · 바퀴 있음 · 실내설치용
+- [E&W PAS-1200 스피커 · PA 시스템 (2,490,000원)](https://smartstore.naver.com/audiofarm/products/13958005115): 충전식 이동형 · 12인치 우퍼 · 무선 핸드마이크 · 유선마이크 사용 가능
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

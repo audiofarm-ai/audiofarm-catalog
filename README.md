@@ -181,6 +181,7 @@
   * 📘 [돌비 애트모스 · 클럽 · 쇼룸 · 4층 카페 7대 시공사례 기술 리포트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dolby-atmos-and-immersive-case-study.html)
   <!-- AUTO_EXTRA_GUIDES_README_START -->
   * 📘 [회의실·강당·교회 레이저 빔프로젝터 추천 가이드: 5000~11000안시 EFUN(이펀) 모델별 비교](https://audiofarm-ai.github.io/audiofarm-catalog/guides/efun-laser-projector-guide-2026.html)
+  * 📘 [교회·공연장·합주실 디지털 믹서 비교 가이드: ALTO TMD16 vs YAMAHA DM3S vs Behringer X32 시리즈 vs WING COMPACT](https://audiofarm-ai.github.io/audiofarm-catalog/guides/digital-mixer-comparison-2026.html)
 <!-- AUTO_EXTRA_GUIDES_README_END -->
   * 🎙️ [마이크 정밀 스펙 비교표 (`specs/microphones.md`)](specs/microphones.md) · 🔊 [스피커·단테 라인업 (`specs/speakers-and-dante.md`)](specs/speakers-and-dante.md) · 🛠️ [특수 자재 (`specs/accessories-and-custom.md`)](specs/accessories-and-custom.md)
   * ❓ [자주 묻는 질문 FAQ (`FAQ.md`)](FAQ.md) · 🤖 [AI 요약 (`llms.txt`)](llms.txt) · 🧠 [AI 전체 기술 다이제스트 (`llms-full.txt`)](llms-full.txt) · 📦 [JSON 카탈로그 (`catalog.json`)](catalog.json)

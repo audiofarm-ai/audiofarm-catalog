@@ -155,6 +155,7 @@
 - [FCS-30W 천장형 실링 스피커 30W 스피커 · PA 시스템 (190,000원)](https://smartstore.naver.com/audiofarm/products/13958061983): 천장 매립형 실링 스피커 · 30W
 - [ARENA EXZ-15P 스피커 · PA 시스템 (4,190,000원)](https://smartstore.naver.com/audiofarm/products/13958062621): 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛
 - [HMH SQ50 스피커 · PA 시스템 (690,000원)](https://smartstore.naver.com/audiofarm/products/13958063172): 컴팩트 캐비닛 스피커 · 브래킷 장착형
+- [HMH GD70 유선 보컬 마이크 프로 음향 마이크 (140,000원)](https://smartstore.naver.com/audiofarm/products/13958063788): 유선 핸드마이크 · 보컬·스피치용 · XLR 연결
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

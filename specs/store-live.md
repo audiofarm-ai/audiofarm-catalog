@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **78종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **79종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -83,6 +83,7 @@
 | **ALTO** | **TS408** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958013103) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **P3T** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958013554) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIDAS** | **M32R** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014199) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **K&M** | **21020B 210/2 붐 마이크스탠드 블랙 독일** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014614) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

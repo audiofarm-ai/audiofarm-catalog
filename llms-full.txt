@@ -80,6 +80,7 @@
 - [미가엘 ES10 특수 자재 · AV 장비 (1,080,000원)](https://smartstore.naver.com/audiofarm/products/13957998536): 7인치 LCD · HDMI 출력 · 복음성가 2,550곡 확장팩 · 오케스트라 반주 · 리모컨 포함
 - [미가엘 E9S 특수 자재 · AV 장비 (880,000원)](https://smartstore.naver.com/audiofarm/products/13957998950): 7인치 터치 LCD · HDMI · 찬송가 1,761곡 · 복음성가 1,550곡 · 190x130x30mm
 - [E&W MIC-2 프로 음향 마이크 (90,000원)](https://smartstore.naver.com/audiofarm/products/13958002892): T자형 붐 · 접이식 · 최대 170cm · 2kg
+- [E&W AMS-001B 스피커 · PA 시스템 (49,000원)](https://smartstore.naver.com/audiofarm/products/13958003435): 강철 스탠드 · 설치높이 1050~2100mm · 길이 990mm
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

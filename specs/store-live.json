@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  48,
+    "count":  49,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -968,6 +968,25 @@
                                       "파워앰프",
                                       "음향프로세서",
                                       "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "EPX-2000",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  690000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957994886",
+                         "summary":  "600W+600W @4Ω · 8채널 입력 · USB 플레이어/MP3 녹음 · Bluetooth · 32 DSP 이펙트",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
                                       "프로음향",
                                       "오디오팜"
                                   ]

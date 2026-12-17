@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  51,
+    "count":  52,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1025,6 +1025,26 @@
                                       "파워앰프",
                                       "음향프로세서",
                                       "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "LD",
+                         "model":  "Systems MAUI 28 G2 컬럼어레이 스피커 2000W 블루투스 믹서내장",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2430000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957996738",
+                         "summary":  "2000W 피크/1000W RMS · 최대 126dB · 2x8인치 서브 · 16x3인치 컬럼 · 블루투스",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
                                       "프로음향",
                                       "오디오팜"
                                   ]

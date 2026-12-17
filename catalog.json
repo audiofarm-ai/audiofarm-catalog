@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  133,
+    "count":  134,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2589,6 +2589,26 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FCS-30W",
+                         "model":  "천장형 실링 스피커 30W",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958061983",
+                         "summary":  "천장 매립형 실링 스피커 · 30W",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

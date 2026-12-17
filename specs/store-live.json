@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  120,
+    "count":  121,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2328,6 +2328,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958050208",
                          "summary":  "E\u0026W RD3UA",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "KODE",
+                         "model":  "KDI-TWO 패시브 DI 박스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958050933",
+                         "summary":  "패시브 다이렉트 박스(DI)",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

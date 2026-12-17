@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  64,
+    "count":  65,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1266,6 +1266,26 @@
                                       "음향프로세서",
                                       "방송음향기기",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "GM-600",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  170000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958007140",
+                         "summary":  "구즈넥 콘덴서 · 600mm · 단일지향성 · 50Hz-20kHz · 상태표시 LED",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

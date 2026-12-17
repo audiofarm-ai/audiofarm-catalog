@@ -108,6 +108,7 @@
 - [YAMAHA DM3 믹서 · 단테 I/O (2,860,000원)](https://smartstore.naver.com/audiofarm/products/13958018465): 16입력 · 9인치 터치 · Dante 16x16 · USB 18x18 · 96kHz
 - [Alto ALTO TX308 스피커 · PA 시스템 (394,000원)](https://smartstore.naver.com/audiofarm/products/13958018900): 8인치 2웨이 · 350W Peak · 5.6kg
 - [Behringer S32 믹서 · 단테 I/O (885,000원)](https://smartstore.naver.com/audiofarm/products/13958019417): 32 Midas 프리앰프 · 16 XLR 출력 · AES50 · Ultranet
+- [Allen&Heath CQ-20B 믹서 · 단테 I/O (1,713,700원)](https://smartstore.naver.com/audiofarm/products/13958020309): 16입력 · 96kHz · WiFi 앱 제어 · SD 멀티트랙 녹음
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

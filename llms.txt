@@ -112,6 +112,7 @@
 - [Behringer XR12 믹서 · 단테 I/O (445,000원)](https://smartstore.naver.com/audiofarm/products/13958020937): 4 Midas 프리앰프 · 내장 WiFi · USB 스테레오 녹음
 - [TURBOSOUND TCI53-T 스피커 · PA 시스템 (1,190,000원)](https://smartstore.naver.com/audiofarm/products/13958021495): 듀얼 5인치 2웨이 · 1조 구성 · 70V/100V 라인 겸용
 - [Behringer 베링거 WING RACK 디지털믹서 48채널 랙형 믹서 · 단테 I/O (2,440,000원)](https://smartstore.naver.com/audiofarm/products/13958022107): 48스테레오 채널 · 24 Midas PRO 프리앰프 · 10.1인치 터치
+- [TURBOSOUND TCI52-T 스피커 · PA 시스템 (840,000원)](https://smartstore.naver.com/audiofarm/products/13958022575): 5인치 2웨이 · 1조 구성 · 70V/100V 라인 겸용
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

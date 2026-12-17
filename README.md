@@ -70,7 +70,7 @@
 | **JTS** | **CM-502WT** | 프로 음향 마이크 | 슈퍼카디오이드 · 100~18,000Hz · 7.5m 케이블 · 화이트 | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957987012) |
 | **JTS** | **US-36G2** | 프로 음향 마이크 | UHF PLL 트루 다이버시티 · 36MHz · 1,441채널 · 오토스캔 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957987944) |
 | **JTS** | **RU8012DB** | 프로 음향 마이크 | 2채널 다이버시티 · 36MHz · REMOSET U 동기화 · 100m 운용 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957989542) |
-| **JTS** | **RU-8011DB** | 프로 음향 마이크 | UHF PLL · 36MHz 대역폭 · 1,441개 주파수 · REMOSET 동기화 · 벨트팩 송신기 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957989126) |
+| **JTS** | **RU-8011DB** | 프로 음향 마이크 | UHF PLL · 36MHz 대역폭 · 1,441개 주파수 · REMOSET 동기화 · 벨트팩 송신기 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957991449) |
 | **Behringer** | **베링거 WING COMPACT 48채널 디지털믹서** | 믹서 · 단테 I/O | 48채널 · 28버스 · 13 모터페이더 · 10.1인치 터치스크린 · 48채널 USB 오디오 인터페이스 | 3,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990051) |
 | **MASTER** | **MPX9000** | 믹서 · 단테 I/O | 10채널 · 650W+650W(4Ω) · 32비트 이펙트 · USB MP3 | 940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990508) |
 | **KLARK** | **DN200** | 특수 자재 · AV 장비 | 2채널 액티브 DI · +48V 팬텀 · Sum/Split · 트랜스포머 절연 출력 · -20dB 패드 | 440,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990976) |

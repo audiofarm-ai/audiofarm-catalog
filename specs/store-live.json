@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  103,
+    "count":  104,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2020,6 +2020,23 @@
                                       "방송음향기기",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "EX-4595 조 단위",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  790000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958039886",
+                         "summary":  "조 단위 · E\u0026W EX-4595",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

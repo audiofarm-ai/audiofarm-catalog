@@ -59,6 +59,7 @@
 - [JTS RU8012DB 프로 음향 마이크 (1,490,000원)](https://smartstore.naver.com/audiofarm/products/13957989542): 2채널 다이버시티 · 36MHz · REMOSET U 동기화 · 100m 운용
 - [JTS RU-8011DB 프로 음향 마이크 (590,000원)](https://smartstore.naver.com/audiofarm/products/13957989126): UHF PLL · 36MHz 대역폭 · 1,441개 주파수 · REMOSET 동기화 · 벨트팩 송신기
 - [Behringer 베링거 WING COMPACT 48채널 디지털믹서 믹서 · 단테 I/O (3,690,000원)](https://smartstore.naver.com/audiofarm/products/13957990051): 48채널 · 28버스 · 13 모터페이더 · 10.1인치 터치스크린 · 48채널 USB 오디오 인터페이스
+- [MASTER MPX9000 믹서 · 단테 I/O (940,000원)](https://smartstore.naver.com/audiofarm/products/13957990508): 10채널 · 650W+650W(4Ω) · 32비트 이펙트 · USB MP3
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

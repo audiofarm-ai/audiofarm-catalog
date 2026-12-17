@@ -56,6 +56,7 @@
 | **EFUN** | **이펀 EL-S526X+ 5200안시 XGA 3LCD 빔프로젝터** | 레이저 빔프로젝터 | 5200안시 · XGA(1024x768) · 3LCD 램프 · 16W 스피커 | 1,006,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957813846) |
 | **EFUN** | **이펀 EL-S507W+ 5000안시 WXGA 3LCD 빔프로젝터** | 레이저 빔프로젝터 | 5000안시 · WXGA(1280x800) · 3LCD 램프 · 16W 스피커 | 840,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957814484) |
 | **EFUN** | **이펀 EL-S516U+ 5000안시 WUXGA 3LCD 빔프로젝터** | 레이저 빔프로젝터 | 5000안시 · WUXGA(1920x1200) · 3LCD 램프 · 16W 스피커 | 1,299,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957815131) |
+| **EFUN** | **EL-YS505U** | 레이저 빔프로젝터 | 5,000안시 · WUXGA(1920x1200) · 3LCD · 레이저 광원 · 투사비 0.44:1 단초점 · 설치비 무료 | 2,364,950원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957815572) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

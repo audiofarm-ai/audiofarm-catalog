@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  114,
+    "count":  115,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2217,6 +2217,26 @@
                                       "파워앰프",
                                       "음향프로세서",
                                       "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "HMH",
+                         "model":  "HM205R",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  890000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958046483",
+                         "summary":  "설치형 컬럼 스피커 · 블랙/화이트 · U브라켓 설치",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
                                       "프로음향",
                                       "오디오팜"
                                   ]

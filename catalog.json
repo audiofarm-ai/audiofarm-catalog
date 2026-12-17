@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  60,
+    "count":  61,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1190,6 +1190,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958003865",
                          "summary":  "3U 랙선반 · 깊이 350mm · 블랙",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "SS-2U",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  34000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958004233",
+                         "summary":  "2U 조립형 랙선반 · 깊이 350mm · 블랙",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -66,6 +66,7 @@
 | **EFUN** | **EL-VLK706** | 레이저 빔프로젝터 | 7000안시 · 4K UHD(3840x2160) · 3LCD 레이저 · HDR/HLG · HDMI 2.1 | 3,930,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957818653) |
 | **Electro-Voice** | **EVOLVE30M** | 스피커 · PA 시스템 | 1500W · 최대 125dB · 10인치 서브우퍼 · 8채널 디지털 믹서 · 블루투스 TWS | 3,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957950676) |
 | **Electro-Voice** | **EVOLVE50** | 스피커 · PA 시스템 | 1500W · 최대 129dB · 12인치 서브우퍼 · 블루투스 TWS · QuickSmart 앱 제어 | 4,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957951495) |
+| **JTS** | **SIEM-111** | 프로 음향 마이크 | UHF PLL · 961채널 · 스테레오/모노 전환 · AA 12시간 이상 | 1,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957986586) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -151,6 +151,7 @@
 | **HMH** | **M10** | 스피커 · PA 시스템 | 모니터 웨지형 스피커 | 1,590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958047504) |
 | **MIPRO** | **ACT-5814A** | 프로 음향 마이크 | ISM 5.8GHz · 4채널 쿼드 수신기 · True Diversity · OLED 디스플레이 · 모델명 ACT-5814A 추정 | 1,960,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958048698) |
 | **PL-AUDIO** | **F151PRO** | 스피커 · PA 시스템 | 대형 포인트소스 캐비닛 · 전면 풀그릴 · 블랙 | 4,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958049331) |
+| **E&W** | **RD3UA** | 특수 자재 · AV 장비 | E&W RD3UA | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958050208) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

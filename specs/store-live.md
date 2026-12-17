@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **92종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **93종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -97,6 +97,7 @@
 | **Allen&Heath** | **CQ-20B** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,713,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020309) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **XR12** | 디지털/가전 > 음향가전 > 오디오믹서 | 445,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020937) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **TURBOSOUND** | **TCI53-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958021495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Behringer** | **베링거 WING RACK 디지털믹서 48채널 랙형** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022107) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

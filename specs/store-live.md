@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **46종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **47종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -51,6 +51,7 @@
 | **YAMAHA** | **DM3S** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,426,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957992578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **AUDIX** | **ADX51** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 363,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993047) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **AUDIX** | **D6X** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 488,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **AVA-0620** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993878) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

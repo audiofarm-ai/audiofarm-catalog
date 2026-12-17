@@ -70,6 +70,7 @@
 - [E&W EPX-2000 믹서 · 단테 I/O (690,000원)](https://smartstore.naver.com/audiofarm/products/13957994886): 600W+600W @4Ω · 8채널 입력 · USB 플레이어/MP3 녹음 · Bluetooth · 32 DSP 이펙트
 - [LD Systems ICOA 12 A BT 12인치 액티브 동축 스피커 블루투스 1200W 스피커 · PA 시스템 (803,000원)](https://smartstore.naver.com/audiofarm/products/13957995652): 12인치 동축 · 1200W 피크/300W RMS · 최대 126dB · 블루투스 · DynX DSP
 - [HELVIA ZEUS404X 믹서 · 단테 I/O (2,190,000원)](https://smartstore.naver.com/audiofarm/products/13957996182): 4x400W@8Ω · Class H · 채널별 로우패스 크로스오버 · 브리지 1300W · 2U
+- [LD Systems MAUI 28 G2 컬럼어레이 스피커 2000W 블루투스 믹서내장 스피커 · PA 시스템 (2,430,000원)](https://smartstore.naver.com/audiofarm/products/13957996738): 2000W 피크/1000W RMS · 최대 126dB · 2x8인치 서브 · 16x3인치 컬럼 · 블루투스
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

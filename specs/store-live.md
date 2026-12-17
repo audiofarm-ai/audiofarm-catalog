@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **52종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **53종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -57,6 +57,7 @@
 | **LD** | **Systems ICOA 12 A BT 12인치 액티브 동축 스피커 블루투스 1200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 803,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957995652) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **ZEUS404X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996182) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **LD** | **Systems MAUI 28 G2 컬럼어레이 스피커 2000W 블루투스 믹서내장** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,430,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996738) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **SP-900 9채널 순차전원공급기** | 디지털/가전 > 음향가전 > 방송음향기기 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997200) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

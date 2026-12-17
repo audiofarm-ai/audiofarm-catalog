@@ -61,6 +61,7 @@
 | **EFUN** | **EL-YU505U** | 레이저 빔프로젝터 | 5,000안시 · WUXGA(1920x1200) · 3LCD · 레이저 광원 · 초단초점 · 설치비 무료 | 4,140,860원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957816578) |
 | **EFUN** | **EL-C605U** | 레이저 빔프로젝터 | 6000안시 · WUXGA(1920x1200) · 3LCD 램프 · 렌즈시프트 · HDMI 2개 | 1,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957816952) |
 | **EFUN** | **EL-VL526U** | 레이저 빔프로젝터 | 5200안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개 | 2,483,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957817312) |
+| **EFUN** | **EL-VL566U** | 레이저 빔프로젝터 | 5600안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개 | 3,090,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957817724) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

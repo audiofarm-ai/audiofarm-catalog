@@ -157,6 +157,7 @@
 | **HMH** | **QW18 서브우퍼 스피커** | 스피커 · PA 시스템 | 서브우퍼 캐비닛 · 측면 핸들 · 블랙 | 2,140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958052174) |
 | **HMH** | **K-550 2채널 파워앰프** | 스피커 · PA 시스템 | 2채널 파워앰프 · 랙 장착형 · 채널별 볼륨 조절 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958052974) |
 | **E&W** | **GB-200 구즈넥 마이크 베이스** | 프로 음향 마이크 | 구즈넥 마이크용 베이스 · 탁상형 · 블랙 | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958053629) |
+| **FLAMMAN** | **FPS-80** | 스피커 · PA 시스템 | 벽부형(Wall-Mounted) 패션 스피커 · 블랙/화이트 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958054187) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

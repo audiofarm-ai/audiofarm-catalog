@@ -82,6 +82,7 @@
 | **HELVIA** | **ZEUS604X** | 믹서 · 단테 I/O | 4x600W@8Ω · Class H · 채널별 로우패스 크로스오버 · 브리지 1900W · 2U | 2,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957994323) |
 | **E&W** | **EPX-2000** | 믹서 · 단테 I/O | 600W+600W @4Ω · 8채널 입력 · USB 플레이어/MP3 녹음 · Bluetooth · 32 DSP 이펙트 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957994886) |
 | **LD** | **Systems ICOA 12 A BT 12인치 액티브 동축 스피커 블루투스 1200W** | 스피커 · PA 시스템 | 12인치 동축 · 1200W 피크/300W RMS · 최대 126dB · 블루투스 · DynX DSP | 803,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957995652) |
+| **HELVIA** | **ZEUS404X** | 믹서 · 단테 I/O | 4x400W@8Ω · Class H · 채널별 로우패스 크로스오버 · 브리지 1300W · 2U | 2,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957996182) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

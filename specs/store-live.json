@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  37,
+    "count":  38,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -750,6 +750,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957987944",
                          "summary":  "UHF PLL 트루 다이버시티 · 36MHz · 1,441채널 · 오토스캔",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "JTS",
+                         "model":  "RU8012DB",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1490000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957988555",
+                         "summary":  "2채널 다이버시티 · 36MHz · REMOSET U 동기화 · 100m 운용",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

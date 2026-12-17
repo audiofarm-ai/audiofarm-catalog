@@ -89,6 +89,7 @@
 - [E&W GM-600 프로 음향 마이크 (170,000원)](https://smartstore.naver.com/audiofarm/products/13958007140): 구즈넥 콘덴서 · 600mm · 단일지향성 · 50Hz-20kHz · 상태표시 LED
 - [E&W NC-800 특수 자재 · AV 장비 (390,000원)](https://smartstore.naver.com/audiofarm/products/13958007506): 8채널 순차전원 · AC 입력 전압 미터 · 채널별 ON/OFF · 시퀀스 타임 조절
 - [E&W CDP-1000 특수 자재 · AV 장비 (290,000원)](https://smartstore.naver.com/audiofarm/products/13958008005): CD/USB 재생 · 피치 ±16% · S/N 98dB · 482x88x255mm
+- [E&W CM-300 프로 음향 마이크 (130,000원)](https://smartstore.naver.com/audiofarm/products/13958008504): 콘덴서 · 단일지향성 · 20Hz-20kHz · 300g
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

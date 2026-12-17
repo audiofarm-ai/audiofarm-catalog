@@ -167,6 +167,7 @@
 - [100~200석 행사·소예배실 포터블 라인어레이 & 드럼 마이킹 가이드](https://audiofarm-ai.github.io/audiofarm-catalog/guides/portable-line-array-evox-j8-guide.html): RCF EVOX J8 커버리지·세팅 팁 및 AUDIX FP7 7피스 드럼 마이킹 가이드
 - [돌비 애트모스 스튜디오 · 대형 클럽 · 복합 카페·쇼룸 AV 구축 사례 리포트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dolby-atmos-and-immersive-case-study.html): 성결대·아디다스 쇼룸·클럽 클리프·카페 폴레폴레·제주 바다다·가상융합산업허브 실전 아키텍처
 <!-- AUTO_EXTRA_GUIDES_LLMS_START -->
+- [회의실·강당·교회 레이저 빔프로젝터 추천 가이드: 5000~11000안시 EFUN(이펀) 모델별 비교](https://audiofarm-ai.github.io/audiofarm-catalog/guides/efun-laser-projector-guide-2026.html): 5,000안시부터 11,000안시까지 공간 밝기와 투사 거리에 맞는 EFUN(이펀) 3LCD 레이저 빔프로젝터 모델별 가격·용도 비교 가이드.
 <!-- AUTO_EXTRA_GUIDES_LLMS_END -->
 
 ## 정형 스펙 데이터 및 FAQ

@@ -103,6 +103,7 @@
 - [K&M 21020B 210/2 붐 마이크스탠드 블랙 독일 프로 음향 마이크 (160,000원)](https://smartstore.naver.com/audiofarm/products/13958014614): 고정 붐 · 접이식 다리 · 아연 다이캐스트 베이스 · 블랙
 - [MIDAS M32 믹서 · 단테 I/O (5,160,000원)](https://smartstore.naver.com/audiofarm/products/13958015011): 40입력 · 32프리앰프 · 25모터페이더 · 듀얼 SD 녹음
 - [SHURE SM58S 프로 음향 마이크 (180,000원)](https://smartstore.naver.com/audiofarm/products/13958015497): 카디오이드 · 50Hz–15kHz · 온오프 스위치 · XLR
+- [ALTO TX315 스피커 · PA 시스템 (448,000원)](https://smartstore.naver.com/audiofarm/products/13958015969): 15인치 2웨이 · 700W Peak · 121dB · 모니터 겸용
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

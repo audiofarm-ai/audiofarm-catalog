@@ -52,6 +52,7 @@
 | **HELVIA** | **헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out** | 스피커 · PA 시스템 | 4in/8out DSP · SHARC 32bit · 192kHz · FIR · 피드백캔슬 · USB/LAN | 1,590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13955236104) |
 | **Electro-Voice** | **PXM-12MP** | 스피커 · PA 시스템 | 12인치 동축 · 700W Class-D · 최대 129dB · 64Hz-20kHz · 모니터각 55도 | 2,138,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13955236836) |
 | **EFUN** | **EL-DL906U** | 레이저 빔프로젝터 | 9000안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 | 5,255,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957812827) |
+| **EFUN** | **EL-M1107U** | 레이저 빔프로젝터 | 11000안시 · WUXGA(1920x1200) · 3LCD 레이저 · 최대 500인치 | 17,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957813409) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

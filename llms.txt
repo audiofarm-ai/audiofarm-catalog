@@ -146,6 +146,7 @@
 - [E&W GB-200 구즈넥 마이크 베이스 프로 음향 마이크 (90,000원)](https://smartstore.naver.com/audiofarm/products/13958053629): 구즈넥 마이크용 베이스 · 탁상형 · 블랙
 - [FLAMMAN FPS-80 스피커 · PA 시스템 (140,000원)](https://smartstore.naver.com/audiofarm/products/13958054187): 벽부형(Wall-Mounted) 패션 스피커 · 블랙/화이트
 - [HMH C312SET 스피커 · PA 시스템 (11,990,000원)](https://smartstore.naver.com/audiofarm/products/13958058076): 컬럼 + 베이스 모듈 세트 구성 · 블랙
+- [HMH SQ-8 스피커 RMS 200W 스피커 · PA 시스템 (890,000원)](https://smartstore.naver.com/audiofarm/products/13958058743): RMS 200W · 컴팩트 캐비닛 스피커
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

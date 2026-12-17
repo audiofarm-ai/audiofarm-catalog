@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  125,
+    "count":  126,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2429,6 +2429,26 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "FPS-80",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  140000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958054187",
+                         "summary":  "벽부형(Wall-Mounted) 패션 스피커 · 블랙/화이트",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

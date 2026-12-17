@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  80,
+    "count":  81,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1575,6 +1575,26 @@
                                       "음향프로세서",
                                       "방송장비",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SHURE",
+                         "model":  "SM58S",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  180000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958015497",
+                         "summary":  "카디오이드 · 50Hz–15kHz · 온오프 스위치 · XLR",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

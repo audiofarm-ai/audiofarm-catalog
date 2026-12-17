@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **118종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **119종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -123,6 +123,7 @@
 | **E&W** | **RD4UA** | 디지털/가전 > 음향가전 > 방송음향기기 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958047008) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **M10** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958047504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIPRO** | **ACT-5814A** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958048698) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **PL-AUDIO** | **F151PRO** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958049331) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

@@ -128,6 +128,7 @@
 | **TURBOSOUND** | **TCI52-T** | 스피커 · PA 시스템 | 5인치 2웨이 · 1조 구성 · 70V/100V 라인 겸용 | 840,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958022575) |
 | **Behringer** | **베링거 WING BK 블랙 디지털믹서 48채널** | 믹서 · 단테 I/O | 48스테레오 채널 · 24 모터 페이더 · 10.1인치 터치 · 블랙 | 5,110,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958023048) |
 | **TURBOSOUND** | **TCI32-T** | 스피커 · PA 시스템 | 3.5인치 2웨이 · 1조 구성 · 120° 와이드 커버리지 | 640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958023441) |
+| **Behringer** | **X32** | 믹서 · 단테 I/O | 40입력 25버스 · 32 Midas 프리앰프 · 25 모터 페이더 | 2,780,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958023998) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -96,6 +96,7 @@
 - [SHURE ULXD1 프로 음향 마이크 (1,390,000원)](https://smartstore.naver.com/audiofarm/products/13958010669): TA4M 입력 · 24bit/48kHz · AES256 · 최대 100m
 - [ALTO TS410 스피커 · PA 시스템 (600,000원)](https://smartstore.naver.com/audiofarm/products/13958011392): 10인치 2웨이 · 2000W Peak · 블루투스 · 앱 제어
 - [SHURE QLXD1 프로 음향 마이크 (790,000원)](https://smartstore.naver.com/audiofarm/products/13958011905): TA4M 입력 · 24bit/48kHz · AES256 · 최대 100m
+- [SHURE P3RA 프로 음향 마이크 (950,000원)](https://smartstore.naver.com/audiofarm/products/13958012574): PSM300용 · 스테레오 · EQ/리미터 · 최대 90m
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

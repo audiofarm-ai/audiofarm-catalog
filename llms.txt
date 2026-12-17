@@ -127,6 +127,7 @@
 - [E&W BGM-200 BGM 앰프 믹서 · 단테 I/O (130,000원)](https://smartstore.naver.com/audiofarm/products/13958040991): BGM 전용 앰프 · 데스크톱형
 - [E&W AD4595 특수 자재 · AV 장비 (590,000원)](https://smartstore.naver.com/audiofarm/products/13958041570): E&W AD4595
 - [KODE EZX-12P 스피커 · PA 시스템 (1,490,000원)](https://smartstore.naver.com/audiofarm/products/13958042214): 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛
+- [E&W RF-1UA 1U 랙 선반 특수 자재 · AV 장비 (29,000원)](https://smartstore.naver.com/audiofarm/products/13958042805): 1U 랙 선반 · 평판형 · 양측 플랜지 · 블랙
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

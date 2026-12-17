@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  47,
+    "count":  48,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -951,6 +951,24 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "HELVIA",
+                         "model":  "ZEUS604X",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  2790000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957994323",
+                         "summary":  "4x600W@8Ω · Class H · 채널별 로우패스 크로스오버 · 브리지 1900W · 2U",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

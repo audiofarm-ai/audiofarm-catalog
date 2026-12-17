@@ -167,6 +167,7 @@
 | **FH-02S** | **헤드셋 마이크 스킨컬러** | 프로 음향 마이크 | 헤드셋 마이크 · 스킨컬러 · 경량 착용형 | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958061382) |
 | **FCS-30W** | **천장형 실링 스피커 30W** | 스피커 · PA 시스템 | 천장 매립형 실링 스피커 · 30W | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958061983) |
 | **ARENA** | **EXZ-15P** | 스피커 · PA 시스템 | 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛 | 4,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958062621) |
+| **HMH** | **SQ50** | 스피커 · PA 시스템 | 컴팩트 캐비닛 스피커 · 브래킷 장착형 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958063172) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

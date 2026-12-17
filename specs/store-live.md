@@ -43,7 +43,7 @@
 | **JTS** | **CM-502WT** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957987012) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **US-36G2** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957987944) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **RU8012DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957989542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **JTS** | **RU-8011DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957989126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **JTS** | **RU-8011DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957991449) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING COMPACT 48채널 디지털믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MASTER** | **MPX9000** | 디지털/가전 > 음향가전 > 오디오믹서 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990508) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KLARK** | **DN200** | 디지털/가전 > 음향가전 > 방송음향기기 | 440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990976) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

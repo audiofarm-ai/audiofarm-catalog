@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  24,
+    "count":  25,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -472,6 +472,28 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957815131",
                          "summary":  "5000안시 · WUXGA(1920x1200) · 3LCD 램프 · 16W 스피커",
+                         "tags":  [
+                                      "레이저프로젝터",
+                                      "단초점프로젝터",
+                                      "고안시프로젝터",
+                                      "회의실프로젝터",
+                                      "강당프로젝터",
+                                      "미디어아트",
+                                      "WUXGA",
+                                      "오디오팜",
+                                      "조선제일상점"
+                                  ]
+                     },
+                     {
+                         "brand":  "EFUN",
+                         "model":  "EL-YS505U",
+                         "category":  "레이저 빔프로젝터",
+                         "origin":  null,
+                         "priceKRW":  2364950,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957815572",
+                         "summary":  "5,000안시 · WUXGA(1920x1200) · 3LCD · 레이저 광원 · 투사비 0.44:1 단초점 · 설치비 무료",
                          "tags":  [
                                       "레이저프로젝터",
                                       "단초점프로젝터",

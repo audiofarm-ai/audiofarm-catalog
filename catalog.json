@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  65,
+    "count":  66,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1287,6 +1287,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "NC-800",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  390000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958007506",
+                         "summary":  "8채널 순차전원 · AC 입력 전압 미터 · 채널별 ON/OFF · 시퀀스 타임 조절",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  134,
+    "count":  135,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2602,6 +2602,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958061983",
                          "summary":  "천장 매립형 실링 스피커 · 30W",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "ARENA",
+                         "model":  "EXZ-15P",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  4190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958062621",
+                         "summary":  "컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

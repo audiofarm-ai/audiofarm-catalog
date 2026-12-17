@@ -112,6 +112,7 @@
 | **MIDAS** | **M32R** | 믹서 · 단테 I/O | 40입력 · 16프리앰프 · 듀얼 SD 32채널 녹음 · AES50 | 3,600,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958014199) |
 | **K&M** | **21020B 210/2 붐 마이크스탠드 블랙 독일** | 프로 음향 마이크 | 고정 붐 · 접이식 다리 · 아연 다이캐스트 베이스 · 블랙 | 160,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958014614) |
 | **MIDAS** | **M32** | 믹서 · 단테 I/O | 40입력 · 32프리앰프 · 25모터페이더 · 듀얼 SD 녹음 | 5,160,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015011) |
+| **SHURE** | **SM58S** | 프로 음향 마이크 | 카디오이드 · 50Hz–15kHz · 온오프 스위치 · XLR | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015497) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

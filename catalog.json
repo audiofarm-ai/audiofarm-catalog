@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  123,
+    "count":  124,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2382,6 +2382,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958052174",
                          "summary":  "서브우퍼 캐비닛 · 측면 핸들 · 블랙",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "HMH",
+                         "model":  "K-550 2채널 파워앰프",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958052974",
+                         "summary":  "2채널 파워앰프 · 랙 장착형 · 채널별 볼륨 조절",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

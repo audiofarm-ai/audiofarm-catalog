@@ -125,6 +125,7 @@
 - [E&W EX-4595 조 단위 특수 자재 · AV 장비 (790,000원)](https://smartstore.naver.com/audiofarm/products/13958039886): 조 단위 · E&W EX-4595
 - [E&W K-RD2A 랙 서랍 특수 자재 · AV 장비 (90,000원)](https://smartstore.naver.com/audiofarm/products/13958040412): 랙 장착형 서랍 · 슬라이딩 개폐 · 손잡이 · 블랙
 - [E&W BGM-200 BGM 앰프 믹서 · 단테 I/O (130,000원)](https://smartstore.naver.com/audiofarm/products/13958040991): BGM 전용 앰프 · 데스크톱형
+- [E&W AD4595 특수 자재 · AV 장비 (590,000원)](https://smartstore.naver.com/audiofarm/products/13958041570): E&W AD4595
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

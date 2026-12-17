@@ -92,6 +92,7 @@
 | **E&W** | **MIC-2** | 프로 음향 마이크 | T자형 붐 · 접이식 · 최대 170cm · 2kg | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958002892) |
 | **E&W** | **AMS-001B** | 스피커 · PA 시스템 | 강철 스탠드 · 설치높이 1050~2100mm · 길이 990mm | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003435) |
 | **E&W** | **SS-3U** | 특수 자재 · AV 장비 | 3U 랙선반 · 깊이 350mm · 블랙 | 39,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003865) |
+| **E&W** | **SS-2U** | 특수 자재 · AV 장비 | 2U 조립형 랙선반 · 깊이 350mm · 블랙 | 34,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004233) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

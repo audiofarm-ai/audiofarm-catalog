@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  129,
+    "count":  130,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2502,6 +2502,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958059346",
                          "summary":  "1채널 · 900MHz 대역 · 트루 다이버시티 · 수신기 디스플레이",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "KODE",
+                         "model":  "SLT-440",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  610000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958059762",
+                         "summary":  "콘덴서 마이크 · 프리미엄 매치드 페어",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

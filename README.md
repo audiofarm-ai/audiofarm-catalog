@@ -134,6 +134,7 @@
 | **MBHO** | **MBNM160E** | 프로 음향 마이크 | MBHO MBNM160E | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958037464) |
 | **E&W** | **AF-200** | 특수 자재 · AV 장비 | E&W AF-200 | 110,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958038023) |
 | **MASTER** | **MPX8000** | 특수 자재 · AV 장비 | 400W+400W · MASTER SOUND MPX8000 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958038573) |
+| **FLAMMAN** | **FL2-11000** | 믹서 · 단테 I/O | 2000W + 2000W 출력 · 2채널 파워앰프 · 랙 장착형 | 2,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958039349) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  39,
+    "count":  40,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -797,6 +797,25 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Behringer",
+                         "model":  "베링거 WING COMPACT 48채널 디지털믹서",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  3690000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957990051",
+                         "summary":  "48채널 · 28버스 · 13 모터페이더 · 10.1인치 터치스크린 · 48채널 USB 오디오 인터페이스",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

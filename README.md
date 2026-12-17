@@ -161,6 +161,7 @@
 | **HMH** | **C312SET** | 스피커 · PA 시스템 | 컬럼 + 베이스 모듈 세트 구성 · 블랙 | 11,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958058076) |
 | **HMH** | **SQ-8 스피커 RMS 200W** | 스피커 · PA 시스템 | RMS 200W · 컴팩트 캐비닛 스피커 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958058743) |
 | **FLAMMAN** | **FW900** | 프로 음향 마이크 | 1채널 · 900MHz 대역 · 트루 다이버시티 · 수신기 디스플레이 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958059346) |
+| **KODE** | **SLT-440** | 프로 음향 마이크 | 콘덴서 마이크 · 프리미엄 매치드 페어 | 610,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958059762) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

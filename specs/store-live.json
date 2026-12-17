@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  67,
+    "count":  68,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1321,6 +1321,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "CM-300",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  130000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958008504",
+                         "summary":  "콘덴서 · 단일지향성 · 20Hz-20kHz · 300g",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

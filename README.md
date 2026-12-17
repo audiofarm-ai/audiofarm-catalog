@@ -74,6 +74,7 @@
 | **Behringer** | **베링거 WING COMPACT 48채널 디지털믹서** | 믹서 · 단테 I/O | 48채널 · 28버스 · 13 모터페이더 · 10.1인치 터치스크린 · 48채널 USB 오디오 인터페이스 | 3,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990051) |
 | **MASTER** | **MPX9000** | 믹서 · 단테 I/O | 10채널 · 650W+650W(4Ω) · 32비트 이펙트 · USB MP3 | 940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990508) |
 | **KLARK** | **DN200** | 특수 자재 · AV 장비 | 2채널 액티브 DI · +48V 팬텀 · Sum/Split · 트랜스포머 절연 출력 · -20dB 패드 | 440,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990976) |
+| **E&W** | **PR12A** | 스피커 · PA 시스템 | 12인치 2웨이 · 연속 500W · USB/SD · 4채널 입력 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957992021) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

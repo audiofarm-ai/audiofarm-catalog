@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  135,
+    "count":  136,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2622,6 +2622,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958062621",
                          "summary":  "컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "HMH",
+                         "model":  "SQ50",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  690000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958063172",
+                         "summary":  "컴팩트 캐비닛 스피커 · 브래킷 장착형",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

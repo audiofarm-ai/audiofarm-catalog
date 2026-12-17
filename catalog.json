@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  41,
+    "count":  42,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -836,6 +836,23 @@
                                       "방송장비",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "KLARK",
+                         "model":  "DN200",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  440000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957990976",
+                         "summary":  "2채널 액티브 DI · +48V 팬텀 · Sum/Split · 트랜스포머 절연 출력 · -20dB 패드",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

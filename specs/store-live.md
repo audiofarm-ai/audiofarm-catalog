@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **66종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **67종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -71,6 +71,7 @@
 | **E&W** | **PAS-800** | 디지털/가전 > 음향가전 > 리시버/앰프 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958006746) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **GM-600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007140) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **NC-800** | 디지털/가전 > 음향가전 > 방송음향기기 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007506) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **CDP-1000** | 디지털/가전 > 음향가전 > 방송음향기기 | 290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

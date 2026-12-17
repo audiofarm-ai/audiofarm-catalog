@@ -122,6 +122,7 @@
 - [MYFIX CG-920R 프로 음향 마이크 (1,190,000원)](https://smartstore.naver.com/audiofarm/products/13958024645): 2채널 UHF 925MHz대 · 핸드형 2개 · 충전 도킹 스테이션
 - [MYFIX CG-910R 프로 음향 마이크 (740,000원)](https://smartstore.naver.com/audiofarm/products/13958025841): 1채널 UHF 925MHz대 · 충전식 핸드마이크 · AUTO SCAN
 - [MBHO MBNM160E 프로 음향 마이크 (980,000원)](https://smartstore.naver.com/audiofarm/products/13958037464): MBHO MBNM160E
+- [E&W AF-200 특수 자재 · AV 장비 (110,000원)](https://smartstore.naver.com/audiofarm/products/13958038023): E&W AF-200
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

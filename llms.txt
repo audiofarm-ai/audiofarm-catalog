@@ -143,6 +143,7 @@
 - [E&W GMB500 프로 음향 마이크 (140,000원)](https://smartstore.naver.com/audiofarm/products/13958051579): 유선 구즈넥 · 콘덴서 · 단일지향성 · 베이스 일체형
 - [HMH QW18 서브우퍼 스피커 스피커 · PA 시스템 (2,140,000원)](https://smartstore.naver.com/audiofarm/products/13958052174): 서브우퍼 캐비닛 · 측면 핸들 · 블랙
 - [HMH K-550 2채널 파워앰프 스피커 · PA 시스템 (1,190,000원)](https://smartstore.naver.com/audiofarm/products/13958052974): 2채널 파워앰프 · 랙 장착형 · 채널별 볼륨 조절
+- [E&W GB-200 구즈넥 마이크 베이스 프로 음향 마이크 (90,000원)](https://smartstore.naver.com/audiofarm/products/13958053629): 구즈넥 마이크용 베이스 · 탁상형 · 블랙
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

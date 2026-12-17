@@ -164,6 +164,7 @@
 | **KODE** | **SLT-440** | 프로 음향 마이크 | 콘덴서 마이크 · 프리미엄 매치드 페어 | 610,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958059762) |
 | **HMH** | **DA-216 랙마운트 파워앰프** | 스피커 · PA 시스템 | 랙마운트형 파워앰프 · 블랙 | 3,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958060267) |
 | **HMH** | **SQ-6 스피커 150W** | 스피커 · PA 시스템 | 150W · 컴팩트 캐비닛 스피커 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958060824) |
+| **FH-02S** | **헤드셋 마이크 스킨컬러** | 프로 음향 마이크 | 헤드셋 마이크 · 스킨컬러 · 경량 착용형 | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958061382) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

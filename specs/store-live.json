@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  53,
+    "count":  54,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1064,6 +1064,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "QD-400",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  490000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957997641",
+                         "summary":  "100W x 4CH @4Ω · USB/SD 플레이어 · MIC 팬텀/프라이어리티 · 차임 기능",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

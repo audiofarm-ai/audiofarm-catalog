@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  66,
+    "count":  67,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1299,6 +1299,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13958007506",
                          "summary":  "8채널 순차전원 · AC 입력 전압 미터 · 채널별 ON/OFF · 시퀀스 타임 조절",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "CDP-1000",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  290000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958008005",
+                         "summary":  "CD/USB 재생 · 피치 ±16% · S/N 98dB · 482x88x255mm",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

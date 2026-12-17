@@ -122,6 +122,7 @@
 | **Alto** | **ALTO TX308** | 스피커 · PA 시스템 | 8인치 2웨이 · 350W Peak · 5.6kg | 394,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958018900) |
 | **Behringer** | **S32** | 믹서 · 단테 I/O | 32 Midas 프리앰프 · 16 XLR 출력 · AES50 · Ultranet | 885,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958019417) |
 | **Allen&Heath** | **CQ-20B** | 믹서 · 단테 I/O | 16입력 · 96kHz · WiFi 앱 제어 · SD 멀티트랙 녹음 | 1,713,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958020309) |
+| **Behringer** | **XR12** | 믹서 · 단테 I/O | 4 Midas 프리앰프 · 내장 WiFi · USB 스테레오 녹음 | 445,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958020937) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

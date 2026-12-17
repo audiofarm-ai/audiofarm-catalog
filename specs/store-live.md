@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **41종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-17** · 총 **42종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -46,6 +46,7 @@
 | **JTS** | **RU-8011DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957989126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING COMPACT 48채널 디지털믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MASTER** | **MPX9000** | 디지털/가전 > 음향가전 > 오디오믹서 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990508) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **KLARK** | **DN200** | 디지털/가전 > 음향가전 > 방송음향기기 | 440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990976) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

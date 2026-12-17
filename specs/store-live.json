@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  45,
+    "count":  46,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -904,6 +904,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957993047",
                          "summary":  "프리폴라라이즈드 콘덴서 · 카디오이드 · 40Hz-18kHz · -10dB 패드 · 150Hz 베이스 롤오프",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "AUDIX",
+                         "model":  "D6X",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  488000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957993465",
+                         "summary":  "다이나믹 카디오이드 · 25Hz-17kHz · 3단 보이스 스위치(Deep/Balanced/Natural) · 최대 SPL 144dB",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

@@ -77,6 +77,7 @@
 | **E&W** | **PR12A** | 스피커 · PA 시스템 | 12인치 2웨이 · 연속 500W · USB/SD · 4채널 입력 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957992021) |
 | **YAMAHA** | **DM3S** | 믹서 · 단테 I/O | 16모노+1스테레오 · 9인치 멀티터치 · 18x18 USB · 96kHz · 18 이펙트 | 2,426,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957992578) |
 | **AUDIX** | **ADX51** | 프로 음향 마이크 | 프리폴라라이즈드 콘덴서 · 카디오이드 · 40Hz-18kHz · -10dB 패드 · 150Hz 베이스 롤오프 | 363,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993047) |
+| **AUDIX** | **D6X** | 프로 음향 마이크 | 다이나믹 카디오이드 · 25Hz-17kHz · 3단 보이스 스위치(Deep/Balanced/Natural) · 최대 SPL 144dB | 488,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993465) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

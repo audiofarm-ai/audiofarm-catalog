@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  34,
+    "count":  35,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -690,6 +690,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957951495",
                          "summary":  "1500W · 최대 129dB · 12인치 서브우퍼 · 블루투스 TWS · QuickSmart 앱 제어",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "JTS",
+                         "model":  "SIEM-111",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1830000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957986586",
+                         "summary":  "UHF PLL · 961채널 · 스테레오/모노 전환 · AA 12시간 이상",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

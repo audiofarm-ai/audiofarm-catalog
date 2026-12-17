@@ -130,6 +130,7 @@
 | **TURBOSOUND** | **TCI32-T** | 스피커 · PA 시스템 | 3.5인치 2웨이 · 1조 구성 · 120° 와이드 커버리지 | 640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958023441) |
 | **Behringer** | **X32** | 믹서 · 단테 I/O | 40입력 25버스 · 32 Midas 프리앰프 · 25 모터 페이더 | 1,810,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958025173) |
 | **MYFIX** | **CG-920R** | 프로 음향 마이크 | 2채널 UHF 925MHz대 · 핸드형 2개 · 충전 도킹 스테이션 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958024645) |
+| **MYFIX** | **CG-910R** | 프로 음향 마이크 | 1채널 UHF 925MHz대 · 충전식 핸드마이크 · AUTO SCAN | 740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958025841) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

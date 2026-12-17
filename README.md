@@ -142,6 +142,7 @@
 | **KODE** | **EZX-12P** | 스피커 · PA 시스템 | 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958042214) |
 | **E&W** | **RF-1UA 1U 랙 선반** | 특수 자재 · AV 장비 | 1U 랙 선반 · 평판형 · 양측 플랜지 · 블랙 | 29,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958042805) |
 | **E&W** | **CL-800 파워앰프** | 믹서 · 단테 I/O | 랙 장착형 파워앰프 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958043339) |
+| **E&W** | **TMS-35** | 특수 자재 · AV 장비 | E&W TMS-35 | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958044057) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

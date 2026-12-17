@@ -101,6 +101,7 @@
 - [SHURE P3T 프로 음향 마이크 (750,000원)](https://smartstore.naver.com/audiofarm/products/13958013554): 스테레오 송신 · 최대 90m · IR 동기화 · 하프랙
 - [MIDAS M32R 믹서 · 단테 I/O (3,600,000원)](https://smartstore.naver.com/audiofarm/products/13958014199): 40입력 · 16프리앰프 · 듀얼 SD 32채널 녹음 · AES50
 - [K&M 21020B 210/2 붐 마이크스탠드 블랙 독일 프로 음향 마이크 (160,000원)](https://smartstore.naver.com/audiofarm/products/13958014614): 고정 붐 · 접이식 다리 · 아연 다이캐스트 베이스 · 블랙
+- [MIDAS M32 믹서 · 단테 I/O (5,160,000원)](https://smartstore.naver.com/audiofarm/products/13958015011): 40입력 · 32프리앰프 · 25모터페이더 · 듀얼 SD 녹음
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

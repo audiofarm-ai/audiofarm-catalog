@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  56,
+    "count":  57,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1116,6 +1116,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957998536",
                          "summary":  "7인치 LCD · HDMI 출력 · 복음성가 2,550곡 확장팩 · 오케스트라 반주 · 리모컨 포함",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "미가엘",
+                         "model":  "E9S",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  880000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957998950",
+                         "summary":  "7인치 터치 LCD · HDMI · 찬송가 1,761곡 · 복음성가 1,550곡 · 190x130x30mm",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

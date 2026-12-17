@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  96,
+    "count":  97,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1887,6 +1887,25 @@
                                       "교회스피커",
                                       "강당스피커",
                                       "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Behringer",
+                         "model":  "X32",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  2780000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958023998",
+                         "summary":  "40입력 25버스 · 32 Midas 프리앰프 · 25 모터 페이더",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
                                       "프로음향",
                                       "오디오팜"
                                   ]

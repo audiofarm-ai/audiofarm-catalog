@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  23,
+    "count":  24,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -450,6 +450,28 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957814484",
                          "summary":  "5000안시 · WXGA(1280x800) · 3LCD 램프 · 16W 스피커",
+                         "tags":  [
+                                      "레이저프로젝터",
+                                      "단초점프로젝터",
+                                      "고안시프로젝터",
+                                      "회의실프로젝터",
+                                      "강당프로젝터",
+                                      "미디어아트",
+                                      "WUXGA",
+                                      "오디오팜",
+                                      "조선제일상점"
+                                  ]
+                     },
+                     {
+                         "brand":  "EFUN",
+                         "model":  "이펀 EL-S516U+ 5000안시 WUXGA 3LCD 빔프로젝터",
+                         "category":  "레이저 빔프로젝터",
+                         "origin":  null,
+                         "priceKRW":  1299400,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957815131",
+                         "summary":  "5000안시 · WUXGA(1920x1200) · 3LCD 램프 · 16W 스피커",
                          "tags":  [
                                       "레이저프로젝터",
                                       "단초점프로젝터",

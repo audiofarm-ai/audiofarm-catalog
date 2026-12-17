@@ -168,6 +168,7 @@
 - [돌비 애트모스 스튜디오 · 대형 클럽 · 복합 카페·쇼룸 AV 구축 사례 리포트](https://audiofarm-ai.github.io/audiofarm-catalog/guides/dolby-atmos-and-immersive-case-study.html): 성결대·아디다스 쇼룸·클럽 클리프·카페 폴레폴레·제주 바다다·가상융합산업허브 실전 아키텍처
 <!-- AUTO_EXTRA_GUIDES_LLMS_START -->
 - [회의실·강당·교회 레이저 빔프로젝터 추천 가이드: 5000~11000안시 EFUN(이펀) 모델별 비교](https://audiofarm-ai.github.io/audiofarm-catalog/guides/efun-laser-projector-guide-2026.html): 5,000안시부터 11,000안시까지 공간 밝기와 투사 거리에 맞는 EFUN(이펀) 3LCD 레이저 빔프로젝터 모델별 가격·용도 비교 가이드.
+- [교회·공연장·합주실 디지털 믹서 비교 가이드: ALTO TMD16 vs YAMAHA DM3S vs Behringer X32 시리즈 vs WING COMPACT](https://audiofarm-ai.github.io/audiofarm-catalog/guides/digital-mixer-comparison-2026.html): 16채널 입문형부터 48채널 플래그십까지! 현장 검증된 인기 디지털 믹서 6종의 채널 수·프리앰프·가격·추천 공간을 한눈에 비교합니다.
 <!-- AUTO_EXTRA_GUIDES_LLMS_END -->
 
 ## 정형 스펙 데이터 및 FAQ

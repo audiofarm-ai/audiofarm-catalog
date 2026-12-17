@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  20,
+    "count":  21,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -384,6 +384,28 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957812827",
                          "summary":  "9000안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트",
+                         "tags":  [
+                                      "레이저프로젝터",
+                                      "단초점프로젝터",
+                                      "고안시프로젝터",
+                                      "회의실프로젝터",
+                                      "강당프로젝터",
+                                      "미디어아트",
+                                      "WUXGA",
+                                      "오디오팜",
+                                      "조선제일상점"
+                                  ]
+                     },
+                     {
+                         "brand":  "EFUN",
+                         "model":  "EL-M1107U",
+                         "category":  "레이저 빔프로젝터",
+                         "origin":  null,
+                         "priceKRW":  17490000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957813409",
+                         "summary":  "11000안시 · WUXGA(1920x1200) · 3LCD 레이저 · 최대 500인치",
                          "tags":  [
                                       "레이저프로젝터",
                                       "단초점프로젝터",

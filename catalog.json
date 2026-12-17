@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  44,
+    "count":  45,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -891,6 +891,26 @@
                                       "음향프로세서",
                                       "방송장비",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "AUDIX",
+                         "model":  "ADX51",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  363000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957993047",
+                         "summary":  "프리폴라라이즈드 콘덴서 · 카디오이드 · 40Hz-18kHz · -10dB 패드 · 150Hz 베이스 롤오프",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

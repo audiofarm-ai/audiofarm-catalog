@@ -103,6 +103,7 @@
 | **SHURE** | **ULXD4** | 프로 음향 마이크 | 24bit/48kHz · 최대 100m · AES256 암호화 · 이더넷 네트워킹 | 2,850,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958008984) |
 | **SHURE** | **ULXD2** | 프로 음향 마이크 | Beta 58A 슈퍼카디오이드 · 24bit/48kHz · AES256 · 최대 100m | 1,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958009479) |
 | **SOUNDSATION** | **PSQ-250** | 특수 자재 · AV 장비 | 8포트 순차 제어 · 터치스크린 · 타이머 · 전압 보호 | 540,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958010220) |
+| **SHURE** | **ULXD1** | 프로 음향 마이크 | TA4M 입력 · 24bit/48kHz · AES256 · 최대 100m | 1,390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958010669) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

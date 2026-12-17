@@ -153,6 +153,7 @@
 - [HMH SQ-6 스피커 150W 스피커 · PA 시스템 (790,000원)](https://smartstore.naver.com/audiofarm/products/13958060824): 150W · 컴팩트 캐비닛 스피커
 - [FH-02S 헤드셋 마이크 스킨컬러 프로 음향 마이크 (240,000원)](https://smartstore.naver.com/audiofarm/products/13958061382): 헤드셋 마이크 · 스킨컬러 · 경량 착용형
 - [FCS-30W 천장형 실링 스피커 30W 스피커 · PA 시스템 (190,000원)](https://smartstore.naver.com/audiofarm/products/13958061983): 천장 매립형 실링 스피커 · 30W
+- [ARENA EXZ-15P 스피커 · PA 시스템 (4,190,000원)](https://smartstore.naver.com/audiofarm/products/13958062621): 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

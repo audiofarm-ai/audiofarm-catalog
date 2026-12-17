@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  108,
+    "count":  109,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2109,6 +2109,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "RF-1UA 1U 랙 선반",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  29000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958042805",
+                         "summary":  "1U 랙 선반 · 평판형 · 양측 플랜지 · 블랙",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

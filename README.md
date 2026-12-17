@@ -91,6 +91,7 @@
 | **미가엘** | **E9S** | 특수 자재 · AV 장비 | 7인치 터치 LCD · HDMI · 찬송가 1,761곡 · 복음성가 1,550곡 · 190x130x30mm | 880,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998950) |
 | **E&W** | **MIC-2** | 프로 음향 마이크 | T자형 붐 · 접이식 · 최대 170cm · 2kg | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958002892) |
 | **E&W** | **AMS-001B** | 스피커 · PA 시스템 | 강철 스탠드 · 설치높이 1050~2100mm · 길이 990mm | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003435) |
+| **E&W** | **SS-3U** | 특수 자재 · AV 장비 | 3U 랙선반 · 깊이 350mm · 블랙 | 39,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003865) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

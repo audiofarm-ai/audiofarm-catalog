@@ -140,6 +140,7 @@
 - [PL-AUDIO F151PRO 스피커 · PA 시스템 (4,490,000원)](https://smartstore.naver.com/audiofarm/products/13958049331): 대형 포인트소스 캐비닛 · 전면 풀그릴 · 블랙
 - [E&W RD3UA 특수 자재 · AV 장비 (90,000원)](https://smartstore.naver.com/audiofarm/products/13958050208): E&W RD3UA
 - [KODE KDI-TWO 패시브 DI 박스 특수 자재 · AV 장비 (190,000원)](https://smartstore.naver.com/audiofarm/products/13958050933): 패시브 다이렉트 박스(DI)
+- [E&W GMB500 프로 음향 마이크 (140,000원)](https://smartstore.naver.com/audiofarm/products/13958051579): 유선 구즈넥 · 콘덴서 · 단일지향성 · 베이스 일체형
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

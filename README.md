@@ -125,6 +125,7 @@
 | **Behringer** | **XR12** | 믹서 · 단테 I/O | 4 Midas 프리앰프 · 내장 WiFi · USB 스테레오 녹음 | 445,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958020937) |
 | **TURBOSOUND** | **TCI53-T** | 스피커 · PA 시스템 | 듀얼 5인치 2웨이 · 1조 구성 · 70V/100V 라인 겸용 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958021495) |
 | **Behringer** | **베링거 WING RACK 디지털믹서 48채널 랙형** | 믹서 · 단테 I/O | 48스테레오 채널 · 24 Midas PRO 프리앰프 · 10.1인치 터치 | 2,440,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958022107) |
+| **TURBOSOUND** | **TCI52-T** | 스피커 · PA 시스템 | 5인치 2웨이 · 1조 구성 · 70V/100V 라인 겸용 | 840,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958022575) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

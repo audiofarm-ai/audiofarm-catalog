@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  29,
+    "count":  30,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -582,6 +582,28 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13957817312",
                          "summary":  "5200안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개",
+                         "tags":  [
+                                      "레이저프로젝터",
+                                      "단초점프로젝터",
+                                      "고안시프로젝터",
+                                      "회의실프로젝터",
+                                      "강당프로젝터",
+                                      "미디어아트",
+                                      "WUXGA",
+                                      "오디오팜",
+                                      "조선제일상점"
+                                  ]
+                     },
+                     {
+                         "brand":  "EFUN",
+                         "model":  "EL-VL566U",
+                         "category":  "레이저 빔프로젝터",
+                         "origin":  null,
+                         "priceKRW":  3090000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13957817724",
+                         "summary":  "5600안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개",
                          "tags":  [
                                       "레이저프로젝터",
                                       "단초점프로젝터",

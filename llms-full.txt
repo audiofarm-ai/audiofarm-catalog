@@ -109,6 +109,7 @@
 - [YAMAHA Tio1608-D2 믹서 · 단테 I/O (2,390,000원)](https://smartstore.naver.com/audiofarm/products/13958017465): 16입력/8출력 · Dante · D-PRE · 96kHz 지원
 - [ALTO TX310 스피커 · PA 시스템 (476,000원)](https://smartstore.naver.com/audiofarm/products/13958017862): 10인치 2웨이 · 350W Peak · 6.1kg
 - [YAMAHA DM3 믹서 · 단테 I/O (2,860,000원)](https://smartstore.naver.com/audiofarm/products/13958018465): 16입력 · 9인치 터치 · Dante 16x16 · USB 18x18 · 96kHz
+- [Alto ALTO TX308 스피커 · PA 시스템 (394,000원)](https://smartstore.naver.com/audiofarm/products/13958018900): 8인치 2웨이 · 350W Peak · 5.6kg
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

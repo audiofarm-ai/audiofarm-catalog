@@ -132,6 +132,7 @@
 - [E&W TMS-35 특수 자재 · AV 장비 (49,000원)](https://smartstore.naver.com/audiofarm/products/13958044057): E&W TMS-35
 - [HMH HM12PRO 스피커 · PA 시스템 (2,740,000원)](https://smartstore.naver.com/audiofarm/products/13958044654): 12인치 · 웨지형 스테이지 모니터 · 블랙
 - [E&W PAS650 스피커 · PA 시스템 (440,000원)](https://smartstore.naver.com/audiofarm/products/13958045249): 이동식 앰프스피커 · 무선 핸드마이크 포함 · 일체형 PA
+- [E&W FC-2500 4채널 파워앰프 믹서 · 단테 I/O (3,990,000원)](https://smartstore.naver.com/audiofarm/products/13958045871): 4채널 파워앰프 · 랙 장착형
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

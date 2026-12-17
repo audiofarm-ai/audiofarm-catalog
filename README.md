@@ -88,6 +88,7 @@
 | **E&W** | **QD-400** | 프로 음향 마이크 | 100W x 4CH @4Ω · USB/SD 플레이어 · MIC 팬텀/프라이어리티 · 차임 기능 | 490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957997641) |
 | **JBL** | **AS3** | 프로 음향 마이크 | 2채널 UHF · 핸드형 2개 · 충전식 수신기 최대 6시간 · 6.3mm 출력 | 209,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998098) |
 | **미가엘** | **ES10** | 특수 자재 · AV 장비 | 7인치 LCD · HDMI 출력 · 복음성가 2,550곡 확장팩 · 오케스트라 반주 · 리모컨 포함 | 1,080,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998536) |
+| **미가엘** | **E9S** | 특수 자재 · AV 장비 | 7인치 터치 LCD · HDMI · 찬송가 1,761곡 · 복음성가 1,550곡 · 190x130x30mm | 880,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998950) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-17",
-    "count":  57,
+    "count":  58,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1138,6 +1138,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "E\u0026W",
+                         "model":  "MIC-2",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  90000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13958002892",
+                         "summary":  "T자형 붐 · 접이식 · 최대 170cm · 2kg",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

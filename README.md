@@ -71,6 +71,7 @@
 | **JTS** | **US-36G2** | 프로 음향 마이크 | UHF PLL 트루 다이버시티 · 36MHz · 1,441채널 · 오토스캔 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957987944) |
 | **JTS** | **RU8012DB** | 프로 음향 마이크 | 2채널 다이버시티 · 36MHz · REMOSET U 동기화 · 100m 운용 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957989542) |
 | **JTS** | **RU-8011DB** | 프로 음향 마이크 | UHF PLL · 36MHz 대역폭 · 1,441개 주파수 · REMOSET 동기화 · 벨트팩 송신기 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957989126) |
+| **Behringer** | **베링거 WING COMPACT 48채널 디지털믹서** | 믹서 · 단테 I/O | 48채널 · 28버스 · 13 모터페이더 · 10.1인치 터치스크린 · 48채널 USB 오디오 인터페이스 | 3,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990051) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

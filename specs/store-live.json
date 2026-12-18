@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  655,
+    "count":  656,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12260,6 +12260,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961293928",
                          "summary":  "5 선택 가능 지향성s · 양방향 (Figure 8)",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "DB-100",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  230000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961294535",
+                         "summary":  "Desktop 마이크 붐 암 용 마이크s 최대 2.3 lb · Rotates full 360 degrees · Clamp attaches most desks 및 tables",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

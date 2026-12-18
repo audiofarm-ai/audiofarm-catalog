@@ -428,6 +428,7 @@
 - [BELDEN 벨덴 1811A 8심 14AWG 스피커 케이블 300M 1롤 스피커 · PA 시스템 (3,875,000원)](https://smartstore.naver.com/audiofarm/products/13961045263): 8C(8심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [MYFIX RY-5 특수 자재 · AV 장비 (22,100원)](https://smartstore.naver.com/audiofarm/products/13961046110): 3.5mm 스테레오-RCA x2 Y케이블 5m / 길이 5m /
 - [MYFIX RY-10 특수 자재 · AV 장비 (36,950원)](https://smartstore.naver.com/audiofarm/products/13961046651): 3.5mm 스테레오-RCA x2 Y케이블 10m / 길이 10m /
+- [MYFIX 마이픽스 CY-1.5 2 RCA-C타입 오디오 케이블 1.5m 특수 자재 · AV 장비 (34,310원)](https://smartstore.naver.com/audiofarm/products/13961047299): 2 RCA-C타입 오디오 케이블 1.5m / 길이 1.5m / Audio Cable
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

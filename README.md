@@ -144,7 +144,7 @@
 | **E&W** | **CL-800 파워앰프** | 믹서 · 단테 I/O | 랙 장착형 파워앰프 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958043339) |
 | **E&W** | **TMS-35** | 특수 자재 · AV 장비 | E&W TMS-35 | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960007475) |
 | **HMH** | **HM12PRO** | 스피커 · PA 시스템 | 12인치 · 웨지형 스테이지 모니터 · 블랙 | 2,740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958044654) |
-| **E&W** | **PAS650** | 스피커 · PA 시스템 | 이동식 앰프스피커 · 무선 핸드마이크 포함 · 일체형 PA | 440,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960009859) |
+| **E&W** | **PAS650** | 스피커 · PA 시스템 | 이동식 앰프스피커 · 무선 핸드마이크 포함 · 일체형 PA | 440,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960010650) |
 | **E&W** | **FC-2500 4채널 파워앰프** | 믹서 · 단테 I/O | 4채널 파워앰프 · 랙 장착형 | 3,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958045871) |
 | **HMH** | **HM205R** | 스피커 · PA 시스템 | 설치형 컬럼 스피커 · 블랙/화이트 · U브라켓 설치 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958046483) |
 | **E&W** | **RD4UA** | 특수 자재 · AV 장비 | E&W RD4UA | 110,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960006737) |

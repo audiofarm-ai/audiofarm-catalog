@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  618,
+    "count":  619,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11534,6 +11534,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961269125",
                          "summary":  "2000W Class-D Amplifier · 유니버설 전원 공급 (100-240 VAC) · 전원 Factor Correction 용 stable operation even",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 C200 패시브 스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  746000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961269968",
+                         "summary":  "10인치 고출력 우퍼 · 1.4인치 티타늄 컴프레션 드라이버 · 패시브 스피커 (외부 파워앰프 필요) · 주파수 응답 89Hz–20kHz (-3dB), 59Hz–22kHz (-10dB)",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

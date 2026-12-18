@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  324,
+    "count":  325,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6107,6 +6107,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960968224",
                          "summary":  "15인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "CPA12",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  738000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960970851",
+                         "summary":  "탑스피커 폴대 사용해서 우퍼 연결시 사용 범퍼 / Line Array Flying Bumper",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

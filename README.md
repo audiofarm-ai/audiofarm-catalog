@@ -267,7 +267,7 @@
 | **MYFIX** | **PW-900D** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 254,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960894726) |
 | **MYFIX** | **PW-900B** | 프로 음향 마이크 | 900MHz 벨트팩 | 232,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960895477) |
 | **MYFIX** | **GW-902R** | 프로 음향 마이크 | 중급 2채널 충전식 다이나믹 무선마이크 세트(USB-C타입 충전, 18650배터리) / 900MHz 리시버 (GW-902R) * 1개 / + 다이나믹 핸드 (GW-901H | 397,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960897514) |
-| **MYFIX** | **GW-901HA** | 프로 음향 마이크 | 다이나믹 핸드 마이크 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960897995) |
+| **MYFIX** | **GW-901HA** | 프로 음향 마이크 | 다이나믹 핸드 마이크 | 276,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960897995) |
 | **MYFIX** | **GW-901B** | 프로 음향 마이크 | 벨트팩 + 핀마이크 | 276,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960898578) |
 | **MYFIX** | **GW-901C** | 프로 음향 마이크 | 구즈넥(57cm) + 무선 베이스 | 280,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960899145) |
 | **MYFIX** | **마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery** | 프로 음향 마이크 | 핸드, 벨트팩 내장 Battery | 6,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960899867) |

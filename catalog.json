@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  275,
+    "count":  276,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5205,6 +5205,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960924372",
                          "summary":  "투명 아크릴 거치대 (무선마이크\u0026유선마이크 공용) / 코르크 보호 설계로 마이크 스크레치 보호",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "ALTO",
+                         "model":  "TRUEMIX600",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  150000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960925078",
+                         "summary":  "6채널, 마이크 입력 2개, 블루투스 5.0, USB 스테레오 녹음·재생",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

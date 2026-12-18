@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  260,
+    "count":  261,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4928,6 +4928,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "CN-90C",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  710000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960913748",
+                         "summary":  "900MHz 체어맨 유닛, USB-C타입 충전",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

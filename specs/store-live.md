@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **219종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **220종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -224,6 +224,7 @@
 | **Powersoft** | **T602 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,920,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960752117) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Quattrocanali 8804 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960752798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T302 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **T302 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,780,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753786) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

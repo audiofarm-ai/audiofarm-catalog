@@ -263,6 +263,7 @@
 - [MYFIX GW-901C 프로 음향 마이크 (280,000원)](https://smartstore.naver.com/audiofarm/products/13960899145): 구즈넥(57cm) + 무선 베이스
 - [MYFIX 마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery 프로 음향 마이크 (6,000원)](https://smartstore.naver.com/audiofarm/products/13960899867): 핸드, 벨트팩 내장 Battery
 - [MYFIX 마이픽스 GW-42M 구즈넥 프로 음향 마이크 (59,000원)](https://smartstore.naver.com/audiofarm/products/13960900385): 구즈넥(42cm)
+- [MYFIX 마이픽스 18650 2P Case Battery 2P Case 프로 음향 마이크 (11,000원)](https://smartstore.naver.com/audiofarm/products/13960900852): Battery 2P Case
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

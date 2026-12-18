@@ -554,6 +554,7 @@
 - [BELDEN HD-SDI 특수 자재 · AV 장비 (367,300원)](https://smartstore.naver.com/audiofarm/products/13961201859): HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [Seetronic SAHDMI-W 특수 자재 · AV 장비 (25,180원)](https://smartstore.naver.com/audiofarm/products/13961199557): HDMI D형 메탈쉘 방수 커넥터
 - [Seetronic SCSF3 특수 자재 · AV 장비 (4,060원)](https://smartstore.naver.com/audiofarm/products/13961201126): XLR 암 3핀 니켈쉘 은접점
+- [Seetronic SCSM3 특수 자재 · AV 장비 (4,060원)](https://smartstore.naver.com/audiofarm/products/13961202432): XLR 수 3핀 니켈쉘 은접점
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

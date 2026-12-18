@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  170,
+    "count":  171,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -3264,6 +3264,23 @@
                                       "방송음향기기",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "WMP SQUARE 4POS SELECTOR White",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  139000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960727456",
+                         "summary":  "Square, White, 4포지션 로터리 스위치, GPI, 10kΩ, 최대 100m",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

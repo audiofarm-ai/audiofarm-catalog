@@ -45,7 +45,7 @@
 | **KANALS** | **MW-620** | 프로 음향 마이크 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 289,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949573714) |
 | **HMH** | **SQ12** | 스피커 · PA 시스템 | 12 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949582492) |
 | **SoundKing** | **사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통** | 스피커 · PA 시스템 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13950087618) |
-| **MACKIE** | **ProFX16v3** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,129,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13951283197) |
+| **MACKIE** | **ProFX16v3** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 138,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961312987) |
 | **ALTO** | **TMD16** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13952037085) |
 | **HELVIA** | **PSQ200NET** | 특수 자재 · AV 장비 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13952090770) |
 | **MIPRO** | **ACT5801** | 프로 AV · 음향 장비 | MIPRO ACT5801 공식 정품. 조선제일상점 오디오팜에서 구매 및 설치·호환성 상담을 지원합니다. | 스토어 확인 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947798134) |

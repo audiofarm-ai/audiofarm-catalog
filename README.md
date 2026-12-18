@@ -316,7 +316,7 @@
 | **MYFIX** | **마이픽스 WE-40 이어셋 마이크** | 프로 음향 마이크 | 이어셋 마이크 (4pin type) / Shure 호환 | 87,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960929850) |
 | **MYFIX** | **WP-40B** | 프로 음향 마이크 | 타이 핀마이크 (4pin type) / Shure 호환 | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960930447) |
 | **ALTO** | **TRUEMIX800FX** | 믹서 · 단테 I/O | 8채널, 마이크 입력 4개, Alesis 멀티 FX 16종, 블루투스 5.0, USB | 242,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960931059) |
-| **MYFIX** | **마이픽스 WP-40 타이 핀마이크** | 프로 음향 마이크 | 타이 핀마이크 (4pin type) / Shure 호환 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960931773) |
+| **MYFIX** | **마이픽스 WP-40 타이 핀마이크** | 프로 음향 마이크 | 타이 핀마이크 (4pin type) / Shure 호환 | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960931773) |
 | **MYFIX** | **마이픽스 MH-10 헤드셋 마이크** | 프로 음향 마이크 | 헤드셋 마이크 / Sennheiser 호환 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960932415) |
 | **MYFIX** | **WP-10B** | 프로 음향 마이크 | 타이 핀마이크 / Sennheiser 호환 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960932885) |
 | **MYFIX** | **WP-10** | 프로 음향 마이크 | 라벨이어 핀마이크 / Sennheiser 호환 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960933393) |

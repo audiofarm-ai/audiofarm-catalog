@@ -519,6 +519,7 @@
 | **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 프로 음향 마이크 | 2C(2심), 특허쉴드, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 207,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961162850) |
 | **Seetronic** | **SAC3FCA-N-W** | 특수 자재 · AV 장비 | IP65 파워인 케이블 커넥터 20A/250V · 정격 전류 16A IEC / 20A UL · 정격 전압 250V AC IEC / 300V AC UL · 접촉 저항 ≤ 5 mΩ | 15,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961163476) |
 | **SoundKing** | **BD4600** | 믹서 · 단테 I/O | 4채널 · 600W@8Ω · 900W@4Ω · Ravenna DSP AES67 | 1,640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961164138) |
+| **BELDEN** | **YJ56878** | 프로 음향 마이크 | 2C(2심), 편조쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 595,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961164595) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

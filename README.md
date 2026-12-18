@@ -357,6 +357,7 @@
 | **MYFIX** | **Mighty5** | 스피커 · PA 시스템 | 코엑시얼 디자인 액티브 라인어레이 스피커 (8개 유닛 구성), FIR필터 탑재 / MF: 2EA x 4.75", HF: 6EA x 1.75" / RMS 440W, SPL | 87,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960969319) |
 | **ALTO** | **TS415** | 스피커 · PA 시스템 | 15인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장 | 693,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960968224) |
 | **MYFIX** | **CPA12** | 스피커 · PA 시스템 | 탑스피커 폴대 사용해서 우퍼 연결시 사용 범퍼 / Line Array Flying Bumper | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960970851) |
+| **ALTO** | **TX212S** | 스피커 · PA 시스템 | 12인치 서브우퍼, 900W 피크/450W 연속, Class D, DSP 출력 모드 6종 | 955,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960972336) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

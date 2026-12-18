@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  396,
+    "count":  397,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7414,6 +7414,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961040364",
                          "summary":  "6.35mm 모노-6.35mm 모노 케이블 10m / 길이 10m /",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 5Y-2 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 2m",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  14510,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961040990",
+                         "summary":  "3.5mm 스테레오-6.35mm 모노 x2 Y케이블 2m / 길이 2m / 100% OFC",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -685,6 +685,7 @@
 | **MACKIE** | **EM-91C** | 프로 음향 마이크 | 프로페셔널 품질 that’s affordable · Voiced 용 exceptional detail 및 versatility · 견고한 구조 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961290879) |
 | **MACKIE** | **EM-91CU** | 프로 음향 마이크 | DAW Essentials Bundle 용 Waveform OEM includes 16 강력한 plugins like Equaliser, Compressor, Reverber8, 및 Limiter | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961291626) |
 | **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 프로 음향 마이크 | DAW Essentials Bundle 용 Waveform OEM includes 16 강력한 plugins like Equaliser, Compressor, Reverber8, 및 Limiter | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961292545) |
+| **MACKIE** | **EM-USB** | 프로 음향 마이크 | DAW Essentials Bundle 용 Waveform OEM includes 16 강력한 plugins like Equaliser, Compressor, Reverber8, 및 Limiter | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961293243) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

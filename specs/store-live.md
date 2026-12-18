@@ -537,7 +537,7 @@
 | **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,275,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961194566) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-FPX-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961196534) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **HD-SDI** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,495,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205073) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **HD-SDI** | 디지털/가전 > 음향가전 > 방송음향기기 | 710,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205781) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAHDMI-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961199557) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCSF3** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961201126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCSM3** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961202432) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  637,
+    "count":  638,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11910,6 +11910,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961281175",
                          "summary":  "Flyware kit 용 mounting Mackie DRM18S 서브우퍼 · Combine",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "CK100",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  250000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961281795",
+                         "summary":  "Mackie 서브우퍼 Caster Kit (용 DRM18S Active \u0026 패시브) · Caster wheel kit 용 Mackie DRM18S 서브우퍼 · Works",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

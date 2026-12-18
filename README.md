@@ -340,6 +340,7 @@
 | **MYFIX** | **AD-20** | 프로 음향 마이크 | 안테나 동축 케이블 15M 50 | 91,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960944857) |
 | **MYFIX** | **DW-901R** | 프로 음향 마이크 | 충전식 컴팩트 인이어 세트 / 900MHz 송신기 (DW-901R) * 1개 / + 수신기 벨트팩 (DW-901B) * 1개 + 인이어 이어폰(EA-40) * 1개 | 221,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960946086) |
 | **MYFIX** | **DW-901B** | 프로 음향 마이크 | 900MHz 수신기 1개 | 210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960946824) |
+| **ALTO** | **TS12S** | 스피커 · PA 시스템 | 12인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원 | 1,234,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960947475) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

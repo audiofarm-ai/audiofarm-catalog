@@ -246,6 +246,7 @@
 - [MYFIX HW-910R 프로 음향 마이크 (330,000원)](https://smartstore.naver.com/audiofarm/products/13960883985): 900MHz 1채널 리시버
 - [MYFIX HW-900D 프로 음향 마이크 (380,000원)](https://smartstore.naver.com/audiofarm/products/13960884570): 900MHz 다이나믹 핸드 마이크
 - [MYFIX HW-900C 프로 음향 마이크 (450,000원)](https://smartstore.naver.com/audiofarm/products/13960885024): 900MHz 콘덴서 핸드 마이크
+- [MYFIX HW-900B 프로 음향 마이크 (290,000원)](https://smartstore.naver.com/audiofarm/products/13960886576): 900MHz 벨트팩
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

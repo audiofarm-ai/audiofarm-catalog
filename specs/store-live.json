@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  598,
+    "count":  599,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11142,6 +11142,26 @@
                                       "강당스피커",
                                       "매장스피커",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 ShowBox 배터리 올인원 라이브 퍼포먼스 PA",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1240000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961254293",
+                         "summary":  "2× XLR Mic Inputs · 2× 1/4\" Instrument Inputs · 스테레오 1/4\" Line Input · 3.5 mm Aux Input",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

@@ -198,6 +198,7 @@
 | **Powersoft** | **X4L DSP+ETH** | 믹서 · 단테 I/O | 4채널 · 8,200W@2Ω/ch · 300Vpeak · DSP + Ethernet · 삼상 전원 대응 | 24,800,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960723757) |
 | **Powersoft** | **Duecanali 804 DSP** | 믹서 · 단테 I/O | 2채널 · 총 800W · 채널당 400W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 3,100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960724213) |
 | **Powersoft** | **UNICA 4L 12K4** | 믹서 · 단테 I/O | 4채널 총 12,000W, 채널당 3,000W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU | 13,340,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960724764) |
+| **Powersoft** | **WMP SQUARE LEVEL White** | 특수 자재 · AV 장비 | Square, White, 로터리 레벨, GPI, 10kΩ, 최대 100m | 139,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960725138) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

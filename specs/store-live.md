@@ -18,7 +18,7 @@
 | **KANALS** | **MW-620** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 289,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949573714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ12** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949582492) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13950087618) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **ProFX16v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,129,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13951283197) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **ProFX16v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312987) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TMD16** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952037085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **PSQ200NET** | 디지털/가전 > 음향가전 > 방송음향기기 | 740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952090770) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIPRO** | **ACT5801** | 프로 AV · 음향 장비 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947798134) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

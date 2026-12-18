@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  528,
+    "count":  529,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9849,6 +9849,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961192359",
                          "summary":  "SO2M · 2CH · OM3 멀티모드 · 2m · IP65",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SOM-SOM-2CH-OM4-5A-2-B-2",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  940400,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961193103",
+                         "summary":  "SO2M · 2CH · OM4 멀티모드 · 2m · IP65",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

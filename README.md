@@ -290,7 +290,7 @@
 | **ALTO** | **LIVE2404** | 믹서 · 단테 I/O | 24채널/4버스, XLR 입력 18개, 9밴드 그래픽 EQ, USB 오디오 | 1,310,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960911051) |
 | **MYFIX** | **WS-30** | 프로 음향 마이크 | 3pin 벨트팩 전용 섹소폰(악기용) 마이크 | 227,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960911537) |
 | **MYFIX** | **WS-40** | 프로 음향 마이크 | 4pin (Shure타입) 벨트팩 전용 섹소폰(악기용) 마이크 | 227,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960912111) |
-| **MYFIX** | **CN-90S** | 프로 음향 마이크 | UHF 무선 컨퍼런스 시스템(다 채널 구즈넥 구동에도 안정적 기술 채택) / 900MHz 컨퍼런스 메인 시스템 | 2,600,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960912946) |
+| **MYFIX** | **CN-90S** | 프로 음향 마이크 | UHF 무선 컨퍼런스 시스템(다 채널 구즈넥 구동에도 안정적 기술 채택) / 900MHz 컨퍼런스 메인 시스템 | 2,861,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960912946) |
 | **MYFIX** | **CN-90C** | 프로 음향 마이크 | 900MHz 체어맨 유닛, USB-C타입 충전 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960913748) |
 | **MYFIX** | **CN-90D** | 프로 음향 마이크 | 900MHz 딜리게이트 유닛, USB-C타입 충전 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960914443) |
 | **MYFIX** | **CN-40S** | 프로 음향 마이크 | UHF 무선 컨퍼런스 시스템(다 채널 구즈넥 구동에도 안정적 기술 채택) / 900MHz 컨퍼런스 메인 시스템 | 3,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960915011) |

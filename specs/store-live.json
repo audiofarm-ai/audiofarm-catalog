@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  227,
+    "count":  228,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4292,6 +4292,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "UT-222",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  350000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960889671",
+                         "summary":  "900MHz 벨트팩",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

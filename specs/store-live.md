@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-19** · 총 **653종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-19** · 총 **654종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -658,6 +658,7 @@
 | **MACKIE** | **EM-91C** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290879) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-91CU** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961291626) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961292545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **EM-USB** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293243) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

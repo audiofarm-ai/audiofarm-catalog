@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-17** · 총 **139종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **139종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -111,7 +111,7 @@
 | **E&W** | **EX-4595 조 단위** | 디지털/가전 > 음향가전 > 방송음향기기 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958039886) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **K-RD2A 랙 서랍** | 디지털/가전 > 음향가전 > 방송음향기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958040412) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **BGM-200 BGM 앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958040991) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **AD4595** | 디지털/가전 > 음향가전 > 방송음향기기 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958041570) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **AD4595** | 디지털/가전 > 음향가전 > 방송음향기기 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960003018) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KODE** | **EZX-12P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958042214) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **RF-1UA 1U 랙 선반** | 디지털/가전 > 음향가전 > 방송음향기기 | 29,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958042805) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **CL-800 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958043339) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

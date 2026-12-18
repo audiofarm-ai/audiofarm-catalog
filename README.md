@@ -467,6 +467,7 @@
 | **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 785,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961126805) |
 | **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 606,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961127613) |
 | **Seetronic** | **CNAC-FPX** | 특수 자재 · AV 장비 | SAC3FPX 방수 커버 · 커버 재질 VMQ · 보호 등급 IP65 · 사용 온도 범위 -30°C ~ +80°C | 2,740원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961128256) |
+| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,268,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961129091) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

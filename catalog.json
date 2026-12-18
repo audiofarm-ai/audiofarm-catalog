@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  676,
+    "count":  677,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12678,6 +12678,23 @@
                                       "방송장비",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 ShowBox Footswitch ShowBox 전용 2버튼 풋스위치",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  99000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961314373",
+                         "summary":  "Two-Button 풋스위치 용 ShowBox Looper 및 FX · Connect ShowBox · 포함 1/4\" TRS cable",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

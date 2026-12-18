@@ -592,6 +592,7 @@
 | **MACKIE** | **Mix8** | 믹서 · 단테 I/O | 3-Band EQ · 8-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 2 마이크/line 입력 · 스튜디오-level audio 품질 · 2 스테레오 1/4" line 입력 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961222949) |
 | **MACKIE** | **Mix12FX** | 믹서 · 단테 I/O | 4 Mic/Line Inputs w/ Low-Cut Filters · 4 스테레오 Line 채널s · 3-Band EQ · 12 Integrated Selectable 이펙트 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961223608) |
 | **MACKIE** | **MDB-1P** | 특수 자재 · AV 장비 | 패시브 Direct Box · High-임피던스 1/4" 입력 · Thru 출력 · -15dB pad 보장 디스토션-free 성능 connecting high-level sources | 139,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961224410) |
+| **MACKIE** | **MDB-2P** | 특수 자재 · AV 장비 | High-임피던스 1/4" 입력 · Thru 출력 · -15dB pads 보장 디스토션-free 성능 connecting high-출력 sources | 172,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961225330) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

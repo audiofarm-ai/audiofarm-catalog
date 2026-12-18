@@ -582,6 +582,7 @@
 | **BELDEN** | **AP700009** | 특수 자재 · AV 장비 | STP, Cat6 & 6A, 50EA/box, 50개입 1박스 | 76,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961216363) |
 | **BELDEN** | **AP700008** | 특수 자재 · AV 장비 | UTP, Cat6, 50EA/box, 50개입 1박스 | 56,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961216819) |
 | **BELDEN** | **AP100008** | 특수 자재 · AV 장비 | UTP Tool, Cat6 & 6A, 1EA, 1개 | 47,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961217411) |
+| **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,659,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218088) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

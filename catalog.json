@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  678,
+    "count":  679,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12707,6 +12707,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961315942",
                          "summary":  "전용 롤링백 — Mackie SRM210 V-Class 또는 SRT210 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 · 이동과 상하차를 돕는 손잡이",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 SRM212V-Class/SRT212 Rolling Bag 롤링백",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  245000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961317307",
+                         "summary":  "전용 롤링백 — Mackie SRM212 V-Class 또는 SRT212 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 · 이동과 상하차를 돕는 손잡이",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

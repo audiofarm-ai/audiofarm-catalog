@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  290,
+    "count":  291,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5502,6 +5502,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960933907",
                          "summary":  "악기 변환 케이블 / Sennheiser 호환",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "WD-908F",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1160000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960934472",
+                         "summary":  "8포트 안테나 분배기 세트 / WD-908F 분배기 1개 + WA-901 액티브안테나 2개 / +연결 동축 케이블 및 전원 케이블 포함",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

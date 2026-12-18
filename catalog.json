@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  662,
+    "count":  663,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12403,6 +12403,25 @@
                                       "교회스피커",
                                       "강당스피커",
                                       "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "DL16S",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  145000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961301433",
+                         "summary":  "DL16SE Digital 믹서 가방 · 전용 가방 — Mackie DL16SE digital 믹서 · 보호 나일론 소재 · 고내구 지퍼",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
                                       "프로음향",
                                       "오디오팜"
                                   ]

@@ -613,7 +613,7 @@
 | **MACKIE** | **Thrash215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961297562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump12v4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,025,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961261299) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump15v4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,255,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961262119) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thump212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 920,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961263071) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thump212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961298952) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 959,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961263888) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM350v3** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,052,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961264513) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM450v3** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,292,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961265157) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

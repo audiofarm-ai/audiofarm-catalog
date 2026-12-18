@@ -706,6 +706,7 @@
 | **MACKIE** | **DRM-215** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DRM215 스피커 · 측면 개구부로 손잡이 접근 가능 — DRM215 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 160,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961309237) |
 | **MACKIE** | **DRM-315** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DRM315 스피커 · 측면 개구부로 손잡이 접근 가능 — DRM315 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 195,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961309797) |
 | **MACKIE** | **맥키 ProFX10v3(+) Carry Bag 전용 가방** | 믹서 · 단테 I/O | 전용 가방 — Mackie ProFX10v3+ 및 ProFX10v3 USB 오디오 믹서 · 견고한 나일론 소재로 공연·투어 중 믹서 보호 · 액세서리용 2단 외부 포켓 | 97,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961311435) |
+| **MACKIE** | **맥키 ProFX12v3(+) Carry Bag 전용 가방** | 믹서 · 단테 I/O | 전용 가방 — Mackie ProFX12v3+ 및 ProFX12v3 USB 오디오 믹서 · 견고한 나일론 소재로 공연·투어 중 믹서 보호 · 액세서리용 2단 외부 포켓 | 117,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961312202) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

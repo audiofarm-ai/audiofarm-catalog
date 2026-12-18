@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **265종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **266종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -270,6 +270,7 @@
 | **MYFIX** | **CN-40S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 3,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960915011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-40C** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,070,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960916121) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-40D** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,070,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960916921) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TRUEMIX500** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960917978) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

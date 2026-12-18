@@ -162,6 +162,7 @@
 - [Powersoft 파워소프트 Duecanali 1604 DSP 2채널 파워앰프 믹서 · 단테 I/O (3,720,000원)](https://smartstore.naver.com/audiofarm/products/13960694507): 2채널 · 총 1600W · 채널당 800W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
 - [Powersoft 파워소프트 Duecanali 1604 DSP+D 2채널 파워앰프 믹서 · 단테 I/O (3,960,000원)](https://smartstore.naver.com/audiofarm/products/13960695364): 2채널 · 총 1600W · 채널당 800W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU
 - [Powersoft 파워소프트 Duecanali 1604 DSP+ 2채널 파워앰프 믹서 · 단테 I/O (3,820,000원)](https://smartstore.naver.com/audiofarm/products/13960695929): 2채널 · 총 1600W · 채널당 800W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
+- [Powersoft 파워소프트 Duecanali 4804 DSP 2채널 파워앰프 믹서 · 단테 I/O (5,610,000원)](https://smartstore.naver.com/audiofarm/products/13960697109): 2채널 · 총 4800W · 채널당 2400W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

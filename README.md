@@ -556,6 +556,7 @@
 | **Seetronic** | **SCWF3** | 특수 자재 · AV 장비 | IP65 XLR 암 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF | 10,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961187528) |
 | **Seetronic** | **SCWM3** | 특수 자재 · AV 장비 | IP65 XLR 수 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤4 pF | 8,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961188209) |
 | **Seetronic** | **SE8FDYH-03** | 특수 자재 · AV 장비 | RJ45 D형 패널 IP65 피드스루 · 연결 방식 RJ45 · 성별(암/수) Female · 접촉 저항 < 10 mΩ | 24,960원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961188961) |
+| **Seetronic** | **SE8MC-B-1-NEW** | 특수 자재 · AV 장비 | RJ45 이더콘 케이블 커넥터 블랙 · 연결 방식 RJ45 · 성별(암/수) Male · 적용 케이블 외경 5-7mm | 5,160원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961189672) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

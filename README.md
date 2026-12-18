@@ -540,6 +540,7 @@
 | **SoundKing** | **CXA048** | 특수 자재 · AV 장비 | 출력: 8 x XLR female · RJ45 · 팬텀 지원 | 119,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961176546) |
 | **Seetronic** | **SAC3MPX** | 특수 자재 · AV 장비 | IP65 파워 수 샤시 커넥터 · 정격 전류 16A TUV RH(20A UL) · 정격 전압 250V AC TUV RH (300V AC UL) · 접촉 저항 ≤ 5 mΩ | 12,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961177064) |
 | **SoundKing** | **AI520** | 특수 자재 · AV 장비 | 4xXLR 입력/출력 · 70M CAT5E SFTP · 그라운드 리프트 | 390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961177941) |
+| **SoundKing** | **AM413** | 특수 자재 · AV 장비 | 6.35/RCA/XLR 변환 · 패시브 · 그라운드 리프트 | 71,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961179124) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

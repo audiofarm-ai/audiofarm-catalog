@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  614,
+    "count":  615,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11454,6 +11454,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961266603",
                          "summary":  "1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 44Hz – 20kHz · 최대 SPL: 132 dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 SRT215 파워드 스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1860000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961267259",
+                         "summary":  "1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 42Hz – 20kHz · 최대 SPL: 133 dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

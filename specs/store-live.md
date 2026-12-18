@@ -242,7 +242,7 @@
 | **MYFIX** | **GW-902R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 397,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960897514) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **GW-901HA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960897995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **GW-901B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960898578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **GW-901C** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899145) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **GW-901C** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 309,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899145) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery** | 디지털/가전 > 음향가전 > 방송음향기기 | 6,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899867) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 GW-42M 구즈넥** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 18650 2P Case Battery 2P Case** | 디지털/가전 > 음향가전 > 방송음향기기 | 11,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900852) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

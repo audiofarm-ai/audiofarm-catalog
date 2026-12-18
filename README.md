@@ -579,6 +579,7 @@
 | **BELDEN** | **Cat6A** | 특수 자재 · AV 장비 | Cat6A(Cat7급), S/FTP, Flexible 무대용, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 493,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961214271) |
 | **BELDEN** | **CI6522** | 특수 자재 · AV 장비 | Cat6, SF/UTP, GREY, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 449,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215034) |
 | **BELDEN** | **Cat6** | 특수 자재 · AV 장비 | Cat6, U/UTP, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 228,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215820) |
+| **BELDEN** | **AP700009** | 특수 자재 · AV 장비 | STP, Cat6 & 6A, 50EA/box, 50개입 1박스 | 76,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961216363) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  450,
+    "count":  451,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8448,6 +8448,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "MBB75DFG",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  14620,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961140205",
+                         "summary":  "75Ω BNC 샤시 D형 니켈 금접점 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤3mΩ(inner) , ≤2mΩ (outer)",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

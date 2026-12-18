@@ -691,6 +691,7 @@
 | **MACKIE** | **PF-100** | 프로 음향 마이크 | PF-100 Pop Screen 용 EM Series 마이크s · Pop 필터 용 Mackie EM Series 마이크s | 74,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961295451) |
 | **MACKIE** | **맥키 ShowBox Gigbag 전용 가방** | 특수 자재 · AV 장비 | Gig 가방 용 ShowBox 및 Accessories | 165,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961296082) |
 | **MACKIE** | **맥키 Thrash212/GO Bag 전용 가방** | 스피커 · PA 시스템 | 전용 가방 — Mackie Thrash212 또는 Thrash212 GO 스피커 · 견고한 원단 유지 speaker 보호ed · 액세서리용 전면 포켓 · 이동용 견고한 손잡이 | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961296885) |
+| **MACKIE** | **맥키 Thump GO Bag 전용 가방** | 스피커 · PA 시스템 | Gig 가방 용 Thump GO 스피커 · 전용 가방 — Mackie Thump GO 배터리-파워드 speaker · Protect 포터블 PA speaker moving place place | 138,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961298244) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

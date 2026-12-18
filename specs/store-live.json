@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  514,
+    "count":  515,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9605,6 +9605,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961182414",
                          "summary":  "스테인리스 XLR 암 은접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤4pF",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "CXA051",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  59000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961183063",
+                         "summary":  "C타입 입력 · XLR 출력 · 볼륨 조절",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

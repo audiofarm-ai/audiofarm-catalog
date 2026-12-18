@@ -318,6 +318,7 @@
 - [MYFIX WA-901 프로 음향 마이크 (298,000원)](https://smartstore.naver.com/audiofarm/products/13960937691): 지향성 액티브 안테나
 - [MYFIX WA-801 프로 음향 마이크 (298,000원)](https://smartstore.naver.com/audiofarm/products/13960938418): 무지향성 액티브 안테나
 - [MYFIX WA-701 프로 음향 마이크 (276,000원)](https://smartstore.naver.com/audiofarm/products/13960938942): 지향성 패시브 안테나 (컴바이너 전용)
+- [MYFIX AP-1 프로 음향 마이크 (188,000원)](https://smartstore.naver.com/audiofarm/products/13960939462): 안테나 부스터, 500MHz-1GHz
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

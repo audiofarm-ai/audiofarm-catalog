@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  325,
+    "count":  326,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6127,6 +6127,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960970851",
                          "summary":  "탑스피커 폴대 사용해서 우퍼 연결시 사용 범퍼 / Line Array Flying Bumper",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "ALTO",
+                         "model":  "TX212S",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  955000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960972336",
+                         "summary":  "12인치 서브우퍼, 900W 피크/450W 연속, Class D, DSP 출력 모드 6종",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

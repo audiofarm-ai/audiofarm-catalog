@@ -271,6 +271,7 @@
 | **MYFIX** | **GW-901HA** | 프로 음향 마이크 | 다이나믹 핸드 마이크 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960897995) |
 | **MYFIX** | **GW-901B** | 프로 음향 마이크 | 벨트팩 + 핀마이크 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960898578) |
 | **MYFIX** | **GW-901C** | 프로 음향 마이크 | 구즈넥(57cm) + 무선 베이스 | 280,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960899145) |
+| **MYFIX** | **마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery** | 프로 음향 마이크 | 핸드, 벨트팩 내장 Battery | 6,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960899867) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

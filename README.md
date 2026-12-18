@@ -173,6 +173,7 @@
 | **HMH** | **DA-29 랙마운트 파워앰프** | 스피커 · PA 시스템 | 랙마운트형 파워앰프 · 블랙 | 1,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958065002) |
 | **E&W** | **K-RD2A** | 특수 자재 · AV 장비 | E&W K-RD2A | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960005204) |
 | **Powersoft** | **파워소프트 Duecanali 1604 DSP 2채널 파워앰프** | 믹서 · 단테 I/O | 2채널 · 총 1600W · 채널당 800W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 3,720,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960694507) |
+| **Powersoft** | **파워소프트 Duecanali 1604 DSP+D 2채널 파워앰프** | 믹서 · 단테 I/O | 2채널 · 총 1600W · 채널당 800W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU | 3,960,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960695364) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

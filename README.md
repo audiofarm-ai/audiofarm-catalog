@@ -322,6 +322,7 @@
 | **MYFIX** | **WP-10B** | 프로 음향 마이크 | 타이 핀마이크 / Sennheiser 호환 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960932885) |
 | **MYFIX** | **WP-10** | 프로 음향 마이크 | 라벨이어 핀마이크 / Sennheiser 호환 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960933393) |
 | **MYFIX** | **WI-10** | 프로 음향 마이크 | 악기 변환 케이블 / Sennheiser 호환 | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960933907) |
+| **MYFIX** | **WD-908F** | 프로 음향 마이크 | 8포트 안테나 분배기 세트 / WD-908F 분배기 1개 + WA-901 액티브안테나 2개 / +연결 동축 케이블 및 전원 케이블 포함 | 1,160,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960934472) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

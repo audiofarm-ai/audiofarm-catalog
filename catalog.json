@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  660,
+    "count":  661,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12357,6 +12357,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961298244",
                          "summary":  "Gig 가방 용 Thump GO 스피커 · 전용 가방 — Mackie Thump GO 배터리-파워드 speaker · Protect 포터블 PA speaker moving place place",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 DLM8 Bag 전용 가방",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  121000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961300202",
+                         "summary":  "Speaker 가방 용 DLM8 스피커 · 전용 가방 — Mackie DLM8 액티브 스피커 · 프로 투어용 고내구 소재 · 가방 전체를 감싸는 지퍼 구조",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

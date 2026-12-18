@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  647,
+    "count":  648,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12112,6 +12112,24 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "HM-400",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  460000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961288755",
+                         "summary":  "4채널 헤드폰 앰프, 19인치 랙마운트 1U · 헤드폰 출력 총 12개 (채널당 3개) · 채널별 Aux 입력과 밸런스 컨트롤로 메인/Aux 믹스 · 채널별 뮤트 · 스테레오/2채널 모드 스위치",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

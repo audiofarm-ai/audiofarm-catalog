@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  565,
+    "count":  566,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10498,6 +10498,24 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "HM-4",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  100000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961228571",
+                         "summary":  "4-채널 헤드폰 Amplifier · Share single 스테레오 source · 최대 4 pairs 헤드폰s · 파워드 via 포함 12v AC adapter",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

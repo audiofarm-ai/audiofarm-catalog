@@ -513,6 +513,7 @@
 - [HMH SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함) 믹서 · 단테 I/O (463,000원)](https://smartstore.naver.com/audiofarm/products/13961167531): Mono 6+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어
 - [BELDEN 벨덴 9451 2심 22AWG 랙배선 호일쉴드 케이블 300M 1롤 특수 자재 · AV 장비 (315,000원)](https://smartstore.naver.com/audiofarm/products/13961168301): 2C(2심), 호일쉴드, 랙배선용, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [Seetronic SAC3FPX 특수 자재 · AV 장비 (13,300원)](https://smartstore.naver.com/audiofarm/products/13961168792): IP65 파워 암 샤시 커넥터 · 정격 전류 16A TUV RH(20A UL) · 정격 전압 250V AC TUV RH (300V AC UL) · 접촉 저항 ≤ 5 mΩ
+- [SoundKing 사운드킹 KG12+RM 12채널 아날로그 믹서 (랙마운트 포함) 믹서 · 단테 I/O (551,000원)](https://smartstore.naver.com/audiofarm/products/13961169302): Mono 8+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **539종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **540종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -544,6 +544,7 @@
 | **Seetronic** | **SL4MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,280원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961203636) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 4855RBUHD3 12G 4K UHD 2.6C용 BNC 커넥터 50개입** | 디지털/가전 > 음향가전 > 방송음향기기 | 310,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961206468) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 4694RBUHD3 12G 4K UHD 4.6C용 BNC 커넥터 50개입** | 디지털/가전 > 음향가전 > 방송음향기기 | 313,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961207390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 7804S 광섬유 구리 전원 하이브리드 카메라 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,500,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961208125) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

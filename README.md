@@ -211,6 +211,7 @@
 | **Powersoft** | **WMP DECORA LEVEL BK+WH** | 특수 자재 · AV 장비 | Decora, Black+White 동봉, 로터리 레벨, GPI, 10kΩ, 최대 100m | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960730813) |
 | **Powersoft** | **Mezzo 604 AD** | 믹서 · 단테 I/O | 4채널 · 총 600W · 채널당 150W @ 4Ω · 70V 150W/100V 125W · 내장 DSP · Dante/AES67 | 2,740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960731366) |
 | **Powersoft** | **WMP DECORA 4POS SELECTOR BK+WH** | 특수 자재 · AV 장비 | Decora, Black+White 동봉, 4포지션 로터리 스위치, GPI, 10kΩ, 최대 100m | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960731927) |
+| **Powersoft** | **X8 DSP+ETH** | 믹서 · 단테 I/O | 8채널 · 5,200W@2Ω/ch · 2RU · DSP + Ethernet · 삼상 전원 대응 | 21,720,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960732373) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

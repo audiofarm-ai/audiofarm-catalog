@@ -263,7 +263,7 @@
 | **ALTO** | **LIVE2404** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WS-30** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 227,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911537) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WS-40** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 227,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912111) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CN-90S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912946) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CN-90S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,861,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912946) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-90C** | 디지털/가전 > 음향가전 > 방송음향기기 | 710,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960913748) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-90D** | 디지털/가전 > 음향가전 > 방송음향기기 | 710,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960914443) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-40S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 3,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960915011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

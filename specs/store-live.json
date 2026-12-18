@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  252,
+    "count":  253,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4769,6 +4769,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960907947",
                          "summary":  "4채널 다이나믹 핸드마이크 세트(USB-C 전원 구동 가능) / 900MHz 리시버 (FR-4R) * 1개 / + 다이나믹 핸드 (FR-4H) * 4개",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "FR-4H",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  170000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960908430",
+                         "summary":  "900MHz 다이나믹 핸드 마이크",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

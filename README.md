@@ -392,6 +392,7 @@
 | **MYFIX** | **PM-350** | 특수 자재 · AV 장비 | RMS 850W, 6 zone, FM, Bluetooth, USB/SD | 1,805,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961012757) |
 | **MYFIX** | **PS-120** | 특수 자재 · AV 장비 | RMS 120W, 2 zone, FM, Bluetooth, USB/SD | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961013633) |
 | **MYFIX** | **PS-240** | 특수 자재 · AV 장비 | RMS 240W, 2 zone, FM, Bluetooth, USB/SD | 848,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961014327) |
+| **MYFIX** | **RM-80** | 특수 자재 · AV 장비 | 8 channel, with rack mount | 1,343,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961014999) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

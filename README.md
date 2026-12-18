@@ -295,6 +295,7 @@
 | **MYFIX** | **CN-90C** | 프로 음향 마이크 | 900MHz 체어맨 유닛, USB-C타입 충전 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960913748) |
 | **MYFIX** | **CN-90D** | 프로 음향 마이크 | 900MHz 딜리게이트 유닛, USB-C타입 충전 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960914443) |
 | **MYFIX** | **CN-40S** | 프로 음향 마이크 | UHF 무선 컨퍼런스 시스템(다 채널 구즈넥 구동에도 안정적 기술 채택) / 900MHz 컨퍼런스 메인 시스템 | 3,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960915011) |
+| **MYFIX** | **CN-40C** | 프로 음향 마이크 | 900MHz 체어맨 유닛, USB-C타입 충전 / 18650 배터리 탈 부착 가능 | 1,070,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960916121) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

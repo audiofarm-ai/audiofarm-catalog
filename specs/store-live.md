@@ -245,7 +245,7 @@
 | **MYFIX** | **GW-901C** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 309,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899145) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery** | 디지털/가전 > 음향가전 > 방송음향기기 | 6,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899867) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 GW-42M 구즈넥** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 18650 2P Case Battery 2P Case** | 디지털/가전 > 음향가전 > 방송음향기기 | 11,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900852) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 18650 2P Case Battery 2P Case** | 디지털/가전 > 음향가전 > 방송음향기기 | 12,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900852) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-902R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960902726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **알토 BUSKER 버스커 충전식 블루투스 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 455,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960901798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-901HA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903222) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

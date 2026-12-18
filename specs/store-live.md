@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **404종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **405종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -409,6 +409,7 @@
 | **MYFIX** | **RY-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 14,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044188) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RY-3** | 디지털/가전 > 음향가전 > 방송음향기기 | 16,820원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 1811A 8심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,875,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961045263) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **RY-5** | 디지털/가전 > 음향가전 > 방송음향기기 | 22,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

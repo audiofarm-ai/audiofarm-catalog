@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  556,
+    "count":  557,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10333,6 +10333,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "Mix5",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  110000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961222034",
+                         "summary":  "1 Mic/Line Input 및 2 스테레오 Line Inputs · 2-Band EQ · 5-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 1 마이크/line 입력",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

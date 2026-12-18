@@ -251,7 +251,7 @@
 | **ALTO** | **알토 BUSKER 버스커 충전식 블루투스 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 455,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960901798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-901HA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903222) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-901B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903837) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **BW-2R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 288,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960904317) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **BW-2R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BW-1R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 177,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960904790) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---

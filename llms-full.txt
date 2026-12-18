@@ -437,6 +437,7 @@
 - [BELDEN 벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 300M 1롤 스피커 · PA 시스템 (2,918,200원)](https://smartstore.naver.com/audiofarm/products/13961051813): 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [MYFIX ST-67 스피커 · PA 시스템 (168,200원)](https://smartstore.naver.com/audiofarm/products/13961052478): Speaker cable 100M Roll / size: 3.1x6.7mm / 100%CCA 50pcsx2 black
 - [MYFIX ST-72 스피커 · PA 시스템 (244,100원)](https://smartstore.naver.com/audiofarm/products/13961066578): Speaker cable 100M Roll / size: 3.35x7.2mm / 100%CCA 85pcsx2 black
+- [MYFIX SB-76 스피커 · PA 시스템 (300,200원)](https://smartstore.naver.com/audiofarm/products/13961067172): Speaker cable 100M Roll / O.D.7.6mm / 0.2 CCA*48pcsx1.5mm2
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

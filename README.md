@@ -153,7 +153,7 @@
 | **PL-AUDIO** | **F151PRO** | 스피커 · PA 시스템 | 대형 포인트소스 캐비닛 · 전면 풀그릴 · 블랙 | 4,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958049331) |
 | **E&W** | **RD3UA** | 특수 자재 · AV 장비 | E&W RD3UA | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960005970) |
 | **KODE** | **KDI-TWO 패시브 DI 박스** | 특수 자재 · AV 장비 | 패시브 다이렉트 박스(DI) | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958050933) |
-| **E&W** | **GMB500** | 프로 음향 마이크 | 유선 구즈넥 · 콘덴서 · 단일지향성 · 베이스 일체형 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958051579) |
+| **E&W** | **GMB500** | 프로 음향 마이크 | 유선 구즈넥 · 콘덴서 · 단일지향성 · 베이스 일체형 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960008954) |
 | **HMH** | **QW18 서브우퍼 스피커** | 스피커 · PA 시스템 | 서브우퍼 캐비닛 · 측면 핸들 · 블랙 | 2,140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958052174) |
 | **HMH** | **K-550 2채널 파워앰프** | 스피커 · PA 시스템 | 2채널 파워앰프 · 랙 장착형 · 채널별 볼륨 조절 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958052974) |
 | **E&W** | **GB-200 구즈넥 마이크 베이스** | 프로 음향 마이크 | 구즈넥 마이크용 베이스 · 탁상형 · 블랙 | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960008277) |

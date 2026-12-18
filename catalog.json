@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  242,
+    "count":  243,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4580,6 +4580,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "LW-902R",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  350000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960901377",
+                         "summary":  "보급형 2채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (LW-902R) * 1개 / + 다이나믹 핸드 (LW-901HA) * 2개",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

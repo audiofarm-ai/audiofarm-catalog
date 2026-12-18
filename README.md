@@ -524,6 +524,7 @@
 | **SoundKing** | **사운드킹 KG08+RM 8채널 아날로그 믹서 (랙마운트 포함)** | 믹서 · 단테 I/O | Mono 4+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어 | 387,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961165792) |
 | **Seetronic** | **SAC3FCB-N-W** | 특수 자재 · AV 장비 | IP65 파워아웃 케이블 커넥터 20A/250V · 정격 전류 16A IEC / 20A UL · 정격 전압 250V AC IEC / 300V AC UL · 접촉 저항 ≤ 5 mΩ | 15,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961166938) |
 | **HMH** | **SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함)** | 믹서 · 단테 I/O | Mono 6+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어 | 463,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961167531) |
+| **BELDEN** | **벨덴 9451 2심 22AWG 랙배선 호일쉴드 케이블 300M 1롤** | 특수 자재 · AV 장비 | 2C(2심), 호일쉴드, 랙배선용, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 315,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961168301) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

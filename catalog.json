@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  299,
+    "count":  300,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5658,6 +5658,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960940648",
                          "summary":  "안테나 브라켓 _ 벽부형",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "AB-20",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  131000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960941099",
+                         "summary":  "안테나 브라켓 _ 롱 벽부형 또는 스탠드 타입",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

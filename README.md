@@ -255,6 +255,7 @@
 | **MYFIX** | **HW-920R** | 프로 음향 마이크 | 상급 2채널 다이나믹 무선마이크 세트 (스위칭 기능, 스펙트럼 아날라이저) / 900MHz 리시버 (HW-920R) * 1개 / + 다이나믹 핸드 (HW-900D) * 2 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960883418) |
 | **MYFIX** | **HW-910R** | 프로 음향 마이크 | 900MHz 1채널 리시버 | 330,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960883985) |
 | **MYFIX** | **HW-900D** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960884570) |
+| **MYFIX** | **HW-900C** | 프로 음향 마이크 | 900MHz 콘덴서 핸드 마이크 | 450,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960885024) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

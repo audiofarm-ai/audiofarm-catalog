@@ -679,6 +679,7 @@
 | **MYFIX** | **MACKIE MC-250** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286711) |
 | **MYFIX** | **MACKIE MC-350** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961287385) |
 | **MACKIE** | **MC-450** | 특수 자재 · AV 장비 | High-headroom, reference-품질 42mm transducers provide accurate reproduction mix 및 음악 | 770,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961288126) |
+| **MACKIE** | **HM-400** | 믹서 · 단테 I/O | 4채널 헤드폰 앰프, 19인치 랙마운트 1U · 헤드폰 출력 총 12개 (채널당 3개) · 채널별 Aux 입력과 밸런스 컨트롤로 메인/Aux 믹스 · 채널별 뮤트 · 스테레오/2채널 모드 스위치 | 460,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961288755) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

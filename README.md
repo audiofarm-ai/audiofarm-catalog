@@ -630,6 +630,7 @@
 | **MACKIE** | **CR5BT** | 스피커 · PA 시스템 | 100 watts RMS bi-amplified Class D 앰프 출력 · TRS, RCA 및 3.5 mm 입력 · 5.25" 우븐 우퍼 | 309,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961251521) |
 | **MACKIE** | **CR8BT** | 스피커 · PA 시스템 | Mackie CR8BT 8" 파워드 스튜디오 모니터s · 조절 가능 Tone Knob 및 Bluetooth · 140 watts RMS bi-amplified Class D 앰프 출력 | 437,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961252598) |
 | **MACKIE** | **CR8SBT** | 스피커 · PA 시스템 | 100 watts RMS Class D 앰프 출력 · 8” 폴리프로필렌 우퍼 및 커스텀-tuned ports 용 deep bass extension | 315,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961253423) |
+| **MACKIE** | **맥키 ShowBox 배터리 올인원 라이브 퍼포먼스 PA** | 스피커 · PA 시스템 | 2× XLR Mic Inputs · 2× 1/4" Instrument Inputs · 스테레오 1/4" Line Input · 3.5 mm Aux Input | 1,240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961254293) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

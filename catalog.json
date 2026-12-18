@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  150,
+    "count":  151,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2901,6 +2901,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960716658",
                          "summary":  "2채널 · 총 6400W · 채널당 3200W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "UNICA 8M 8K8",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  12640000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960717230",
+                         "summary":  "8채널 총 8,000W, 채널당 1,000W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

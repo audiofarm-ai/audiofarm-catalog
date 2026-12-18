@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  363,
+    "count":  364,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6812,6 +6812,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961016539",
                          "summary":  "6채널 Mixer (랙날개 포함) / 4Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, US",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "FX-308",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  782000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961017541",
+                         "summary":  "8채널 Mixer (랙날개 포함) / 6Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, US",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

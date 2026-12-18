@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  522,
+    "count":  523,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9744,6 +9744,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961187528",
                          "summary":  "IP65 XLR 암 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SCWM3",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  8900,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961188209",
+                         "summary":  "IP65 XLR 수 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤4 pF",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

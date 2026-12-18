@@ -447,6 +447,7 @@
 - [BELDEN 벨덴 5102UP 4심 14AWG 스피커 케이블 300M 1롤 스피커 · PA 시스템 (1,792,900원)](https://smartstore.naver.com/audiofarm/products/13961076714): 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 5102UP 4심 14AWG 스피커 케이블 100M 1롤 스피커 · PA 시스템 (554,300원)](https://smartstore.naver.com/audiofarm/products/13961077769): 4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤 스피커 · PA 시스템 (1,042,700원)](https://smartstore.naver.com/audiofarm/products/13961078573): 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
+- [SoundKing GL26A-T 스피커 · PA 시스템 (2,190,000원)](https://smartstore.naver.com/audiofarm/products/13961079384): 8x1인치 HF+2x6.5인치 LF · 400W+150W · 최대129dB · 8.5kg
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -422,7 +422,7 @@
 | **MYFIX** | **ST-72** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 244,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961066578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **SB-76** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 300,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961067172) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **SB-96** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 775,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961068499) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MB-60** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 343,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961069184) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MB-60** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961069861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

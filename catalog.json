@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  285,
+    "count":  286,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5402,6 +5402,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960931059",
                          "summary":  "8채널, 마이크 입력 4개, Alesis 멀티 FX 16종, 블루투스 5.0, USB",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 WP-40 타이 핀마이크",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  59000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960931773",
+                         "summary":  "타이 핀마이크 (4pin type) / Shure 호환",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

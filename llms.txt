@@ -505,6 +505,7 @@
 - [SoundKing BD4450 믹서 · 단테 I/O (1,310,000원)](https://smartstore.naver.com/audiofarm/products/13961162319): 4채널 · 450W@8Ω · 675W@4Ω · Ravenna DSP AES67
 - [BELDEN 벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤 프로 음향 마이크 (207,800원)](https://smartstore.naver.com/audiofarm/products/13961162850): 2C(2심), 특허쉴드, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [Seetronic SAC3FCA-N-W 특수 자재 · AV 장비 (15,500원)](https://smartstore.naver.com/audiofarm/products/13961163476): IP65 파워인 케이블 커넥터 20A/250V · 정격 전류 16A IEC / 20A UL · 정격 전압 250V AC IEC / 300V AC UL · 접촉 저항 ≤ 5 mΩ
+- [SoundKing BD4600 믹서 · 단테 I/O (1,640,000원)](https://smartstore.naver.com/audiofarm/products/13961164138): 4채널 · 600W@8Ω · 900W@4Ω · Ravenna DSP AES67
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -523,6 +523,7 @@
 - [SoundKing MIX04-AU 믹서 · 단테 I/O (188,000원)](https://smartstore.naver.com/audiofarm/products/13961172239): Mono 4+Stereo 2+AUX 1 · TRS 출력 · USB 오디오
 - [Seetronic SAC3MPA-N-W 특수 자재 · AV 장비 (7,360원)](https://smartstore.naver.com/audiofarm/products/13961172741): IP65 파워인 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ
 - [SoundKing CXA046 특수 자재 · AV 장비 (119,000원)](https://smartstore.naver.com/audiofarm/products/13961173500): 입력 4xXLR-M+출력 4xXLR-F · RJ45 · 팬텀 지원
+- [Seetronic SAC3MPB 특수 자재 · AV 장비 (7,360원)](https://smartstore.naver.com/audiofarm/products/13961174090): 파워아웃 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

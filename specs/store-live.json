@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  627,
+    "count":  628,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11714,6 +11714,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961275102",
                          "summary":  "500W Continuous 전원 @8 ohms 당 채널 · 750W Continuous 전원 @4 ohms 당 채널 · 1500W continuous 전원 @ 8 ohms bridged",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "MX3500",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1660000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961275602",
+                         "summary":  "1000W Continuous 전원 @ 8 ohms 당 채널 · 1350W Continuous 전원 @ 4 ohms 당 채널 · 2700W continuous 전원 @ 8 ohms bridged",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

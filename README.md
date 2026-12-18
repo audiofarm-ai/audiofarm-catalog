@@ -253,7 +253,7 @@
 | **Powersoft** | **T302 A** | 믹서 · 단테 I/O | 2채널 · 총 3000W · 1500W/ch @ 4Ω · 1200W/ch @ 8Ω · DSP | 4,780,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960753786) |
 | **MYFIX** | **HW-920R** | 프로 음향 마이크 | 상급 2채널 다이나믹 무선마이크 세트 (스위칭 기능, 스펙트럼 아날라이저) / 900MHz 리시버 (HW-920R) * 1개 / + 다이나믹 핸드 (HW-900D) * 2 | 1,380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960886011) |
 | **MYFIX** | **HW-910R** | 프로 음향 마이크 | 900MHz 1채널 리시버 | 870,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960887085) |
-| **MYFIX** | **HW-900D** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960884570) |
+| **MYFIX** | **HW-900D** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 419,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960884570) |
 | **MYFIX** | **HW-900C** | 프로 음향 마이크 | 900MHz 콘덴서 핸드 마이크 | 496,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960885024) |
 | **MYFIX** | **HW-900B** | 프로 음향 마이크 | 900MHz 벨트팩 | 290,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960886576) |
 | **MYFIX** | **UR-222D** | 프로 음향 마이크 | 상급 2채널 다이나믹 무선마이크 세트 (Relacart x Myfix Collaboration) / 900MHz 리시버 (UR-222D) * 1개 / + 다이나믹 핸드 ( | 810,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960888701) |

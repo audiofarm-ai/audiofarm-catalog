@@ -486,6 +486,7 @@
 | **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 834,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961140915) |
 | **Seetronic** | **MJ3F2C** | 특수 자재 · AV 장비 | XLR 수 샤시 3핀 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4 pF | 5,160원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961141592) |
 | **SoundKing** | **KC15D** | 스피커 · PA 시스템 | 1.73인치 HF+15인치 LF · 300W+50W · 129dB | 2,290,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961142160) |
+| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 412,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961143163) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

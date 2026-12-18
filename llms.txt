@@ -453,6 +453,7 @@
 - [SoundKing P118 스피커 · PA 시스템 (7,990,000원)](https://smartstore.naver.com/audiofarm/products/13961126333): TOP 16x1인치+4x5인치 · SUB 18인치 · 800W+800W · 132dB
 - [BELDEN 벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 150M 1롤 스피커 · PA 시스템 (785,000원)](https://smartstore.naver.com/audiofarm/products/13961126805): 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 100M 1롤 스피커 · PA 시스템 (606,000원)](https://smartstore.naver.com/audiofarm/products/13961127613): 2C(2심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2
+- [Seetronic CNAC-FPX 특수 자재 · AV 장비 (2,740원)](https://smartstore.naver.com/audiofarm/products/13961128256): SAC3FPX 방수 커버 · 커버 재질 VMQ · 보호 등급 IP65 · 사용 온도 범위 -30°C ~ +80°C
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

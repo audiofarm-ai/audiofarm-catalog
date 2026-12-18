@@ -646,6 +646,7 @@
 | **MACKIE** | **SRM450v3** | 스피커 · PA 시스템 | 내장 2-채널 믹서 · 1000W system 전원 paired · 커스텀 transducers deliver gig-level volumes · room 예비 | 1,292,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961265157) |
 | **MACKIE** | **맥키 SRT210 파워드 스피커** | 스피커 · PA 시스템 | 1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 47Hz – 20kHz · 최대 SPL: 128 dB | 1,296,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961265838) |
 | **MACKIE** | **맥키 SRT212 파워드 스피커** | 스피커 · PA 시스템 | 1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 44Hz – 20kHz · 최대 SPL: 132 dB | 1,513,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961266603) |
+| **MACKIE** | **맥키 SRT215 파워드 스피커** | 스피커 · PA 시스템 | 1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 42Hz – 20kHz · 최대 SPL: 133 dB | 1,860,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961267259) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

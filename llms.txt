@@ -342,6 +342,7 @@
 - [MYFIX Mighty6 스피커 · PA 시스템 (848,000원)](https://smartstore.naver.com/audiofarm/products/13960961540): 코엑시얼 디자인 액티브 라인어레이 스피커 (12개 유닛 구성), FIR필터 탑재 / MF: 6EA x 4.2", HF: 6EA x 2" / RMS 1,000W, SPL 1
 - [ALTO TS412 스피커 · PA 시스템 (645,500원)](https://smartstore.naver.com/audiofarm/products/13960962194): 12인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장
 - [MYFIX Mighty5 스피커 · PA 시스템 (87,000원)](https://smartstore.naver.com/audiofarm/products/13960967563): 코엑시얼 디자인 액티브 라인어레이 스피커 (8개 유닛 구성), FIR필터 탑재 / MF: 2EA x 4.75", HF: 6EA x 1.75" / RMS 440W, SPL
+- [ALTO TS415 스피커 · PA 시스템 (693,000원)](https://smartstore.naver.com/audiofarm/products/13960968224): 15인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  366,
+    "count":  367,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6871,6 +6871,25 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961019501",
                          "summary":  "8채널 파워드 믹서 (하드케이스 장착형) / 500W*2, 8 channel, 하드케이스",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "BXP-310",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1068000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961020739",
+                         "summary":  "10채널 파워드 믹서 (랙 장착형) / 300W*2, 10 channel",
                          "tags":  [
                                       "음향믹서",
                                       "디지털믹서",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  302,
+    "count":  303,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5712,6 +5712,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960942416",
                          "summary":  "안테나 동축 케이블 5M 50",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "AO-50",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  26500,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960943060",
+                         "summary":  "안테나 동축 연장케이블 RG-58 50 / 0.5m",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

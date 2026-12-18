@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  414,
+    "count":  415,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7738,6 +7738,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961052478",
                          "summary":  "Speaker cable 100M Roll / size: 3.1x6.7mm / 100%CCA 50pcsx2 black",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "ST-72",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  244100,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961066578",
+                         "summary":  "Speaker cable 100M Roll / size: 3.35x7.2mm / 100%CCA 85pcsx2 black",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

@@ -493,6 +493,7 @@
 - [SoundKing BA4450 믹서 · 단테 I/O (1,200,000원)](https://smartstore.naver.com/audiofarm/products/13961152512): 4채널 · 450W@8Ω · 675W@4Ω · XLR/SPEAKON
 - [Seetronic MP3X-B 특수 자재 · AV 장비 (5,600원)](https://smartstore.naver.com/audiofarm/products/13961153240): 6.35 스테레오 플러그 블랙 · 용도 케이블 제작용 폰 플러그 · 제조사 Seetronic · 판매 단위 1개
 - [SoundKing BA4600 믹서 · 단테 I/O (1,310,000원)](https://smartstore.naver.com/audiofarm/products/13961153995): 4채널 · 600W@8Ω · 900W@4Ω · XLR/SPEAKON
+- [Seetronic MT380 스피커 · PA 시스템 (4,720원)](https://smartstore.naver.com/audiofarm/products/13961154544): RCA 플러그 블랙 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

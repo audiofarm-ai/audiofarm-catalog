@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  509,
+    "count":  510,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9520,6 +9520,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961179124",
                          "summary":  "6.35/RCA/XLR 변환 · 패시브 · 그라운드 리프트",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SAUSB-W-B",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  25180,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961179934",
+                         "summary":  "USB A-B D형 블랙 · 연결 방식 USB · 성별(암/수) Female · 절연 저항 ≥ 100 MΩ",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

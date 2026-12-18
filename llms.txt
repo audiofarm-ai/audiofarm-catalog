@@ -426,6 +426,7 @@
 - [MYFIX RY-5 특수 자재 · AV 장비 (22,100원)](https://smartstore.naver.com/audiofarm/products/13961046110): 3.5mm 스테레오-RCA x2 Y케이블 5m / 길이 5m /
 - [MYFIX RY-10 특수 자재 · AV 장비 (36,950원)](https://smartstore.naver.com/audiofarm/products/13961046651): 3.5mm 스테레오-RCA x2 Y케이블 10m / 길이 10m /
 - [MYFIX 마이픽스 CY-1.5 2 RCA-C타입 오디오 케이블 1.5m 특수 자재 · AV 장비 (34,310원)](https://smartstore.naver.com/audiofarm/products/13961047299): 2 RCA-C타입 오디오 케이블 1.5m / 길이 1.5m / Audio Cable
+- [MYFIX CY-3 특수 자재 · AV 장비 (37,280원)](https://smartstore.naver.com/audiofarm/products/13961048255): 2 RCA-C타입 오디오 케이블 3m / 길이 3m / (2 RCA - C Type )
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

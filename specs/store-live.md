@@ -609,7 +609,7 @@
 | **MACKIE** | **SRM150** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 641,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961256456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash12v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 795,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257287) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash15v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 910,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257990) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thrash212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 580,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961258785) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thrash212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961260354) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 754,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961259635) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---

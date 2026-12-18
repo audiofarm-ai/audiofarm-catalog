@@ -549,7 +549,7 @@
 | **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 402,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961209657) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,346,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961210457) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,168,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961211136) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **Cat6A** | 디지털/가전 > 음향가전 > 방송음향기기 | 196,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961213473) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **Cat6A** | 디지털/가전 > 음향가전 > 방송음향기기 | 493,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961214271) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

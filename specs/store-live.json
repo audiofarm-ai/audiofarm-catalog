@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  671,
+    "count":  672,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12573,6 +12573,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961308456",
                          "summary":  "전용 슬립 커버 — Mackie DRM18S 서브우퍼 · 측면 개구부로 손잡이 접근 가능 — DRM18S 서브우퍼 · 보관·이동 중 서브우퍼 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "DRM-215",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  160000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961309237",
+                         "summary":  "전용 슬립 커버 — Mackie DRM215 스피커 · 측면 개구부로 손잡이 접근 가능 — DRM215 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

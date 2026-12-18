@@ -609,6 +609,7 @@
 | **MACKIE** | **ProFX6v3** | 믹서 · 단테 I/O | 48-volt 팬텀 파워 · Route Audio 채널 3/4 · 2x4 192 kHz USB 녹음 · 6-채널 USB 믹서 | 420,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961234848) |
 | **MACKIE** | **ProFX10v3** | 믹서 · 단테 I/O | 48-volt 팬텀 파워 · Route Audio 채널 3/4 · 10-채널 USB 믹서 · four 저노이즈, 고헤드룸 Onyx 프리앰프 that provide 60dB 게인 | 610,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961235493) |
 | **MACKIE** | **ProFX12v3** | 믹서 · 단테 I/O | 48-volt 팬텀 파워 · Route Audio 채널 3/4 · 2x4 192 kHz USB 녹음 · 12-채널 USB 믹서 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961236132) |
+| **MACKIE** | **ProFX22v3** | 믹서 · 단테 I/O | 48-volt 팬텀 파워 · Route Audio 채널 3/4 · 2x4 192 kHz USB 녹음 · 22-채널 USB 믹서 | 1,710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961236839) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

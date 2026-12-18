@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  309,
+    "count":  310,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5839,6 +5839,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "X-ear",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  804000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960948147",
+                         "summary":  "X-ear 900MHz 인이어 시스템 세트 (랙장착 가능) / 900MHz 송신기 (X-ear 900T) * 1개 / + 수신기 벨트팩 (X-ear 900B) * 1개 +",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

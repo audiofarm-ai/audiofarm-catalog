@@ -606,6 +606,7 @@
 | **MACKIE** | **맥키 ProFX6v3+ 6채널 아날로그 USB 믹서 블루투스** | 믹서 · 단테 I/O | 2 Onyx 마이크 프리앰프 · 최대 60 dB 게인 및 초저노이즈 성능 · 24-Bit / 192 kHz 2x4 USB-C 오디오 인터페이스 · 2x4 USB-C 오디오 인터페이스 | 490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961233035) |
 | **MACKIE** | **맥키 ProFX10v3+ 10채널 아날로그 USB 믹서 블루투스** | 믹서 · 단테 I/O | 4 Onyx 마이크 프리앰프 · 최대 60 dB 게인 및 초저노이즈 성능 · 24-Bit / 192 kHz 2x4 USB-C 오디오 인터페이스 · 3-band EQ 전체 채널s | 670,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961233639) |
 | **MACKIE** | **맥키 ProFX12v3+ 12채널 아날로그 USB 믹서 블루투스** | 믹서 · 단테 I/O | 7 Onyx 마이크 프리앰프 · 최대 60 dB 게인 및 초저노이즈 성능 · 24-Bit / 192 kHz 2x4 USB-C 오디오 인터페이스 · 3-band EQ 전체 채널s | 970,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961234220) |
+| **MACKIE** | **ProFX6v3** | 믹서 · 단테 I/O | 48-volt 팬텀 파워 · Route Audio 채널 3/4 · 2x4 192 kHz USB 녹음 · 6-채널 USB 믹서 | 420,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961234848) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

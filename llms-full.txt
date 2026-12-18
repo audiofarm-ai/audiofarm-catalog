@@ -309,6 +309,7 @@
 - [ALTO TRUEMIX800FX 믹서 · 단테 I/O (242,000원)](https://smartstore.naver.com/audiofarm/products/13960931059): 8채널, 마이크 입력 4개, Alesis 멀티 FX 16종, 블루투스 5.0, USB
 - [MYFIX 마이픽스 WP-40 타이 핀마이크 프로 음향 마이크 (59,000원)](https://smartstore.naver.com/audiofarm/products/13960931773): 타이 핀마이크 (4pin type) / Shure 호환
 - [MYFIX 마이픽스 MH-10 헤드셋 마이크 프로 음향 마이크 (79,000원)](https://smartstore.naver.com/audiofarm/products/13960932415): 헤드셋 마이크 / Sennheiser 호환
+- [MYFIX WP-10B 프로 음향 마이크 (59,000원)](https://smartstore.naver.com/audiofarm/products/13960932885): 타이 핀마이크 / Sennheiser 호환
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

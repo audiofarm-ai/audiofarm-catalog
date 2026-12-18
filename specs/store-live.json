@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  265,
+    "count":  266,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5016,6 +5016,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "ALTO",
+                         "model":  "TRUEMIX500",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  100000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960917978",
+                         "summary":  "5채널, 마이크 입력 1개, USB 스테레오 녹음·재생, 2밴드 EQ",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

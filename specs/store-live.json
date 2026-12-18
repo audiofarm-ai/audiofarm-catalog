@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  342,
+    "count":  343,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6440,6 +6440,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960996864",
                          "summary":  "벽부형 브라켓(AC전용)",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 AC Bridge Bracket 연결 브라켓",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  32000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960997389",
+                         "summary":  "연결 브라켓(AC전용)",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

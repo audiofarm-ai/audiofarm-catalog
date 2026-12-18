@@ -180,6 +180,7 @@
 | **Powersoft** | **파워소프트 Duecanali 4804 DSP+ 2채널 파워앰프** | 믹서 · 단테 I/O | 2채널 · 총 4800W · 채널당 2400W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU | 5,860,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960698967) |
 | **Powersoft** | **파워소프트 Duecanali 6404 DSP 2채널 파워앰프** | 믹서 · 단테 I/O | 2채널 · 총 6400W · 채널당 3200W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 6,970,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960699633) |
 | **Powersoft** | **X4L** | 믹서 · 단테 I/O | 4채널 · 8,200W@2Ω/ch · 300Vpeak · DSP + Dante · 삼상 전원 대응 | 25,150,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960700874) |
+| **Powersoft** | **파워소프트 Quattrocanali 1204 DSP 4채널 파워앰프** | 믹서 · 단테 I/O | 4채널 · 총 1200W · 채널당 300W@8Ω · 300W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 3,950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960701451) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

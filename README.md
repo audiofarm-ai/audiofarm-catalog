@@ -138,7 +138,7 @@
 | **E&W** | **EX-4595 조 단위** | 특수 자재 · AV 장비 | 조 단위 · E&W EX-4595 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958039886) |
 | **E&W** | **K-RD2A 랙 서랍** | 특수 자재 · AV 장비 | 랙 장착형 서랍 · 슬라이딩 개폐 · 손잡이 · 블랙 | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958040412) |
 | **E&W** | **BGM-200 BGM 앰프** | 믹서 · 단테 I/O | BGM 전용 앰프 · 데스크톱형 | 130,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958040991) |
-| **E&W** | **AD4595** | 특수 자재 · AV 장비 | E&W AD4595 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958041570) |
+| **E&W** | **AD4595** | 특수 자재 · AV 장비 | E&W AD4595 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003018) |
 | **KODE** | **EZX-12P** | 스피커 · PA 시스템 | 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958042214) |
 | **E&W** | **RF-1UA 1U 랙 선반** | 특수 자재 · AV 장비 | 1U 랙 선반 · 평판형 · 양측 플랜지 · 블랙 | 29,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958042805) |
 | **E&W** | **CL-800 파워앰프** | 믹서 · 단테 I/O | 랙 장착형 파워앰프 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958043339) |

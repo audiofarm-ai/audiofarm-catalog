@@ -128,7 +128,7 @@
 | **KODE** | **KDI-TWO 패시브 DI 박스** | 디지털/가전 > 음향가전 > 방송음향기기 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958050933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **GMB500** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008954) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **QW18 서브우퍼 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958052174) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **K-550 2채널 파워앰프** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958052974) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **K-550 2채널 파워앰프** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960013797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **GB-200 구즈넥 마이크 베이스** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008277) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FPS-80** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958054187) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **C312SET** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 11,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958058076) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

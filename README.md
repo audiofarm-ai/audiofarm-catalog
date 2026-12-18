@@ -306,6 +306,7 @@
 | **MYFIX** | **MD-58** | 프로 음향 마이크 | 중급 다이나믹 마이크 (높은 흡입력과 고음질로 보컬과 악기 수음에 적합) / 유선 다이나믹 마이크 | 99,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960922125) |
 | **MYFIX** | **MD-48** | 프로 음향 마이크 | 보급형 다이나믹 마이크 (하드케이스 포함) / 유선 다이나믹 마이크 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960922707) |
 | **MYFIX** | **MC-68** | 프로 음향 마이크 | 스튜디오 콘덴서 마이크 (숏마운트 하드케이스 포함) / 유선 콘덴서 마이크 | 530,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960923380) |
+| **MYFIX** | **MS-30** | 프로 음향 마이크 | 투명 아크릴 거치대 (무선마이크&유선마이크 공용) / 코르크 보호 설계로 마이크 스크레치 보호 | 28,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960924372) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

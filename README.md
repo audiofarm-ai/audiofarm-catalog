@@ -381,6 +381,7 @@
 | **MYFIX** | **DA-204** | 특수 자재 · AV 장비 | RMS 8Ω 400W x 2ch, RMS 4Ω 600W x 2ch, 5kg | 958,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961006507) |
 | **MYFIX** | **DA-206** | 특수 자재 · AV 장비 | RMS 8Ω 600W x 2ch, RMS 4Ω 950W x 2ch, 5kg | 1,178,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961007019) |
 | **MYFIX** | **DA-208** | 특수 자재 · AV 장비 | RMS 8Ω 800W x 2ch, RMS 4Ω 1200W x 2ch, 5.5kg | 1,288,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961007444) |
+| **MYFIX** | **DA-404** | 특수 자재 · AV 장비 | RMS 8Ω 400W x 4ch, RMS 4Ω 650W x 4ch, 7kg | 1,684,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961007944) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

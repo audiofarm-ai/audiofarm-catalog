@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  404,
+    "count":  405,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7558,6 +7558,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "RY-5",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  22100,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961046110",
+                         "summary":  "3.5mm 스테레오-RCA x2 Y케이블 5m / 길이 5m /",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

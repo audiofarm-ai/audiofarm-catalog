@@ -292,7 +292,7 @@
 | **MYFIX** | **마이픽스 WP-40 타이 핀마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931773) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 MH-10 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960932415) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-10B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 59,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960932885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **WP-10** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 59,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933393) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **WP-10** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933393) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WI-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 49,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933907) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WD-908F** | 디지털/가전 > 음향가전 > 방송음향기기 | 680,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960935113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WD-916F** | 디지털/가전 > 음향가전 > 방송음향기기 | 903,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960937005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

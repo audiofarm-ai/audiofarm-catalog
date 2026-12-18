@@ -495,6 +495,7 @@
 - [SoundKing BA4600 믹서 · 단테 I/O (1,310,000원)](https://smartstore.naver.com/audiofarm/products/13961153995): 4채널 · 600W@8Ω · 900W@4Ω · XLR/SPEAKON
 - [Seetronic MT380 스피커 · PA 시스템 (4,720원)](https://smartstore.naver.com/audiofarm/products/13961154544): RCA 플러그 블랙 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC
 - [SoundKing BD2300 믹서 · 단테 I/O (925,000원)](https://smartstore.naver.com/audiofarm/products/13961155366): 2채널 · 300W@8Ω · 450W@4Ω · Ravenna DSP AES67
+- [Seetronic MT380-2 스피커 · PA 시스템 (4,720원)](https://smartstore.naver.com/audiofarm/products/13961155932): RCA 플러그 레드 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

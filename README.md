@@ -163,7 +163,7 @@
 | **FLAMMAN** | **FW900** | 프로 음향 마이크 | 1채널 · 900MHz 대역 · 트루 다이버시티 · 수신기 디스플레이 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960012989) |
 | **KODE** | **SLT-440** | 프로 음향 마이크 | 콘덴서 마이크 · 프리미엄 매치드 페어 | 610,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958059762) |
 | **HMH** | **DA-216 랙마운트 파워앰프** | 스피커 · PA 시스템 | 랙마운트형 파워앰프 · 블랙 | 3,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958060267) |
-| **HMH** | **SQ-6 스피커 150W** | 스피커 · PA 시스템 | 150W · 컴팩트 캐비닛 스피커 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958060824) |
+| **HMH** | **SQ-6 스피커 150W** | 스피커 · PA 시스템 | 150W · 컴팩트 캐비닛 스피커 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960014436) |
 | **FH-02S** | **헤드셋 마이크 스킨컬러** | 프로 음향 마이크 | 헤드셋 마이크 · 스킨컬러 · 경량 착용형 | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960012032) |
 | **FCS-30W** | **천장형 실링 스피커 30W** | 스피커 · PA 시스템 | 천장 매립형 실링 스피커 · 30W | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958061983) |
 | **ARENA** | **EXZ-15P** | 스피커 · PA 시스템 | 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛 | 4,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958062621) |

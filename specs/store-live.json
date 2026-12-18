@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  658,
+    "count":  659,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12325,6 +12325,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 Thrash212/GO Bag 전용 가방",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  155000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961296885",
+                         "summary":  "전용 가방 — Mackie Thrash212 또는 Thrash212 GO 스피커 · 견고한 원단 유지 speaker 보호ed · 액세서리용 전면 포켓 · 이동용 견고한 손잡이",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  322,
+    "count":  323,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6067,6 +6067,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960962194",
                          "summary":  "12인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "Mighty5",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2014000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960962870",
+                         "summary":  "코엑시얼 디자인 액티브 라인어레이 스피커 (8개 유닛 구성), FIR필터 탑재 / MF: 2EA x 4.75\", HF: 6EA x 1.75\" / RMS 440W, SPL",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

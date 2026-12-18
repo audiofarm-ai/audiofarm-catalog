@@ -171,6 +171,7 @@
 | **HMH** | **GD70 유선 보컬 마이크** | 프로 음향 마이크 | 유선 핸드마이크 · 보컬·스피치용 · XLR 연결 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958063788) |
 | **HMH** | **AVA056 마이크 하드케이스 세트** | 프로 음향 마이크 | 하드케이스 수납 · 마이크/거치 액세서리 구성 (사진 기준) | 340,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958064516) |
 | **HMH** | **DA-29 랙마운트 파워앰프** | 스피커 · PA 시스템 | 랙마운트형 파워앰프 · 블랙 | 1,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958065002) |
+| **E&W** | **K-RD2A** | 특수 자재 · AV 장비 | E&W K-RD2A | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960005204) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

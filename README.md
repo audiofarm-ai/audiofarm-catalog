@@ -697,6 +697,7 @@
 | **MACKIE** | **DL16S** | 믹서 · 단테 I/O | DL16SE Digital 믹서 가방 · 전용 가방 — Mackie DL16SE digital 믹서 · 보호 나일론 소재 · 고내구 지퍼 | 145,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961301433) |
 | **MACKIE** | **DL32S** | 믹서 · 단테 I/O | DL32SE Digital 믹서 가방 · 전용 가방 — Mackie DL32SE digital 믹서 · 보호 나일론 소재 · 고내구 지퍼 | 157,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961302135) |
 | **MACKIE** | **맥키 SR18S Cover 커버** | 스피커 · PA 시스템 | Slip 커버 용 SR18S 서브우퍼 · 전용 슬립 커버 — Mackie SR18S 서브우퍼 · 측면 개구부로 손잡이 접근 가능 — SRM18S 서브우퍼 · 보관·이동 중 서브우퍼 보호 | 195,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961302945) |
+| **MACKIE** | **DRM-212** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DRM212 스피커 · 측면 개구부로 손잡이 접근 가능 — DRM212 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 153,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961305256) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

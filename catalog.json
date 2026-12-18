@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  258,
+    "count":  259,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4880,6 +4880,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960911537",
                          "summary":  "3pin 벨트팩 전용 섹소폰(악기용) 마이크",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "WS-40",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  206000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960912111",
+                         "summary":  "4pin (Shure타입) 벨트팩 전용 섹소폰(악기용) 마이크",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

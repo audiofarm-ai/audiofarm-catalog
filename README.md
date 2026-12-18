@@ -655,6 +655,7 @@
 | **MACKIE** | **Thump15Sv4** | 스피커 · PA 시스템 | 1400W Class-D 앰프 용 132 dB 최대 SPL · 15” 고성능 우퍼 용 34 Hz low frequency · All 모드 include 1.4 ms alignment delay | 1,882,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961271294) |
 | **MACKIE** | **Thump18Sv4** | 스피커 · PA 시스템 | 1400W Class-D 앰프 용 132 dB 최대 SPL · 18" 고성능 우퍼 용 33 Hz low frequency · All 모드 include 1.4 ms alignment delay | 2,113,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961271959) |
 | **MACKIE** | **Thump115S** | 스피커 · PA 시스템 | 15인치 고성능 우퍼 · 앰프 출력 1400W 피크 Class-D · 주파수 응답 36Hz–180Hz (-10dB), 46Hz–150Hz (-3dB) · 최대 SPL 131dB | 1,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961272548) |
+| **SoundKing** | **MACKIE Thump118S** | 스피커 · PA 시스템 | 18인치 고성능 우퍼 · 앰프 출력 1400W 피크 Class-D · 주파수 응답 30Hz–150Hz (-10dB), 40Hz–120Hz (-3dB) · 최대 SPL 132dB | 1,823,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961273213) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

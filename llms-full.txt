@@ -432,6 +432,7 @@
 - [MYFIX CY-3 특수 자재 · AV 장비 (37,280원)](https://smartstore.naver.com/audiofarm/products/13961048255): 2 RCA-C타입 오디오 케이블 3m / 길이 3m / (2 RCA - C Type )
 - [MYFIX MP-65 특수 자재 · AV 장비 (65,000원)](https://smartstore.naver.com/audiofarm/products/13961048995): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 65cm Mighty5&6 Top to Top
 - [MYFIX MP-75 스피커 · PA 시스템 (71,600원)](https://smartstore.naver.com/audiofarm/products/13961049754): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 75cm Mighty5&6 Sub to Sub
+- [MYFIX MP-110 스피커 · PA 시스템 (78,200원)](https://smartstore.naver.com/audiofarm/products/13961050477): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 110cm Mighty6 Sub to Top
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

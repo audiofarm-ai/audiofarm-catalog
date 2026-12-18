@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  506,
+    "count":  507,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9469,6 +9469,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961176546",
                          "summary":  "출력: 8 x XLR female · RJ45 · 팬텀 지원",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SAC3MPX",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  12200,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961177064",
+                         "summary":  "IP65 파워 수 샤시 커넥터 · 정격 전류 16A TUV RH(20A UL) · 정격 전압 250V AC TUV RH (300V AC UL) · 접촉 저항 ≤ 5 mΩ",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  525,
+    "count":  526,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9800,6 +9800,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SL4FXX-PRO",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  11760,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961190684",
+                         "summary":  "스피커 4극 케이블 커넥터 30A · 연결 방식 Speaker · 성별(암/수) Female · 정격 전류 32A rms",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

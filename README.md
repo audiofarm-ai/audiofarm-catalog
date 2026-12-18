@@ -664,6 +664,7 @@
 | **MACKIE** | **맥키 Big Knob Studio 모니터 컨트롤러 · 오디오 인터페이스** | 스피커 · PA 시스템 | Choose between 3 sources 및 2 모니터 pairs · 유연한 2x2 USB 녹음 interface · 고해상도 192kHz / 24-bit 녹음 및 재생 | 510,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961276883) |
 | **MACKIE** | **맥키 DRM212 파워드 스피커** | 스피커 · PA 시스템 | 고효율 1600W Class-D 앰프 제공 넉넉한 헤드룸 용 프로페셔널 용도 · 유니버설 전원 공급 (100-240 VAC) | 3,100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961277547) |
 | **MACKIE** | **맥키 DRM215 파워드 스피커** | 스피커 · PA 시스템 | 고효율 1600W Class-D 앰프 제공 넉넉한 헤드룸 용 프로페셔널 용도 · 유니버설 전원 공급 (100-240 VAC) | 3,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961278025) |
+| **MACKIE** | **맥키 DRM315 파워드 스피커** | 스피커 · PA 시스템 | 고효율 2300W Class-D 앰프 제공 넉넉한 헤드룸 용 프로페셔널 용도 · 유니버설 전원 공급 (100-240 VAC) | 3,210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961278722) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

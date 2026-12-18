@@ -598,6 +598,7 @@
 | **MACKIE** | **M48** | 프로 음향 마이크 | 전원 W전체 또는 9v 배터리 · 최적 — condenser 마이크s 및 equipment that require 48v 팬텀 파워 · 파워드 by 포함 AC adapter 또는 9v 배터리 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961227262) |
 | **MACKIE** | **MTest-1** | 특수 자재 · AV 장비 | 1/4” TRS 및 TS · 1/8” TRS 및 TS · Quickly verify each pin via 6-way switch · 파워드 by single 9v 배터리 | 71,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961227883) |
 | **MACKIE** | **HM-4** | 믹서 · 단테 I/O | 4-채널 헤드폰 Amplifier · Share single 스테레오 source · 최대 4 pairs 헤드폰s · 파워드 via 포함 12v AC adapter | 100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961228571) |
+| **MACKIE** | **맥키 MainStream 라이브 스트리밍 인터페이스** | 믹서 · 단테 I/O | XLR/TRS Combo Mic Input (+48V) (60dB) · 1/4” 헤드폰 Out · 1/4” 모니터 Outs · HDMI Input (1080p x 60fps capture) | 588,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961229167) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

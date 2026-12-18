@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-19** · 총 **646종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-19** · 총 **647종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -651,6 +651,7 @@
 | **MACKIE** | **MC-150** | 디지털/가전 > 음향가전 > 방송음향기기 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286109) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MACKIE MC-250** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286711) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MACKIE MC-350** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961287385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **MC-450** | 디지털/가전 > 음향가전 > 방송음향기기 | 770,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

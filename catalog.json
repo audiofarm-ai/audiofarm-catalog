@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  369,
+    "count":  370,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6933,6 +6933,24 @@
                                       "디지털믹서",
                                       "음향프로세서",
                                       "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "AT-8080",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1266000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961023088",
+                         "summary":  "8in 8out DSP, 터치패널, 옵션(wifi 렙탈 연결)",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
                                       "프로음향",
                                       "오디오팜"
                                   ]

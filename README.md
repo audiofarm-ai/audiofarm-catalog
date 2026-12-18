@@ -398,6 +398,7 @@
 | **MYFIX** | **FX-308** | 프로 음향 마이크 | 8채널 Mixer (랙날개 포함) / 6Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, US | 782,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961017541) |
 | **MYFIX** | **FXP-308** | 믹서 · 단테 I/O | 8채널 파워드 믹서 / 170W*2, 8channel, blue side panel | 760,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961018344) |
 | **MYFIX** | **FXP-508** | 믹서 · 단테 I/O | 8채널 파워드 믹서 (하드케이스 장착형) / 500W*2, 8 channel, 하드케이스 | 1,266,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961019501) |
+| **MYFIX** | **BXP-310** | 믹서 · 단테 I/O | 10채널 파워드 믹서 (랙 장착형) / 300W*2, 10 channel | 1,068,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961020739) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

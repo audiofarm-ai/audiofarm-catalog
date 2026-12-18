@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  560,
+    "count":  561,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10405,6 +10405,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961224410",
                          "summary":  "패시브 Direct Box · High-임피던스 1/4\" 입력 · Thru 출력 · -15dB pad 보장 디스토션-free 성능 connecting high-level sources",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "MDB-2P",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  172000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961225330",
+                         "summary":  "High-임피던스 1/4\" 입력 · Thru 출력 · -15dB pads 보장 디스토션-free 성능 connecting high-출력 sources",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

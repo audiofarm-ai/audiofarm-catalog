@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  623,
+    "count":  624,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11634,6 +11634,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961272548",
                          "summary":  "15인치 고성능 우퍼 · 앰프 출력 1400W 피크 Class-D · 주파수 응답 36Hz–180Hz (-10dB), 46Hz–150Hz (-3dB) · 최대 SPL 131dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "MACKIE Thump118S",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1823500,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961273213",
+                         "summary":  "18인치 고성능 우퍼 · 앰프 출력 1400W 피크 Class-D · 주파수 응답 30Hz–150Hz (-10dB), 40Hz–120Hz (-3dB) · 최대 SPL 132dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

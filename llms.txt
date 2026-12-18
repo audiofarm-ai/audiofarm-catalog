@@ -199,6 +199,7 @@
 - [Powersoft Mezzo 604 AD 믹서 · 단테 I/O (2,740,000원)](https://smartstore.naver.com/audiofarm/products/13960731366): 4채널 · 총 600W · 채널당 150W @ 4Ω · 70V 150W/100V 125W · 내장 DSP · Dante/AES67
 - [Powersoft WMP DECORA 4POS SELECTOR BK+WH 특수 자재 · AV 장비 (79,000원)](https://smartstore.naver.com/audiofarm/products/13960731927): Decora, Black+White 동봉, 4포지션 로터리 스위치, GPI, 10kΩ, 최대 100m
 - [Powersoft X8 DSP+ETH 믹서 · 단테 I/O (21,720,000원)](https://smartstore.naver.com/audiofarm/products/13960732373): 8채널 · 5,200W@2Ω/ch · 2RU · DSP + Ethernet · 삼상 전원 대응
+- [Powersoft Quattrocanali 2404 DSP 믹서 · 단테 I/O (4,940,000원)](https://smartstore.naver.com/audiofarm/products/13960732890): 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

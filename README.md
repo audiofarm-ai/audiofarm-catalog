@@ -309,6 +309,7 @@
 | **MYFIX** | **MS-30** | 프로 음향 마이크 | 투명 아크릴 거치대 (무선마이크&유선마이크 공용) / 코르크 보호 설계로 마이크 스크레치 보호 | 28,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960924372) |
 | **ALTO** | **TRUEMIX600** | 믹서 · 단테 I/O | 6채널, 마이크 입력 2개, 블루투스 5.0, USB 스테레오 녹음·재생 | 150,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960925078) |
 | **MYFIX** | **EDGE2** | 특수 자재 · AV 장비 | EDGE2 아크릴 거치대 (강대상 및 각도가 필요시 사용) | 14,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960925931) |
+| **MYFIX** | **마이픽스 MH-30 헤드셋 마이크** | 프로 음향 마이크 | 헤드셋 마이크 (3pin type) | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960926778) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  175,
+    "count":  176,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -3347,6 +3347,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960729497",
                          "summary":  "4채널 · 총 1200W · 채널당 300W@8Ω · 300W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "UNICA 4L 9K4",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  11460000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960730123",
+                         "summary":  "4채널 총 9,000W, 채널당 2,250W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

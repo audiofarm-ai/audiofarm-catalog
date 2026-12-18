@@ -704,6 +704,7 @@
 | **MACKIE** | **DRM-12A** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DLM12A 스피커 · 측면 개구부로 손잡이 접근 가능 — DLM12A 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 153,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961307933) |
 | **MACKIE** | **DRM-18S** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DRM18S 서브우퍼 · 측면 개구부로 손잡이 접근 가능 — DRM18S 서브우퍼 · 보관·이동 중 서브우퍼 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 195,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961308456) |
 | **MACKIE** | **DRM-215** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DRM215 스피커 · 측면 개구부로 손잡이 접근 가능 — DRM215 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 160,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961309237) |
+| **MACKIE** | **DRM-315** | 스피커 · PA 시스템 | 전용 슬립 커버 — Mackie DRM315 스피커 · 측면 개구부로 손잡이 접근 가능 — DRM315 스피커 · 보관·이동 중 스피커 보호 · 내구성 있는 나일론 원단으로 먼지·오염 방지 | 195,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961309797) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

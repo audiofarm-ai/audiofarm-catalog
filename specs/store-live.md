@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-19** · 총 **637종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-19** · 총 **638종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -642,6 +642,7 @@
 | **MACKIE** | **DRM18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,060,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961279962) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **FB100** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961280421) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **FKDRM18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281175) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **CK100** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281795) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

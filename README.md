@@ -331,6 +331,7 @@
 | **MYFIX** | **AP-1** | 프로 음향 마이크 | 안테나 부스터, 500MHz-1GHz | 188,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960939462) |
 | **MYFIX** | **AP-12** | 프로 음향 마이크 | 안테나 스플리터, 500MHz-1GHz | 232,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960940083) |
 | **MYFIX** | **AB-10** | 프로 음향 마이크 | 안테나 브라켓 _ 벽부형 | 25,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960940648) |
+| **MYFIX** | **AB-20** | 프로 음향 마이크 | 안테나 브라켓 _ 롱 벽부형 또는 스탠드 타입 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941099) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

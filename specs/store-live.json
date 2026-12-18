@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  500,
+    "count":  501,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9367,6 +9367,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961172741",
                          "summary":  "IP65 파워인 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "CXA046",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  119000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961173500",
+                         "summary":  "입력 4xXLR-M+출력 4xXLR-F · RJ45 · 팬텀 지원",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

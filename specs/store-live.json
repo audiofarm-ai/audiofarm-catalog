@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  562,
+    "count":  563,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10439,6 +10439,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961225901",
                          "summary":  "High-임피던스 1/4\" 입력 · Thru 출력 · -20dB pad 보장 디스토션-free 성능 connecting high-level sources · 파워드 via 48v 팬텀 파워",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "MDB-USB",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  376000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961226641",
+                         "summary":  "고해상도 24bit/96kHz interface · 밸런스드, 로우 임피던스 XLR 출력 · 그라운드 리프트 · Output 레벨 컨트롤 · Mono switch",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

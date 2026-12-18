@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  478,
+    "count":  479,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8968,6 +8968,26 @@
                                       "음향프로세서",
                                       "방송음향기기",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1189000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961159390",
+                         "summary":  "2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

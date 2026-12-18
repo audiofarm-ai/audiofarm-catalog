@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  555,
+    "count":  556,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10310,6 +10310,23 @@
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961220731",
+                         "summary":  "RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1019600,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961221372",
                          "summary":  "RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "오디오팜",

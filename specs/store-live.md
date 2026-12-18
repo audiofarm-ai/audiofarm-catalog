@@ -132,7 +132,7 @@
 | **E&W** | **GB-200 구즈넥 마이크 베이스** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008277) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FPS-80** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958054187) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **C312SET** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 11,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958058076) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **SQ-8 스피커 RMS 200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958058743) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **SQ-8 스피커 RMS 200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960015237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FW900** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960012989) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KODE** | **SLT-440** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958059762) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **DA-216 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958060267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -368,7 +368,7 @@
 | **MYFIX** | **FD-212A** | 특수 자재 · AV 장비 | 1 Bag load 1 pcs FD-212A | 54,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960982881) |
 | **MYFIX** | **FD-215A** | 특수 자재 · AV 장비 | 1 Bag load 1 pcs FD-215A | 54,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960983569) |
 | **MYFIX** | **Stage1** | 스피커 · PA 시스템 | 충전식 스택형 액티브 스피커(Bluetooth, DSP장착) / 1x10" Sub, 4x3" MF, RMS 200W, SPL 118db | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960984806) |
-| **MYFIX** | **Stage2** | 스피커 · PA 시스템 | 충전식 스탠드형 액티브 스피커(Bluetooth, DSP장착) / 1x10" Sub, (1x5",1x1")Fullrange, RMS 200W, SPL 118dB | 1,398,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960985568) |
+| **MYFIX** | **Stage2** | 스피커 · PA 시스템 | 충전식 스탠드형 액티브 스피커(Bluetooth, DSP장착) / 1x10" Sub, (1x5",1x1")Fullrange, RMS 200W, SPL 118dB | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960986391) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

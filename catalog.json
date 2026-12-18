@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  628,
+    "count":  629,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11736,6 +11736,26 @@
                                       "파워앰프",
                                       "음향프로세서",
                                       "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 Big Knob Passive 패시브 스튜디오 모니터 컨트롤러",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  140000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961276247",
+                         "summary":  "Ultra-simple 2x2 모니터 컨트롤러 · Choose between 2 sources 및 2 모니터 pairs · Classic Big Knob 볼륨 컨트롤",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
                                       "프로음향",
                                       "오디오팜"
                                   ]

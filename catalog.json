@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  413,
+    "count":  414,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7718,6 +7718,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961051813",
                          "summary":  "4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "ST-67",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  168200,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961052478",
+                         "summary":  "Speaker cable 100M Roll / size: 3.1x6.7mm / 100%CCA 50pcsx2 black",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

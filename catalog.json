@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  315,
+    "count":  316,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5939,6 +5939,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960954080",
                          "summary":  "ND-65 전용 세로 설치형 브라켓",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "TD-112M",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  166000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960955391",
+                         "summary":  "TD-112M 전용 소프트 케이스 / 1 Bag load 1 pcs TD-112M",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -413,6 +413,7 @@
 | **MYFIX** | **MC-2S** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 / 길이 2Sm / 2M 100% OFC | 30,020원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961029430) |
 | **MYFIX** | **MC-3S** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 / 길이 3Sm / 3M 100% OFC | 32,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961030121) |
 | **MYFIX** | **MC-5S** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 / 길이 5Sm / 5M 100% OFC | 39,260원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961030960) |
+| **MYFIX** | **마이픽스 M5-1.5 XLR-6.35mm 모노 케이블 1.5m** | 특수 자재 · AV 장비 | XLR(M)-6.35mm 모노 케이블 1.5m / 길이 1.5m / XLR(M)-6.35mono / Cable: 6.0MM | 17,480원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961032025) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

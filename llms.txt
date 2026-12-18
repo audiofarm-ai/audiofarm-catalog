@@ -334,6 +334,7 @@
 - [MYFIX 마이픽스 XW-EA40(고급) 인이어 이어폰 프로 음향 마이크 (166,000원)](https://smartstore.naver.com/audiofarm/products/13960951211): 인이어 이어폰 (고급) / X-ear & DW 벨트팩 이어폰 (고급형)
 - [ALTO TS15S 스피커 · PA 시스템 (990,000원)](https://smartstore.naver.com/audiofarm/products/13960952210): 15인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원
 - [MYFIX ND-65 특수 자재 · AV 장비 (65,000원)](https://smartstore.naver.com/audiofarm/products/13960954080): ND-65 전용 세로 설치형 브라켓
+- [MYFIX TD-112M 특수 자재 · AV 장비 (166,000원)](https://smartstore.naver.com/audiofarm/products/13960955391): TD-112M 전용 소프트 케이스 / 1 Bag load 1 pcs TD-112M
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

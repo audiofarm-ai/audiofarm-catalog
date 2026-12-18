@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  310,
+    "count":  311,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5851,6 +5851,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960949398",
                          "summary":  "X-ear 900MHz 인이어 시스템 세트 (랙장착 가능) / 900MHz 송신기 (X-ear 900T) * 1개 / + 수신기 벨트팩 (X-ear 900B) * 1개 +",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "CB-41",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1486000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960949970",
+                         "summary":  "광대역 인이어 컴바이너 세트 / 4채널, 광대역 470~970MHz, 전원공급",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

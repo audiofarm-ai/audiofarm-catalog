@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  289,
+    "count":  290,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5490,6 +5490,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "WI-10",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  49000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960933907",
+                         "summary":  "악기 변환 케이블 / Sennheiser 호환",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

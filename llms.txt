@@ -536,6 +536,7 @@
 - [SoundKing CXA051 특수 자재 · AV 장비 (59,000원)](https://smartstore.naver.com/audiofarm/products/13961183063): C타입 입력 · XLR 출력 · 볼륨 조절
 - [Seetronic SCHM3-B 특수 자재 · AV 장비 (9,340원)](https://smartstore.naver.com/audiofarm/products/13961183514): 스테인리스 XLR 수 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4 pF
 - [SoundKing SD220 특수 자재 · AV 장비 (1,310,000원)](https://smartstore.naver.com/audiofarm/products/13961184198): 5드럼 3심벌 · 10인치 스네어 · USB · 29프리셋
+- [Seetronic SCMF3 특수 자재 · AV 장비 (3,840원)](https://smartstore.naver.com/audiofarm/products/13961184705): XLR 암 3핀 크롬쉘 은접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

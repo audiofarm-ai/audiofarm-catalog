@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  606,
+    "count":  607,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11294,6 +11294,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961259635",
                          "summary":  "1300W ultra-efficient Class-D 앰프 · x 주파수 응답: 38Hz – 20kHz (-10dB) · 최대 SPL: 126 dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "Thump12v4",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1025000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961261299",
+                         "summary":  "1400W clean class-D 앰프 출력 · 1” Lavoce Italiana 커스텀 컴프레션 드라이버 · 12” high-성능 low frequency 우퍼 · Loudest volume",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

@@ -311,7 +311,7 @@
 | **MYFIX** | **AD-15** | 디지털/가전 > 음향가전 > 방송음향기기 | 73,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943567) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AD-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960944110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AD-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 91,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960944857) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **DW-901R** | 디지털/가전 > 음향가전 > 방송음향기기 | 529,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960945483) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **DW-901R** | 디지털/가전 > 음향가전 > 방송음향기기 | 221,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960946086) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

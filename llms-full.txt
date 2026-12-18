@@ -288,6 +288,7 @@
 - [MYFIX CN-40C 프로 음향 마이크 (1,070,000원)](https://smartstore.naver.com/audiofarm/products/13960916121): 900MHz 체어맨 유닛, USB-C타입 충전 / 18650 배터리 탈 부착 가능
 - [MYFIX CN-40D 프로 음향 마이크 (1,070,000원)](https://smartstore.naver.com/audiofarm/products/13960916921): 900MHz 딜리게이트 유닛, USB-C타입 충전 / 18650 배터리 탈 부착 가능
 - [ALTO TRUEMIX500 믹서 · 단테 I/O (100,000원)](https://smartstore.naver.com/audiofarm/products/13960917978): 5채널, 마이크 입력 1개, USB 스테레오 녹음·재생, 2밴드 EQ
+- [MYFIX PSS-408 프로 음향 마이크 (670,000원)](https://smartstore.naver.com/audiofarm/products/13960918762): 24채널 USB 충전 스테이션 / USB To USB-C 케이블 16개 포함
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

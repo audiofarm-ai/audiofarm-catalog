@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  620,
+    "count":  621,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11574,6 +11574,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961270583",
                          "summary":  "12인치 고출력 우퍼 · 1.75인치 티타늄 컴프레션 드라이버 · 패시브 스피커 (외부 파워앰프 필요) · 주파수 응답 55Hz–18kHz (-3dB), 45Hz–20kHz (-10dB)",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "Thump15Sv4",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1882000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961271294",
+                         "summary":  "1400W Class-D 앰프 용 132 dB 최대 SPL · 15” 고성능 우퍼 용 34 Hz low frequency · All 모드 include 1.4 ms alignment delay",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

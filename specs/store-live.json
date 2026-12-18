@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  233,
+    "count":  234,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4401,6 +4401,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960894129",
                          "summary":  "중급 1채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (PW-910R) * 1개 / + 다이나믹 핸드 (PW-900D) * 1개",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "PW-900D",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  230000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960894726",
+                         "summary":  "900MHz 다이나믹 핸드 마이크",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

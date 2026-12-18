@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  523,
+    "count":  524,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9761,6 +9761,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961188209",
                          "summary":  "IP65 XLR 수 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤4 pF",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SE8FDYH-03",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  24960,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961188961",
+                         "summary":  "RJ45 D형 패널 IP65 피드스루 · 연결 방식 RJ45 · 성별(암/수) Female · 접촉 저항 \u003c 10 mΩ",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

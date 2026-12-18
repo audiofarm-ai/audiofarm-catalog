@@ -451,6 +451,7 @@
 | **MYFIX** | **SB-96** | 스피커 · PA 시스템 | Speaker cable 100meters / O.D.9.6mm / 0.2 CCA*80pcsx2.5mm2 | 775,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961068499) |
 | **MYFIX** | **MB-60** | 프로 음향 마이크 | Microphone cable stereo 100M Roll / 100% OFC / 24GA OD=6MM | 933,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961069861) |
 | **MYFIX** | **CT-78** | 특수 자재 · AV 장비 | Cable Tester | 149,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961070495) |
+| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 966,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961071329) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

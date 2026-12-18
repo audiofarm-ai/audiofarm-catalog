@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  563,
+    "count":  564,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10461,6 +10461,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "M48",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  131000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961227262",
+                         "summary":  "전원 W전체 또는 9v 배터리 · 최적 — condenser 마이크s 및 equipment that require 48v 팬텀 파워 · 파워드 by 포함 AC adapter 또는 9v 배터리",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
                                   ]
                      }
                  ]

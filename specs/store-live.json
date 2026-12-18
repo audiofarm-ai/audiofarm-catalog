@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  270,
+    "count":  271,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5105,6 +5105,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960920700",
                          "summary":  "구즈넥 베이스 (토크백, Non off, on off등 펑션 스위치)",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "PD-14",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1010000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960921470",
+                         "summary":  "4채널 자동 하울링 피드백 제어기 (음색 변조 방지) / 자동 하울링 감지, 스마트 피드백 억제, / 다중 마이크 자동 조정, 3단계 전압 선택",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

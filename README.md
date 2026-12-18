@@ -568,6 +568,7 @@
 | **Seetronic** | **SAHDMI-W** | 특수 자재 · AV 장비 | HDMI D형 메탈쉘 방수 커넥터 | 25,180원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961199557) |
 | **Seetronic** | **SCSF3** | 특수 자재 · AV 장비 | XLR 암 3핀 니켈쉘 은접점 | 4,060원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961201126) |
 | **Seetronic** | **SCSM3** | 특수 자재 · AV 장비 | XLR 수 3핀 니켈쉘 은접점 | 4,060원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961202432) |
+| **Seetronic** | **SL4MP** | 스피커 · PA 시스템 | 스피커 4극 샤시 커넥터 D형 | 4,280원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961203636) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

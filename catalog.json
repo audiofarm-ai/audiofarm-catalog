@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  458,
+    "count":  459,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8589,6 +8589,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961144759",
                          "summary":  "2C(2심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "MP2RX-BG",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  7580,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961145335",
+                         "summary":  "6.35 모노 ㄱ자 플러그 블랙 금접점 · 연결 방식 Plug · 성별(암/수) Male · 정격 전류 subject on mating connector",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

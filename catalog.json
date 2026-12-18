@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  351,
+    "count":  352,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6602,6 +6602,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961008478",
                          "summary":  "RMS 8Ω 600W x 4ch, RMS 4Ω 950W x 4ch, 7kg",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MA-200",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  694000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961009004",
+                         "summary":  "8Ω RMS 200W x 2ch",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

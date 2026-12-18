@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  432,
+    "count":  433,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8098,6 +8098,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961126333",
                          "summary":  "TOP 16x1인치+4x5인치 · SUB 18인치 · 800W+800W · 132dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 150M 1롤",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  785000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961126805",
+                         "summary":  "2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

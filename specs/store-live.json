@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  485,
+    "count":  486,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9102,6 +9102,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SAC3FCA-N-W",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  15500,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961163476",
+                         "summary":  "IP65 파워인 케이블 커넥터 20A/250V · 정격 전류 16A IEC / 20A UL · 정격 전압 250V AC IEC / 300V AC UL · 접촉 저항 ≤ 5 mΩ",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

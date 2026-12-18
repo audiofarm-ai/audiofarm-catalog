@@ -512,6 +512,7 @@
 | **SoundKing** | **BD21200** | 믹서 · 단테 I/O | 2채널 · 1200W@8Ω · 1800W@4Ω · Ravenna DSP AES67 | 1,640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961158914) |
 | **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤** | 프로 음향 마이크 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,189,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961159390) |
 | **Seetronic** | **MTP3C** | 스피커 · PA 시스템 | 3.5mm 스테레오 플러그 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1000V DC | 6,040원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961159887) |
+| **SoundKing** | **BD4300** | 믹서 · 단테 I/O | 4채널 · 300W@8Ω · 450W@4Ω · Ravenna DSP AES67 | 1,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961160558) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -358,7 +358,7 @@
 | **ALTO** | **TS415** | 스피커 · PA 시스템 | 15인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장 | 693,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960968224) |
 | **MYFIX** | **CPA12** | 스피커 · PA 시스템 | 탑스피커 폴대 사용해서 우퍼 연결시 사용 범퍼 / Line Array Flying Bumper | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960970851) |
 | **ALTO** | **TX212S** | 스피커 · PA 시스템 | 12인치 서브우퍼, 900W 피크/450W 연속, Class D, DSP 출력 모드 6종 | 955,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960972336) |
-| **MYFIX** | **CPA10** | 특수 자재 · AV 장비 | 1 Case load 4 pcs CPA10 (752W x 428D x 786H) | 826,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960973061) |
+| **MYFIX** | **CPA10** | 특수 자재 · AV 장비 | 1 Case load 4 pcs CPA10 (752W x 428D x 786H) | 87,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960974374) |
 | **MYFIX** | **CPA18S** | 특수 자재 · AV 장비 | 1 Case load 1 pcs CPA18S (752W x 612D x 912H) | 826,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960973779) |
 <!-- AUTO_CATALOG_TABLE_END -->
 

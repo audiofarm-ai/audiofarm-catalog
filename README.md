@@ -263,7 +263,7 @@
 | **MYFIX** | **UH-222** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960890226) |
 | **MYFIX** | **HM-600S** | 프로 음향 마이크 | 무지향성 헤드셋 마이크 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960890988) |
 | **MYFIX** | **HM-500S** | 프로 음향 마이크 | 지향성 헤드셋 마이크 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960891484) |
-| **MYFIX** | **PW-920R** | 프로 음향 마이크 | 중급 2채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (PW-920R) * 1개 / + 다이나믹 핸드 (PW-900D) * 2개 | 770,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960892209) |
+| **MYFIX** | **PW-920R** | 프로 음향 마이크 | 중급 2채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (PW-920R) * 1개 / + 다이나믹 핸드 (PW-900D) * 2개 | 290,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960892877) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

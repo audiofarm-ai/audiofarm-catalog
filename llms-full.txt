@@ -533,6 +533,7 @@
 - [SoundKing AM413 특수 자재 · AV 장비 (71,600원)](https://smartstore.naver.com/audiofarm/products/13961179124): 6.35/RCA/XLR 변환 · 패시브 · 그라운드 리프트
 - [Seetronic SAUSB-W-B 특수 자재 · AV 장비 (25,180원)](https://smartstore.naver.com/audiofarm/products/13961179934): USB A-B D형 블랙 · 연결 방식 USB · 성별(암/수) Female · 절연 저항 ≥ 100 MΩ
 - [SoundKing AM418 특수 자재 · AV 장비 (69,000원)](https://smartstore.naver.com/audiofarm/products/13961180771): 6.35 입력 · XLR 출력 · 링크 · 패시브
+- [Seetronic SBB75DFGX-B 특수 자재 · AV 장비 (23,200원)](https://smartstore.naver.com/audiofarm/products/13961181295): 75Ω UHD BNC D형 블랙 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤ 3 mΩ (inner) ,  ≤ 2 mΩ (outer)
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

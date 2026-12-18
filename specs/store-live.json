@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  524,
+    "count":  525,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9778,6 +9778,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961188961",
                          "summary":  "RJ45 D형 패널 IP65 피드스루 · 연결 방식 RJ45 · 성별(암/수) Female · 접촉 저항 \u003c 10 mΩ",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SE8MC-B-1-NEW",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  5160,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961189672",
+                         "summary":  "RJ45 이더콘 케이블 커넥터 블랙 · 연결 방식 RJ45 · 성별(암/수) Male · 적용 케이블 외경 5-7mm",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

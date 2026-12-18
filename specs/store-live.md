@@ -343,7 +343,7 @@
 | **MYFIX** | **Stage1** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960984806) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Stage2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960986391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Stage3** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960988301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,226,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960988891) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 958,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960989546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

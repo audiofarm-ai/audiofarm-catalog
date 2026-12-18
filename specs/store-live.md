@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **378종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **379종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -383,6 +383,7 @@
 | **MYFIX** | **MC-2** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 22,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026856) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MC-5** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 32,990원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961027451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MC-10** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 51,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961028119) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-2S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 30,020원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961029430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

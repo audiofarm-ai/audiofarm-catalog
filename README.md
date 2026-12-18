@@ -519,7 +519,7 @@
 | **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 프로 음향 마이크 | 2C(2심), 특허쉴드, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 207,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961162850) |
 | **Seetronic** | **SAC3FCA-N-W** | 특수 자재 · AV 장비 | IP65 파워인 케이블 커넥터 20A/250V · 정격 전류 16A IEC / 20A UL · 정격 전압 250V AC IEC / 300V AC UL · 접촉 저항 ≤ 5 mΩ | 15,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961163476) |
 | **SoundKing** | **BD4600** | 믹서 · 단테 I/O | 4채널 · 600W@8Ω · 900W@4Ω · Ravenna DSP AES67 | 1,640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961164138) |
-| **BELDEN** | **YJ56878** | 프로 음향 마이크 | 2C(2심), 편조쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 595,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961164595) |
+| **BELDEN** | **YJ56878** | 프로 음향 마이크 | 2C(2심), 편조쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 192,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961166379) |
 | **Seetronic** | **SAC3FCB** | 특수 자재 · AV 장비 | 파워아웃 케이블 커넥터 퀵락 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ | 13,520원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961165215) |
 | **SoundKing** | **사운드킹 KG08+RM 8채널 아날로그 믹서 (랙마운트 포함)** | 믹서 · 단테 I/O | Mono 4+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어 | 387,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961165792) |
 <!-- AUTO_CATALOG_TABLE_END -->

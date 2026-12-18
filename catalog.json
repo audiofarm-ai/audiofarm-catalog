@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  334,
+    "count":  335,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6286,6 +6286,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960982881",
                          "summary":  "1 Bag load 1 pcs FD-212A",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "FD-215A",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  54000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960983569",
+                         "summary":  "1 Bag load 1 pcs FD-215A",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

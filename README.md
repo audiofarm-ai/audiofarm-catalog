@@ -425,6 +425,7 @@
 | **MYFIX** | **마이픽스 5M-1.5 6.35mm 모노-6.35mm 모노 케이블 1.5m** | 특수 자재 · AV 장비 | 6.35mm 모노-6.35mm 모노 케이블 1.5m / 길이 1.5m / 6.35 mono-6.35mono | 16,490원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961037305) |
 | **MYFIX** | **F5-10** | 특수 자재 · AV 장비 | XLR(F)-6.35mm 모노 케이블 10m / 길이 10m / | 45,860원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961037925) |
 | **MYFIX** | **마이픽스 5M-3 6.35mm 모노-6.35mm 모노 케이블 3m** | 특수 자재 · AV 장비 | 6.35mm 모노-6.35mm 모노 케이블 3m / 길이 3m / OFC | 20,780원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961038418) |
+| **MYFIX** | **마이픽스 5M-2 6.35mm 모노-6.35mm 모노 케이블 2m** | 특수 자재 · AV 장비 | 6.35mm 모노-6.35mm 모노 케이블 2m / 길이 2m / Cable: 6.0MM / 24 GA spiral shield 100% | 18,140원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961038998) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

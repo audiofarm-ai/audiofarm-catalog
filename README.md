@@ -648,6 +648,7 @@
 | **MACKIE** | **맥키 SRT212 파워드 스피커** | 스피커 · PA 시스템 | 1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 44Hz – 20kHz · 최대 SPL: 132 dB | 1,513,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961266603) |
 | **MACKIE** | **맥키 SRT215 파워드 스피커** | 스피커 · PA 시스템 | 1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 42Hz – 20kHz · 최대 SPL: 133 dB | 1,860,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961267259) |
 | **MACKIE** | **SRM210** | 스피커 · PA 시스템 | 2000W Class-D Amplifier · 유니버설 전원 공급 (100-240 VAC) · 전원 Factor Correction 용 stable operation even | 1,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961267924) |
+| **MACKIE** | **SRM212** | 스피커 · PA 시스템 | 2000W Class-D Amplifier · 유니버설 전원 공급 (100-240 VAC) · 전원 Factor Correction 용 stable operation even | 2,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961268502) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

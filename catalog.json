@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  311,
+    "count":  312,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5868,6 +5868,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960949970",
                          "summary":  "광대역 인이어 컴바이너 세트 / 4채널, 광대역 470~970MHz, 전원공급",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "XW-EA40",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  98000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960950612",
+                         "summary":  "인이어 이어폰 (기본) / X-ear \u0026 DW 벨트팩 이어폰",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

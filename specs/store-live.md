@@ -340,7 +340,7 @@
 | **MYFIX** | **FD-210A** | 디지털/가전 > 음향가전 > 방송음향기기 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FD-212A** | 디지털/가전 > 음향가전 > 방송음향기기 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982881) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FD-215A** | 디지털/가전 > 음향가전 > 방송음향기기 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960983569) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage1** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,222,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960984100) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage1** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960984806) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

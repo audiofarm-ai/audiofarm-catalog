@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  268,
+    "count":  269,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5065,6 +5065,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960919365",
                          "summary":  "구즈넥(57.5cm) Condenser MIC + 유선 베이스",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MG-63C",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  270000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960920035",
+                         "summary":  "구즈넥(63cm) Condenser MIC",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

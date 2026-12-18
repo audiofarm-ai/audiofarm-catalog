@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-19** · 총 **626종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-19** · 총 **627종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -631,6 +631,7 @@
 | **SoundKing** | **MACKIE Thump118S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,823,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961273213) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ThumpSub GO 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961273876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SR18S 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961274545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **MX2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275102) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

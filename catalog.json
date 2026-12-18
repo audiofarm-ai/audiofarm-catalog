@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  516,
+    "count":  517,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9639,6 +9639,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961183514",
                          "summary":  "스테인리스 XLR 수 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4 pF",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "SD220",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1310000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961184198",
+                         "summary":  "5드럼 3심벌 · 10인치 스네어 · USB · 29프리셋",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  643,
+    "count":  644,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12038,6 +12038,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "MC-150",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  170000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961286109",
+                         "summary":  "9.8 ft. detachable, high-품질, straight cable · locking bayonet 커넥터 · Gold-plated 1/4” adapter 및 캐리백 포함",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

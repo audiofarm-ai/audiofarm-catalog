@@ -401,6 +401,7 @@
 | **MYFIX** | **BXP-310** | 믹서 · 단테 I/O | 10채널 파워드 믹서 (랙 장착형) / 300W*2, 10 channel | 1,068,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961020739) |
 | **MYFIX** | **BXP-510** | 믹서 · 단테 I/O | 10채널 파워드 믹서 (랙 장착형) / 500W*2, 10 channel | 1,288,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961021669) |
 | **MYFIX** | **SM-16** | 믹서 · 단테 I/O | 16 channel Mixer,랙날개 포함 | 1,838,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961022399) |
+| **MYFIX** | **AT-8080** | 믹서 · 단테 I/O | 8in 8out DSP, 터치패널, 옵션(wifi 렙탈 연결) | 1,266,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961023088) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

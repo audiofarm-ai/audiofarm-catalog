@@ -303,6 +303,7 @@
 | **MYFIX** | **MG-63C** | 프로 음향 마이크 | 구즈넥(63cm) Condenser MIC | 270,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960920035) |
 | **MYFIX** | **MG-63B** | 프로 음향 마이크 | 구즈넥 베이스 (토크백, Non off, on off등 펑션 스위치) | 200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960920700) |
 | **MYFIX** | **PD-14** | 프로 음향 마이크 | 4채널 자동 하울링 피드백 제어기 (음색 변조 방지) / 자동 하울링 감지, 스마트 피드백 억제, / 다중 마이크 자동 조정, 3단계 전압 선택 | 1,010,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960921470) |
+| **MYFIX** | **MD-58** | 프로 음향 마이크 | 중급 다이나믹 마이크 (높은 흡입력과 고음질로 보컬과 악기 수음에 적합) / 유선 다이나믹 마이크 | 99,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960922125) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

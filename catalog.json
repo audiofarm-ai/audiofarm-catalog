@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  594,
+    "count":  595,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11055,6 +11055,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961249728",
                          "summary":  "4.5인치 우븐 우퍼 · 1인치 실크 돔 트위터(보호 그릴) · 앰프 출력 50W RMS Class AB 바이앰프",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 CR4.5BT 4.5인치 파워드 스튜디오 모니터 스피커 1조 블루투스",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  221600,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961250456",
+                         "summary":  "50 watts RMS bi-amplified Class /B 앰프 출력 · TRS, RCA 및 3.5 mm 입력 · 4.5\" 우븐 우퍼",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

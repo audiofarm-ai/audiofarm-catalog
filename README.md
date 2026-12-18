@@ -448,6 +448,7 @@
 | **MYFIX** | **ST-67** | 스피커 · PA 시스템 | Speaker cable 100M Roll / size: 3.1x6.7mm / 100%CCA 50pcsx2 black | 168,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961052478) |
 | **MYFIX** | **ST-72** | 스피커 · PA 시스템 | Speaker cable 100M Roll / size: 3.35x7.2mm / 100%CCA 85pcsx2 black | 244,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961066578) |
 | **MYFIX** | **SB-76** | 스피커 · PA 시스템 | Speaker cable 100M Roll / O.D.7.6mm / 0.2 CCA*48pcsx1.5mm2 | 300,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961067172) |
+| **MYFIX** | **SB-96** | 스피커 · PA 시스템 | Speaker cable 100meters / O.D.9.6mm / 0.2 CCA*80pcsx2.5mm2 | 458,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961067888) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

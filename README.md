@@ -575,6 +575,7 @@
 | **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58, 17AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 813,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961209061) |
 | **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58, 17AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 402,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961209657) |
 | **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-8, 10AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 2,346,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961210457) |
+| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-8, 10AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,168,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961211136) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

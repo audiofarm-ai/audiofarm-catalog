@@ -653,6 +653,7 @@
 | **MACKIE** | **맥키 C200 패시브 스피커** | 스피커 · PA 시스템 | 10인치 고출력 우퍼 · 1.4인치 티타늄 컴프레션 드라이버 · 패시브 스피커 (외부 파워앰프 필요) · 주파수 응답 89Hz–20kHz (-3dB), 59Hz–22kHz (-10dB) | 746,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961269968) |
 | **MACKIE** | **맥키 C300Z 패시브 스피커** | 스피커 · PA 시스템 | 12인치 고출력 우퍼 · 1.75인치 티타늄 컴프레션 드라이버 · 패시브 스피커 (외부 파워앰프 필요) · 주파수 응답 55Hz–18kHz (-3dB), 45Hz–20kHz (-10dB) | 1,170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961270583) |
 | **MACKIE** | **Thump15Sv4** | 스피커 · PA 시스템 | 1400W Class-D 앰프 용 132 dB 최대 SPL · 15” 고성능 우퍼 용 34 Hz low frequency · All 모드 include 1.4 ms alignment delay | 1,882,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961271294) |
+| **MACKIE** | **Thump18Sv4** | 스피커 · PA 시스템 | 1400W Class-D 앰프 용 132 dB 최대 SPL · 18" 고성능 우퍼 용 33 Hz low frequency · All 모드 include 1.4 ms alignment delay | 2,113,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961271959) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

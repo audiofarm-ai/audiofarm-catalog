@@ -370,6 +370,7 @@
 | **MYFIX** | **Stage1** | 스피커 · PA 시스템 | 충전식 스택형 액티브 스피커(Bluetooth, DSP장착) / 1x10" Sub, 4x3" MF, RMS 200W, SPL 118db | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960984806) |
 | **MYFIX** | **Stage2** | 스피커 · PA 시스템 | 충전식 스탠드형 액티브 스피커(Bluetooth, DSP장착) / 1x10" Sub, (1x5",1x1")Fullrange, RMS 200W, SPL 118dB | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960986391) |
 | **MYFIX** | **Stage3** | 스피커 · PA 시스템 | 스택형 액티브 스피커(Bluetooth, USB play, DSP장착) / Sub: 2EAx10", MF: 6EAx3", HF: 1EAx1", RMS 200W, SPL 1 | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960988301) |
+| **MYFIX** | **Stage215** | 스피커 · PA 시스템 | 스택형 액티브 스피커(Bluetooth, USB play, FIR필터, DSP장착) / Sub: 2EAx15", MF: 6EAx5.5", HF: 2EAx1.36", RMS | 5,226,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960988891) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

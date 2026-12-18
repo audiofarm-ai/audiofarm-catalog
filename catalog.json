@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  245,
+    "count":  246,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4632,6 +4632,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960903222",
                          "summary":  "다이나믹 핸드 마이크",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "LW-901B",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  119000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960903837",
+                         "summary":  "벨트팩 + 핀마이크",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

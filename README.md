@@ -263,7 +263,7 @@
 | **MYFIX** | **HM-600S** | 프로 음향 마이크 | 무지향성 헤드셋 마이크 | 188,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960890988) |
 | **MYFIX** | **HM-500S** | 프로 음향 마이크 | 지향성 헤드셋 마이크 | 188,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960891484) |
 | **MYFIX** | **PW-920R** | 프로 음향 마이크 | 중급 2채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (PW-920R) * 1개 / + 다이나믹 핸드 (PW-900D) * 2개 | 320,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960892877) |
-| **MYFIX** | **PW-910R** | 프로 음향 마이크 | 중급 1채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (PW-910R) * 1개 / + 다이나믹 핸드 (PW-900D) * 1개 | 230,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960894129) |
+| **MYFIX** | **PW-910R** | 프로 음향 마이크 | 중급 1채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (PW-910R) * 1개 / + 다이나믹 핸드 (PW-900D) * 1개 | 254,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960894129) |
 | **MYFIX** | **PW-900D** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 230,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960894726) |
 | **MYFIX** | **PW-900B** | 프로 음향 마이크 | 900MHz 벨트팩 | 210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960895477) |
 | **MYFIX** | **GW-902R** | 프로 음향 마이크 | 중급 2채널 충전식 다이나믹 무선마이크 세트(USB-C타입 충전, 18650배터리) / 900MHz 리시버 (GW-902R) * 1개 / + 다이나믹 핸드 (GW-901H | 360,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960897514) |

@@ -568,6 +568,7 @@
 - [BELDEN Cat6 특수 자재 · AV 장비 (228,700원)](https://smartstore.naver.com/audiofarm/products/13961215820): Cat6, U/UTP, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN AP700009 특수 자재 · AV 장비 (76,000원)](https://smartstore.naver.com/audiofarm/products/13961216363): STP, Cat6 & 6A, 50EA/box, 50개입 1박스
 - [BELDEN AP700008 특수 자재 · AV 장비 (56,200원)](https://smartstore.naver.com/audiofarm/products/13961216819): UTP, Cat6, 50EA/box, 50개입 1박스
+- [BELDEN AP100008 특수 자재 · AV 장비 (47,400원)](https://smartstore.naver.com/audiofarm/products/13961217411): UTP Tool, Cat6 & 6A, 1EA, 1개
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

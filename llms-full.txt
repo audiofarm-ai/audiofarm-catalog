@@ -331,7 +331,7 @@
 - [MYFIX DW-901R 프로 음향 마이크 (221,000원)](https://smartstore.naver.com/audiofarm/products/13960946086): 충전식 컴팩트 인이어 세트 / 900MHz 송신기 (DW-901R) * 1개 / + 수신기 벨트팩 (DW-901B) * 1개 + 인이어 이어폰(EA-40) * 1개
 - [MYFIX DW-901B 프로 음향 마이크 (210,000원)](https://smartstore.naver.com/audiofarm/products/13960946824): 900MHz 수신기 1개
 - [ALTO TS12S 스피커 · PA 시스템 (1,234,000원)](https://smartstore.naver.com/audiofarm/products/13960947475): 12인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원
-- [MYFIX X-ear 프로 음향 마이크 (804,000원)](https://smartstore.naver.com/audiofarm/products/13960948147): X-ear 900MHz 인이어 시스템 세트 (랙장착 가능) / 900MHz 송신기 (X-ear 900T) * 1개 / + 수신기 벨트팩 (X-ear 900B) * 1개 +
+- [MYFIX X-ear 프로 음향 마이크 (386,000원)](https://smartstore.naver.com/audiofarm/products/13960948813): X-ear 900MHz 인이어 시스템 세트 (랙장착 가능) / 900MHz 송신기 (X-ear 900T) * 1개 / + 수신기 벨트팩 (X-ear 900B) * 1개 +
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

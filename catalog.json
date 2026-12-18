@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  180,
+    "count":  181,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -3435,6 +3435,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960732373",
                          "summary":  "8채널 · 5,200W@2Ω/ch · 2RU · DSP + Ethernet · 삼상 전원 대응",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "Quattrocanali 2404 DSP",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  4940000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960732890",
+                         "summary":  "4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

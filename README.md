@@ -491,6 +491,7 @@
 | **SoundKing** | **BA2300** | 믹서 · 단테 I/O | 2채널 · 300W@8Ω · 450W@4Ω · XLR/SPEAKON | 650,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961144217) |
 | **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 273,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961144759) |
 | **Seetronic** | **MP2RX-BG** | 스피커 · PA 시스템 | 6.35 모노 ㄱ자 플러그 블랙 금접점 · 연결 방식 Plug · 성별(암/수) Male · 정격 전류 subject on mating connector | 7,580원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961145335) |
+| **SoundKing** | **BA2500** | 믹서 · 단테 I/O | 2채널 · 500W@8Ω · 750W@4Ω · XLR/SPEAKON | 760,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961145972) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -265,7 +265,7 @@
 - [MYFIX LW-901HA 프로 음향 마이크 (131,000원)](https://smartstore.naver.com/audiofarm/products/13960903222): 다이나믹 핸드 마이크
 - [MYFIX LW-901B 프로 음향 마이크 (131,000원)](https://smartstore.naver.com/audiofarm/products/13960903837): 벨트팩 + 핀마이크
 - [MYFIX BW-2R 프로 음향 마이크 (119,000원)](https://smartstore.naver.com/audiofarm/products/13960905373): 보급형 2채널 다이나믹 무선마이크 세트 (랙장착 가능) / 900MHz 리시버 (BW-2R) * 1개 / + 다이나믹 핸드 (BW-2H) * 2개
-- [MYFIX BW-1R 프로 음향 마이크 (177,000원)](https://smartstore.naver.com/audiofarm/products/13960904790): 보급형 1채널 다이나믹 무선마이크 세트 (랙장착 가능) / 900MHz 리시버 (BW-2R) * 1개 / + 다이나믹 핸드 (BW-2H) * 1개
+- [MYFIX BW-1R 프로 음향 마이크 (195,700원)](https://smartstore.naver.com/audiofarm/products/13960904790): 보급형 1채널 다이나믹 무선마이크 세트 (랙장착 가능) / 900MHz 리시버 (BW-2R) * 1개 / + 다이나믹 핸드 (BW-2H) * 1개
 - [MYFIX BW-2H 프로 음향 마이크 (89,000원)](https://smartstore.naver.com/audiofarm/products/13960905838): 900MHz 다이나믹 핸드 마이크
 - [ALTO LIVE1604 믹서 · 단테 I/O (1,286,000원)](https://smartstore.naver.com/audiofarm/products/13960906383): 16채널/4버스, XLR 입력 10개, 9밴드 그래픽 EQ, USB 오디오
 - [MYFIX BW-2B 프로 음향 마이크 (69,000원)](https://smartstore.naver.com/audiofarm/products/13960906904): 900MHz 벨트팩

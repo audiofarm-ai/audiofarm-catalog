@@ -373,6 +373,7 @@
 | **MYFIX** | **Stage215** | 스피커 · PA 시스템 | 스택형 액티브 스피커(Bluetooth, USB play, FIR필터, DSP장착) / Sub: 2EAx15", MF: 6EAx5.5", HF: 2EAx1.36", RMS | 958,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960989546) |
 | **MYFIX** | **FM-212A** | 프로 음향 마이크 | 충전식 포터블 액티브 스피커(무선마이크2개, Bluetooth, USB play) / Sub 12" Woofer, RMS200W, 배터리 12시간, UHF무선마이크2, B | 1,024,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960990445) |
 | **MYFIX** | **MD-206A** | 프로 음향 마이크 | 충전식 포터블 액티브 스피커(무선마이크1개, Bluetooth, USB play) / Sub 6.5" HF: 2EA x 2", RMS60W, 배터리 12시간, UHF무선마 | 76,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960991690) |
+| **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 특수 자재 · AV 장비 | 벽부형 브라켓(AC전용) | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960996864) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

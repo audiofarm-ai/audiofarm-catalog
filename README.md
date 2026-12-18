@@ -660,6 +660,7 @@
 | **MACKIE** | **맥키 SR18S 파워드 서브우퍼** | 스피커 · PA 시스템 | 18인치 고효율 우퍼 (페라이트) · 앰프 출력 1600W 피크 Class-D · 주파수 응답 33Hz–200Hz (Deep 모드, -10dB) · 최대 SPL 133dB | 2,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961274545) |
 | **MACKIE** | **MX2500** | 믹서 · 단테 I/O | 500W Continuous 전원 @8 ohms 당 채널 · 750W Continuous 전원 @4 ohms 당 채널 · 1500W continuous 전원 @ 8 ohms bridged | 990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961275102) |
 | **MACKIE** | **MX3500** | 믹서 · 단테 I/O | 1000W Continuous 전원 @ 8 ohms 당 채널 · 1350W Continuous 전원 @ 4 ohms 당 채널 · 2700W continuous 전원 @ 8 ohms bridged | 1,660,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961275602) |
+| **MACKIE** | **맥키 Big Knob Passive 패시브 스튜디오 모니터 컨트롤러** | 스피커 · PA 시스템 | Ultra-simple 2x2 모니터 컨트롤러 · Choose between 2 sources 및 2 모니터 pairs · Classic Big Knob 볼륨 컨트롤 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961276247) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

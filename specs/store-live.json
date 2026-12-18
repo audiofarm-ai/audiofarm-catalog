@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  641,
+    "count":  642,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11990,6 +11990,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961284025",
                          "summary":  "1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "DRM12A-P",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  4360000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961284682",
+                         "summary":  "Triple 1” 티타늄 다이아프램 컴프레션 드라이버 array 제공 incredibly clarity 및 efficiency",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

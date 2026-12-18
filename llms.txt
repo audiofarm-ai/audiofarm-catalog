@@ -354,6 +354,7 @@
 - [MYFIX FD-210A 특수 자재 · AV 장비 (43,000원)](https://smartstore.naver.com/audiofarm/products/13960982082): 1 Bag load 1 pcs FD-210A
 - [MYFIX FD-212A 특수 자재 · AV 장비 (54,000원)](https://smartstore.naver.com/audiofarm/products/13960982881): 1 Bag load 1 pcs FD-212A
 - [MYFIX FD-215A 특수 자재 · AV 장비 (54,000원)](https://smartstore.naver.com/audiofarm/products/13960983569): 1 Bag load 1 pcs FD-215A
+- [MYFIX Stage1 스피커 · PA 시스템 (1,222,000원)](https://smartstore.naver.com/audiofarm/products/13960984100): 충전식 스택형 액티브 스피커(Bluetooth, DSP장착) / 1x10" Sub, 4x3" MF, RMS 200W, SPL 118db
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

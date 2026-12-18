@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  633,
+    "count":  634,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11830,6 +11830,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961278722",
                          "summary":  "고효율 2300W Class-D 앰프 제공 넉넉한 헤드룸 용 프로페셔널 용도 · 유니버설 전원 공급 (100-240 VAC)",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 DRM12A 파워드 스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  5740000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961279450",
+                         "summary":  "3-Band Parametric EQ · Array 모드 (DRM12A Only) · DRM18S Features · 카디오이드 모드 (requires multiple DRM18S subs)",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  579,
+    "count":  580,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10766,6 +10766,26 @@
                                       "음향프로세서",
                                       "방송장비",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 402VLZ4 402채널 아날로그 믹서",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  280000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961238268",
+                         "summary":  "2 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

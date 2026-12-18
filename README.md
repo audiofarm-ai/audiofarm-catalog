@@ -405,7 +405,7 @@
 | **MYFIX** | **DAP-4080** | 특수 자재 · AV 장비 | 4 input 8 output audio processor | 1,816,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961023952) |
 | **MYFIX** | **PS-840** | 특수 자재 · AV 장비 | 8채널 전원 분배기, 스케줄러 | 859,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961024583) |
 | **MYFIX** | **PS-2201** | 특수 자재 · AV 장비 | 8채널 전원 분배기 | 551,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961025062) |
-| **MYFIX** | **XLR-XLR** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 1.5m / 길이 1.5m / XLR(M)-XLR(F) Cable: / 6MM | 20,450원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961025744) |
+| **MYFIX** | **XLR-XLR** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 1.5m / 길이 1.5m / XLR(M)-XLR(F) Cable: / 6MM | 28,370원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961028808) |
 | **MYFIX** | **MC-3** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 3m / 길이 3m / | 23,420원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961026193) |
 | **MYFIX** | **MC-2** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 2m / 길이 2m / 24GA Spiral shield / 100% OFC | 22,760원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961026856) |
 | **MYFIX** | **MC-5** | 프로 음향 마이크 | XLR(M)-XLR(F) 마이크 케이블 5m / 길이 5m / | 32,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961027451) |

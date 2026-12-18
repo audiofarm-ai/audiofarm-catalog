@@ -502,6 +502,7 @@
 | **Seetronic** | **MP3X** | 특수 자재 · AV 장비 | 6.35 스테레오 플러그 크롬 · 연결 방식 Plug · 성별(암/수) Male · 정격 전류 depends on mating connector | 5,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961151875) |
 | **SoundKing** | **BA4450** | 믹서 · 단테 I/O | 4채널 · 450W@8Ω · 675W@4Ω · XLR/SPEAKON | 1,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961152512) |
 | **Seetronic** | **MP3X-B** | 특수 자재 · AV 장비 | 6.35 스테레오 플러그 블랙 · 용도 케이블 제작용 폰 플러그 · 제조사 Seetronic · 판매 단위 1개 | 5,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961153240) |
+| **SoundKing** | **BA4600** | 믹서 · 단테 I/O | 4채널 · 600W@8Ω · 900W@4Ω · XLR/SPEAKON | 1,310,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961153995) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

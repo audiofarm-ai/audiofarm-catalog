@@ -377,6 +377,7 @@
 - [MYFIX PM-120 특수 자재 · AV 장비 (1,145,000원)](https://smartstore.naver.com/audiofarm/products/13961011345): RMS 215W, 6 zone, FM, Bluetooth, USB/SD
 - [MYFIX PM-250 특수 자재 · AV 장비 (1,497,000원)](https://smartstore.naver.com/audiofarm/products/13961011898): RMS 550W, 6 zone, FM, Bluetooth, USB/SD
 - [MYFIX PM-350 특수 자재 · AV 장비 (1,805,000원)](https://smartstore.naver.com/audiofarm/products/13961012757): RMS 850W, 6 zone, FM, Bluetooth, USB/SD
+- [MYFIX PS-120 특수 자재 · AV 장비 (738,000원)](https://smartstore.naver.com/audiofarm/products/13961013633): RMS 120W, 2 zone, FM, Bluetooth, USB/SD
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

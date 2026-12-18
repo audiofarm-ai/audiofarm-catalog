@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  668,
+    "count":  669,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12520,6 +12520,26 @@
                                       "음향프로세서",
                                       "방송장비",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 Compact mixer Carry Bag 전용 가방",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  170000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961307209",
+                         "summary":  "DLZ Creator XS, ProFX10 GO, ProFX6v3+, MobileMix 등 컴팩트 믹서 전용 캐리백 · 조절식 디바이더로 믹서 슬롯 맞춤 구성 · 마이크·헤드폰",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

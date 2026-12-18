@@ -570,6 +570,7 @@
 | **Seetronic** | **SCSM3** | 특수 자재 · AV 장비 | XLR 수 3핀 니켈쉘 은접점 | 4,060원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961202432) |
 | **Seetronic** | **SL4MP** | 스피커 · PA 시스템 | 스피커 4극 샤시 커넥터 D형 | 4,280원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961203636) |
 | **BELDEN** | **벨덴 4855RBUHD3 12G 4K UHD 2.6C용 BNC 커넥터 50개입** | 특수 자재 · AV 장비 | 2.6C 케이블용, 50EA/box, 50개입 1박스 | 310,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961206468) |
+| **BELDEN** | **벨덴 4694RBUHD3 12G 4K UHD 4.6C용 BNC 커넥터 50개입** | 특수 자재 · AV 장비 | 4.6C 케이블용, 50EA/box, 50개입 1박스 | 313,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961207390) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

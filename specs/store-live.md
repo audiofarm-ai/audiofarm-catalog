@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **476종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **477종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -481,6 +481,7 @@
 | **Seetronic** | **MT380-2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961155932) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961157059) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MT390** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961157825) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 2,366,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961158335) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

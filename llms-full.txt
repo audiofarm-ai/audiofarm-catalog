@@ -194,6 +194,7 @@
 - [Powersoft Duecanali 804 DSP+D 믹서 · 단테 I/O (3,410,000원)](https://smartstore.naver.com/audiofarm/products/13960726835): 2채널 · 총 800W · 채널당 400W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU
 - [Powersoft WMP SQUARE 4POS SELECTOR White 특수 자재 · AV 장비 (139,000원)](https://smartstore.naver.com/audiofarm/products/13960727456): Square, White, 4포지션 로터리 스위치, GPI, 10kΩ, 최대 100m
 - [Powersoft Ottocanali 4K4 믹서 · 단테 I/O (7,900,000원)](https://smartstore.naver.com/audiofarm/products/13960727906): 8채널 · 총 4,000W @ 4Ω · 채널당 500W @ 4Ω · 70V/100V Hi-Z 500W · 메인/보조 입력 전환
+- [Powersoft X8 DSP+D 믹서 · 단테 I/O (23,480,000원)](https://smartstore.naver.com/audiofarm/products/13960728363): 8채널 · 5,200W@2Ω/ch · 2RU · DSP + Dante · 삼상 전원 대응
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

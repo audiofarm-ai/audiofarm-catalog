@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  354,
+    "count":  355,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6656,6 +6656,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961010292",
                          "summary":  "4 RMS / 400W x 4CH",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "Zone-610",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  782000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961010847",
+                         "summary":  "4Ω 600W x 6CH RMS",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

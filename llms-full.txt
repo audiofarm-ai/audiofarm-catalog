@@ -412,6 +412,7 @@
 - [MYFIX F5-2 특수 자재 · AV 장비 (19,130원)](https://smartstore.naver.com/audiofarm/products/13961035556): XLR(F)-6.35mm 모노 케이블 2m / 길이 2m / 24 GA spiral shield
 - [MYFIX F5-3 특수 자재 · AV 장비 (22,760원)](https://smartstore.naver.com/audiofarm/products/13961036090): XLR(F)-6.35mm 모노 케이블 3m / 길이 3m / 100% OFC
 - [MYFIX F5-5 특수 자재 · AV 장비 (29,030원)](https://smartstore.naver.com/audiofarm/products/13961036745): XLR(F)-6.35mm 모노 케이블 5m / 길이 5m /
+- [MYFIX 마이픽스 5M-1.5 6.35mm 모노-6.35mm 모노 케이블 1.5m 특수 자재 · AV 장비 (16,490원)](https://smartstore.naver.com/audiofarm/products/13961037305): 6.35mm 모노-6.35mm 모노 케이블 1.5m / 길이 1.5m / 6.35 mono-6.35mono
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

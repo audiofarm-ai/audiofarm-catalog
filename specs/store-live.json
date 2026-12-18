@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  219,
+    "count":  220,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4134,6 +4134,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960753344",
                          "summary":  "2채널 · 총 3000W · 1500W/ch @ 4Ω · 1200W/ch @ 8Ω · DSP · Dante",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "T302 A",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  4780000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960753786",
+                         "summary":  "2채널 · 총 3000W · 1500W/ch @ 4Ω · 1200W/ch @ 8Ω · DSP",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  380,
+    "count":  381,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7136,6 +7136,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961030121",
                          "summary":  "XLR(M)-XLR(F) 마이크 케이블 / 길이 3Sm / 3M 100% OFC",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MC-5S",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  39260,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961030960",
+                         "summary":  "XLR(M)-XLR(F) 마이크 케이블 / 길이 5Sm / 5M 100% OFC",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

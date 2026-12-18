@@ -581,6 +581,7 @@
 - [MACKIE MDB-1P 특수 자재 · AV 장비 (139,000원)](https://smartstore.naver.com/audiofarm/products/13961224410): 패시브 Direct Box · High-임피던스 1/4" 입력 · Thru 출력 · -15dB pad 보장 디스토션-free 성능 connecting high-level sources
 - [MACKIE MDB-2P 특수 자재 · AV 장비 (172,000원)](https://smartstore.naver.com/audiofarm/products/13961225330): High-임피던스 1/4" 입력 · Thru 출력 · -15dB pads 보장 디스토션-free 성능 connecting high-출력 sources
 - [MACKIE MDB-1A 특수 자재 · AV 장비 (172,000원)](https://smartstore.naver.com/audiofarm/products/13961225901): High-임피던스 1/4" 입력 · Thru 출력 · -20dB pad 보장 디스토션-free 성능 connecting high-level sources · 파워드 via 48v 팬텀 파워
+- [MACKIE MDB-USB 특수 자재 · AV 장비 (376,000원)](https://smartstore.naver.com/audiofarm/products/13961226641): 고해상도 24bit/96kHz interface · 밸런스드, 로우 임피던스 XLR 출력 · 그라운드 리프트 · Output 레벨 컨트롤 · Mono switch
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  339,
+    "count":  340,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6387,6 +6387,26 @@
                                       "강당스피커",
                                       "매장스피커",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "FM-212A",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1024000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960990445",
+                         "summary":  "충전식 포터블 액티브 스피커(무선마이크2개, Bluetooth, USB play) / Sub 12\" Woofer, RMS200W, 배터리 12시간, UHF무선마이크2, B",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

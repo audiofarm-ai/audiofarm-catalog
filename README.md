@@ -377,6 +377,7 @@
 | **MYFIX** | **마이픽스 AC Bridge Bracket 연결 브라켓** | 특수 자재 · AV 장비 | 연결 브라켓(AC전용) | 32,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960997389) |
 | **MYFIX** | **X-CUBE** | 스피커 · PA 시스템 | 설치용 하이파이 패시브 스피커 (국내 하이파이 제작업체와 콜라보 제작) / 50W, 4ohm, full range speaker | 43,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960999088) |
 | **MYFIX** | **WA-R8T** | 스피커 · PA 시스템 | 실외용 코액시얼 방수 스피커 (하이 임피던스 전용) / 8" / 100V, 15W 320 x 340 x 240mm, 5.3kg | 353,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961002740) |
+| **MYFIX** | **WA-R8** | 스피커 · PA 시스템 | 실외용 코액시얼 방수 스피커 (로우 임피던스 전용) / 8" / 6Ω, 86dB, 320 x 340 x 240mm, 2.5kg | 309,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961003745) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  409,
+    "count":  410,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7638,6 +7638,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961048995",
                          "summary":  "하이브리드 / 파워콘 / 제작 / (XLR\u0026 / ) / 65cm Mighty5\u00266 Top to Top",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MP-75",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  71600,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961049754",
+                         "summary":  "하이브리드 / 파워콘 / 제작 / (XLR\u0026 / ) / 75cm Mighty5\u00266 Sub to Sub",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

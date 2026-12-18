@@ -650,6 +650,7 @@
 | **MACKIE** | **SRM210** | 스피커 · PA 시스템 | 2000W Class-D Amplifier · 유니버설 전원 공급 (100-240 VAC) · 전원 Factor Correction 용 stable operation even | 1,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961267924) |
 | **MACKIE** | **SRM212** | 스피커 · PA 시스템 | 2000W Class-D Amplifier · 유니버설 전원 공급 (100-240 VAC) · 전원 Factor Correction 용 stable operation even | 2,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961268502) |
 | **MACKIE** | **SRM215** | 스피커 · PA 시스템 | 2000W Class-D Amplifier · 유니버설 전원 공급 (100-240 VAC) · 전원 Factor Correction 용 stable operation even | 2,340,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961269125) |
+| **MACKIE** | **맥키 C200 패시브 스피커** | 스피커 · PA 시스템 | 10인치 고출력 우퍼 · 1.4인치 티타늄 컴프레션 드라이버 · 패시브 스피커 (외부 파워앰프 필요) · 주파수 응답 89Hz–20kHz (-3dB), 59Hz–22kHz (-10dB) | 746,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961269968) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

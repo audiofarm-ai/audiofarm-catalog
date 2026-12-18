@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  266,
+    "count":  267,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5036,6 +5036,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "PSS-408",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  670000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960918762",
+                         "summary":  "24채널 USB 충전 스테이션 / USB To USB-C 케이블 16개 포함",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

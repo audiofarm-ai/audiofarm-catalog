@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  583,
+    "count":  584,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10839,6 +10839,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961240615",
                          "summary":  "6 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 1642VLZ4 1642채널 아날로그 믹서",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1760000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961241453",
+                         "summary":  "10 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

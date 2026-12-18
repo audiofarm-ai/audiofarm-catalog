@@ -595,6 +595,7 @@
 | **MACKIE** | **MDB-2P** | 특수 자재 · AV 장비 | High-임피던스 1/4" 입력 · Thru 출력 · -15dB pads 보장 디스토션-free 성능 connecting high-출력 sources | 172,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961225330) |
 | **MACKIE** | **MDB-1A** | 특수 자재 · AV 장비 | High-임피던스 1/4" 입력 · Thru 출력 · -20dB pad 보장 디스토션-free 성능 connecting high-level sources · 파워드 via 48v 팬텀 파워 | 172,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961225901) |
 | **MACKIE** | **MDB-USB** | 특수 자재 · AV 장비 | 고해상도 24bit/96kHz interface · 밸런스드, 로우 임피던스 XLR 출력 · 그라운드 리프트 · Output 레벨 컨트롤 · Mono switch | 376,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961226641) |
+| **MACKIE** | **M48** | 프로 음향 마이크 | 전원 W전체 또는 9v 배터리 · 최적 — condenser 마이크s 및 equipment that require 48v 팬텀 파워 · 파워드 by 포함 AC adapter 또는 9v 배터리 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961227262) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

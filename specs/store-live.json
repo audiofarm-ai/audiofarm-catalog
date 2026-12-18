@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  372,
+    "count":  373,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6982,6 +6982,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961024583",
                          "summary":  "8채널 전원 분배기, 스케줄러",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "PS-2201",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  551000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961025062",
+                         "summary":  "8채널 전원 분배기",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

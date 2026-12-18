@@ -553,6 +553,7 @@
 | **SoundKing** | **SD200** | 특수 자재 · AV 장비 | 5드럼 3심벌 · 8인치 스네어 · USB · 29프리셋 | 793,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961185383) |
 | **Seetronic** | **SCMM3** | 특수 자재 · AV 장비 | XLR 수 3핀 크롬쉘 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4pF | 3,840원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961186176) |
 | **SoundKing** | **EJ780** | 스피커 · PA 시스템 | 53mm 다이나믹 · 60Ω · 18Hz-25kHz · 3M 케이블 | 69,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961186941) |
+| **Seetronic** | **SCWF3** | 특수 자재 · AV 장비 | IP65 XLR 암 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF | 10,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961187528) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

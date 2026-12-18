@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **156종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **157종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -161,6 +161,7 @@
 | **Powersoft** | **UNICA 4T** | 디지털/가전 > 음향가전 > 리시버/앰프 | 21,340,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960718593) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 8M 1K8** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960719267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Ottocanali 12K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 10,950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960719722) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **UNICA 8T** | 디지털/가전 > 음향가전 > 리시버/앰프 | 17,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960720231) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

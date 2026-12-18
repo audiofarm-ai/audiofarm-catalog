@@ -647,6 +647,7 @@
 - [MACKIE Thump115S 스피커 · PA 시스템 (1,690,000원)](https://smartstore.naver.com/audiofarm/products/13961272548): 15인치 고성능 우퍼 · 앰프 출력 1400W 피크 Class-D · 주파수 응답 36Hz–180Hz (-10dB), 46Hz–150Hz (-3dB) · 최대 SPL 131dB
 - [SoundKing MACKIE Thump118S 스피커 · PA 시스템 (1,823,500원)](https://smartstore.naver.com/audiofarm/products/13961273213): 18인치 고성능 우퍼 · 앰프 출력 1400W 피크 Class-D · 주파수 응답 30Hz–150Hz (-10dB), 40Hz–120Hz (-3dB) · 최대 SPL 132dB
 - [MACKIE 맥키 ThumpSub GO 파워드 서브우퍼 스피커 · PA 시스템 (1,160,000원)](https://smartstore.naver.com/audiofarm/products/13961273876): Two 커스텀 8” low frequency 드라이버s · 400W Class-D 앰프 · 최대 12 Hours 배터리 Life (6 당 배터리)
+- [MACKIE 맥키 SR18S 파워드 서브우퍼 스피커 · PA 시스템 (2,470,000원)](https://smartstore.naver.com/audiofarm/products/13961274545): 18인치 고효율 우퍼 (페라이트) · 앰프 출력 1600W 피크 Class-D · 주파수 응답 33Hz–200Hz (Deep 모드, -10dB) · 최대 SPL 133dB
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

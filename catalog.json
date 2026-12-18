@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  407,
+    "count":  408,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7604,6 +7604,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961047299",
                          "summary":  "2 RCA-C타입 오디오 케이블 1.5m / 길이 1.5m / Audio Cable",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "CY-3",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  37280,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961048255",
+                         "summary":  "2 RCA-C타입 오디오 케이블 3m / 길이 3m / (2 RCA - C Type )",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  473,
+    "count":  474,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8871,6 +8871,26 @@
                                       "파워앰프",
                                       "음향프로세서",
                                       "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "MT380-2",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  4720,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961155932",
+                         "summary":  "RCA 플러그 레드 금접점 · 정격 전압 \u003c 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
                                       "프로음향",
                                       "오디오팜"
                                   ]

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  196,
+    "count":  197,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -3720,6 +3720,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960740855",
                          "summary":  "4채널 · 총 6000W · 1500W/ch @ 4Ω · 1250W/ch @ 8Ω · DSP · Dante",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "Mezzo 324 A+",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  2310000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960741472",
+                         "summary":  "4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · AES67",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  510,
+    "count":  511,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9537,6 +9537,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961179934",
                          "summary":  "USB A-B D형 블랙 · 연결 방식 USB · 성별(암/수) Female · 절연 저항 ≥ 100 MΩ",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "AM418",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  69000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961180771",
+                         "summary":  "6.35 입력 · XLR 출력 · 링크 · 패시브",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

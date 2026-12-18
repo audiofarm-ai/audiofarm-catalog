@@ -666,6 +666,7 @@
 | **MACKIE** | **맥키 DRM215 파워드 스피커** | 스피커 · PA 시스템 | 고효율 1600W Class-D 앰프 제공 넉넉한 헤드룸 용 프로페셔널 용도 · 유니버설 전원 공급 (100-240 VAC) | 3,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961278025) |
 | **MACKIE** | **맥키 DRM315 파워드 스피커** | 스피커 · PA 시스템 | 고효율 2300W Class-D 앰프 제공 넉넉한 헤드룸 용 프로페셔널 용도 · 유니버설 전원 공급 (100-240 VAC) | 3,210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961278722) |
 | **MACKIE** | **맥키 DRM12A 파워드 스피커** | 스피커 · PA 시스템 | 3-Band Parametric EQ · Array 모드 (DRM12A Only) · DRM18S Features · 카디오이드 모드 (requires multiple DRM18S subs) | 5,740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961279450) |
+| **MACKIE** | **DRM18S** | 스피커 · PA 시스템 | 2000W Class-D 앰프 · 3-Band Parametric EQ · Array 모드 (DRM12A Only) · DRM18S Features | 4,060,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961279962) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

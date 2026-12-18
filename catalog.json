@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  667,
+    "count":  668,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12495,6 +12495,25 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961305912",
                          "summary":  "Dust 커버 용 3204VLZ4 Analog 믹서 · 전용 더스트 커버 — Mackie 3204VLZ4 analog 오디오 믹서 · Prevent 믹서 gathering dust not use",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 402VLZ Mixer Bag 전용 가방",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  96000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961306513",
+                         "summary":  "Carry 가방 용 402VLZ Analog 믹서 · 전용 캐리백 — Mackie 402VLZ4 아날로그 믹서",
                          "tags":  [
                                       "음향믹서",
                                       "디지털믹서",

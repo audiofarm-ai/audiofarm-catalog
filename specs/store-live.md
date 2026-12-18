@@ -260,7 +260,7 @@
 | **MYFIX** | **FR-4H** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960908430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FR-4B** | 디지털/가전 > 음향가전 > 방송음향기기 | 139,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960908861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MW-901G** | 디지털/가전 > 음향가전 > 방송음향기기 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960909360) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MW2-901HA** | 디지털/가전 > 음향가전 > 방송음향기기 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960909849) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MW2-901HA** | 디지털/가전 > 음향가전 > 방송음향기기 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960910455) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

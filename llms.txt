@@ -324,6 +324,7 @@
 - [MYFIX AO-50 프로 음향 마이크 (26,500원)](https://smartstore.naver.com/audiofarm/products/13960943060): 안테나 동축 연장케이블 RG-58 50 / 0.5m
 - [MYFIX AD-15 프로 음향 마이크 (73,800원)](https://smartstore.naver.com/audiofarm/products/13960943567): 안테나 동축 케이블 15M 50
 - [MYFIX AD-10 프로 음향 마이크 (56,200원)](https://smartstore.naver.com/audiofarm/products/13960944110): 안테나 동축 케이블 10M 50
+- [MYFIX AD-20 프로 음향 마이크 (91,400원)](https://smartstore.naver.com/audiofarm/products/13960944857): 안테나 동축 케이블 15M 50
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  392,
+    "count":  393,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7346,6 +7346,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961037925",
                          "summary":  "XLR(F)-6.35mm 모노 케이블 10m / 길이 10m /",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 5M-3 6.35mm 모노-6.35mm 모노 케이블 3m",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  20780,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961038418",
+                         "summary":  "6.35mm 모노-6.35mm 모노 케이블 3m / 길이 3m / OFC",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

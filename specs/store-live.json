@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  295,
+    "count":  296,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5590,6 +5590,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960938418",
                          "summary":  "무지향성 액티브 안테나",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "WA-701",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  276000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960938942",
+                         "summary":  "지향성 패시브 안테나 (컴바이너 전용)",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -404,6 +404,7 @@
 | **MYFIX** | **AT-8080** | 믹서 · 단테 I/O | 8in 8out DSP, 터치패널, 옵션(wifi 렙탈 연결) | 1,266,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961023088) |
 | **MYFIX** | **DAP-4080** | 특수 자재 · AV 장비 | 4 input 8 output audio processor | 1,816,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961023952) |
 | **MYFIX** | **PS-840** | 특수 자재 · AV 장비 | 8채널 전원 분배기, 스케줄러 | 859,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961024583) |
+| **MYFIX** | **PS-2201** | 특수 자재 · AV 장비 | 8채널 전원 분배기 | 551,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961025062) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

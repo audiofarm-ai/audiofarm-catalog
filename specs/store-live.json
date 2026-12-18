@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  254,
+    "count":  255,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4809,6 +4809,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960908861",
                          "summary":  "900MHz 벨트팩",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MW-901G",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  140000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960909360",
+                         "summary":  "기타 일렉기타 섹소폰 악기용 무선시스템",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  533,
+    "count":  534,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9934,6 +9934,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961199030",
                          "summary":  "HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SAHDMI-W",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  25180,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961199557",
+                         "summary":  "HDMI D형 메탈쉘 방수 커넥터",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

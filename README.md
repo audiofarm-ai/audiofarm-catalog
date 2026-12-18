@@ -636,7 +636,7 @@
 | **MACKIE** | **SRM150** | 스피커 · PA 시스템 | 3-채널 믹서 · 3-band active EQ · 2 고헤드룸 Mackie Mic/line 프리앰프 · 48V 팬텀 파워 | 641,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961256456) |
 | **MACKIE** | **Thrash12v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 12” 우퍼 · Height: 24.2 / 614 mm | 795,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257287) |
 | **MACKIE** | **Thrash15v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 15” 우퍼 · Height: 27.2 / 691 mm | 910,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257990) |
-| **MACKIE** | **Thrash212** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · 주파수 응답: 52Hz – 20kHz · 최대 SPL: 125 dB · Inputs 1 및 2 특징 XLR/TRS combo 입력 | 580,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961258785) |
+| **MACKIE** | **Thrash212** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · 주파수 응답: 52Hz – 20kHz · 최대 SPL: 125 dB · Inputs 1 및 2 특징 XLR/TRS combo 입력 | 1,040,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961260354) |
 | **MACKIE** | **Thrash215** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · x 주파수 응답: 38Hz – 20kHz (-10dB) · 최대 SPL: 126 dB | 754,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961259635) |
 <!-- AUTO_CATALOG_TABLE_END -->
 

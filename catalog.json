@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  477,
+    "count":  478,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8950,6 +8950,24 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "BD21200",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1640000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961158914",
+                         "summary":  "2채널 · 1200W@8Ω · 1800W@4Ω · Ravenna DSP AES67",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

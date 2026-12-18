@@ -214,6 +214,7 @@
 | **Powersoft** | **X8 DSP+ETH** | 믹서 · 단테 I/O | 8채널 · 5,200W@2Ω/ch · 2RU · DSP + Ethernet · 삼상 전원 대응 | 21,720,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960732373) |
 | **Powersoft** | **Quattrocanali 2404 DSP** | 믹서 · 단테 I/O | 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 4,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960732890) |
 | **Powersoft** | **Mezzo 604 A+** | 믹서 · 단테 I/O | 4채널 · 총 600W · 채널당 150W @ 4Ω · 70V 150W/100V 125W · 내장 DSP · AES67 | 2,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960733427) |
+| **Powersoft** | **UNICA 4L 5K4** | 믹서 · 단테 I/O | 4채널 총 5,000W, 채널당 1,250W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU | 8,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960734275) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

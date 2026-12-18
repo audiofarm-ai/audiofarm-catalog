@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  344,
+    "count":  345,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6474,6 +6474,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960999088",
                          "summary":  "설치용 하이파이 패시브 스피커 (국내 하이파이 제작업체와 콜라보 제작) / 50W, 4ohm, full range speaker",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "WA-R8T",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  353000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961002740",
+                         "summary":  "실외용 코액시얼 방수 스피커 (하이 임피던스 전용) / 8\" / 100V, 15W 320 x 340 x 240mm, 5.3kg",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

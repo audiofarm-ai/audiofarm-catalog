@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  569,
+    "count":  570,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10573,6 +10573,26 @@
                                       "음향프로세서",
                                       "방송장비",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 MobileMix 8채널 USB 전원 믹서",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  440000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961231490",
+                         "summary":  "2 마이크/instrument 입력 · XLR 및 1/4\" combo 커넥터s, Hi-Z, low cut 및 48V 팬텀 파워 · 3 different Reverb types",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

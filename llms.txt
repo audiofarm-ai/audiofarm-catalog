@@ -331,6 +331,7 @@
 - [MYFIX X-ear 프로 음향 마이크 (375,000원)](https://smartstore.naver.com/audiofarm/products/13960949398): X-ear 900MHz 인이어 시스템 세트 (랙장착 가능) / 900MHz 송신기 (X-ear 900T) * 1개 / + 수신기 벨트팩 (X-ear 900B) * 1개 +
 - [MYFIX CB-41 프로 음향 마이크 (1,486,000원)](https://smartstore.naver.com/audiofarm/products/13960949970): 광대역 인이어 컴바이너 세트 / 4채널, 광대역 470~970MHz, 전원공급
 - [MYFIX XW-EA40 프로 음향 마이크 (98,000원)](https://smartstore.naver.com/audiofarm/products/13960950612): 인이어 이어폰 (기본) / X-ear & DW 벨트팩 이어폰
+- [MYFIX 마이픽스 XW-EA40(고급) 인이어 이어폰 프로 음향 마이크 (166,000원)](https://smartstore.naver.com/audiofarm/products/13960951211): 인이어 이어폰 (고급) / X-ear & DW 벨트팩 이어폰 (고급형)
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

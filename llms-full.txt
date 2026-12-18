@@ -554,7 +554,7 @@
 - [Seetronic SOM-SOM-2CH-SM-5A-2-B-2 특수 자재 · AV 장비 (933,800원)](https://smartstore.naver.com/audiofarm/products/13961193906): SO2M · 2CH · 싱글모드 · 2m · IP65
 - [Seetronic SOM-SOM-4CH-OM3-5A-150-R-2 특수 자재 · AV 장비 (4,275,600원)](https://smartstore.naver.com/audiofarm/products/13961194566): SO2M · 4CH · OM3 멀티모드 · 150m · IP65
 - [Seetronic CNAC-FPX-20 특수 자재 · AV 장비 (2,740원)](https://smartstore.naver.com/audiofarm/products/13961196534): SAC3FPX-20 전용 방수 커버 · 1개
-- [BELDEN HD-SDI 특수 자재 · AV 장비 (207,800원)](https://smartstore.naver.com/audiofarm/products/13961199030): HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
+- [BELDEN HD-SDI 특수 자재 · AV 장비 (743,500원)](https://smartstore.naver.com/audiofarm/products/13961200362): HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [Seetronic SAHDMI-W 특수 자재 · AV 장비 (25,180원)](https://smartstore.naver.com/audiofarm/products/13961199557): HDMI D형 메탈쉘 방수 커넥터
 <!-- AUTO_LLMS_PRODUCTS_END -->
 

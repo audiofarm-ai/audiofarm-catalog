@@ -235,7 +235,7 @@
 | **MYFIX** | **UH-222** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 386,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960890226) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **HM-600S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960890988) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **HM-500S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960891484) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PW-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960892877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PW-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960892877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PW-910R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960894129) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PW-900D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960894726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PW-900B** | 디지털/가전 > 음향가전 > 방송음향기기 | 210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960895477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

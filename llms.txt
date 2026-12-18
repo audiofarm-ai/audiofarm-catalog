@@ -386,6 +386,7 @@
 - [MYFIX FXP-308 믹서 · 단테 I/O (760,000원)](https://smartstore.naver.com/audiofarm/products/13961018344): 8채널 파워드 믹서 / 170W*2, 8channel, blue side panel
 - [MYFIX FXP-508 믹서 · 단테 I/O (1,266,000원)](https://smartstore.naver.com/audiofarm/products/13961019501): 8채널 파워드 믹서 (하드케이스 장착형) / 500W*2, 8 channel, 하드케이스
 - [MYFIX BXP-310 믹서 · 단테 I/O (1,068,000원)](https://smartstore.naver.com/audiofarm/products/13961020739): 10채널 파워드 믹서 (랙 장착형) / 300W*2, 10 channel
+- [MYFIX BXP-510 믹서 · 단테 I/O (1,288,000원)](https://smartstore.naver.com/audiofarm/products/13961021669): 10채널 파워드 믹서 (랙 장착형) / 500W*2, 10 channel
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

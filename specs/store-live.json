@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  250,
+    "count":  251,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4740,6 +4740,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "BW-2B",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  69000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960906904",
+                         "summary":  "900MHz 벨트팩",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  462,
+    "count":  463,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8672,6 +8672,24 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "BA21200",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1310000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961147876",
+                         "summary":  "2채널 · 1200W@8Ω · 1800W@4Ω · XLR/SPEAKON",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

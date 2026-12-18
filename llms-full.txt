@@ -578,6 +578,7 @@
 - [BELDEN 벨덴 9395 악기 모노 케이블 100M 1롤 특수 자재 · AV 장비 (592,800원)](https://smartstore.naver.com/audiofarm/products/13961220144): 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 9841 RS통신 DMX 조명 케이블 300M 1롤 특수 자재 · AV 장비 (860,100원)](https://smartstore.naver.com/audiofarm/products/13961220731): RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤 특수 자재 · AV 장비 (1,019,600원)](https://smartstore.naver.com/audiofarm/products/13961221372): RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
+- [MACKIE Mix5 믹서 · 단테 I/O (110,000원)](https://smartstore.naver.com/audiofarm/products/13961222034): 1 Mic/Line Input 및 2 스테레오 Line Inputs · 2-Band EQ · 5-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 1 마이크/line 입력
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

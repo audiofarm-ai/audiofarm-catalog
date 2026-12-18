@@ -317,6 +317,7 @@
 - [ALTO TS108C 스피커 · PA 시스템 (1,190,000원)](https://smartstore.naver.com/audiofarm/products/13960936446): 600W 피크/300W RMS, 8인치 서브+2.75인치 x6 컬럼, 블루투스, 전용 가방 포함
 - [MYFIX WA-901 프로 음향 마이크 (298,000원)](https://smartstore.naver.com/audiofarm/products/13960937691): 지향성 액티브 안테나
 - [MYFIX WA-801 프로 음향 마이크 (298,000원)](https://smartstore.naver.com/audiofarm/products/13960938418): 무지향성 액티브 안테나
+- [MYFIX WA-701 프로 음향 마이크 (276,000원)](https://smartstore.naver.com/audiofarm/products/13960938942): 지향성 패시브 안테나 (컴바이너 전용)
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

@@ -682,6 +682,7 @@
 | **MACKIE** | **HM-400** | 믹서 · 단테 I/O | 4채널 헤드폰 앰프, 19인치 랙마운트 1U · 헤드폰 출력 총 12개 (채널당 3개) · 채널별 Aux 입력과 밸런스 컨트롤로 메인/Aux 믹스 · 채널별 뮤트 · 스테레오/2채널 모드 스위치 | 460,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961288755) |
 | **MACKIE** | **HM-800** | 믹서 · 단테 I/O | 8채널 헤드폰 앰프, 19인치 랙마운트 · 헤드폰 출력 총 16개 (채널당 2개) · 채널별 Aux 입력으로 개별 믹스 구성 · 메인 스테레오 입력 · 스테레오 출력 | 580,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961289600) |
 | **MACKIE** | **EM-89D** | 프로 음향 마이크 | 프로페셔널 품질 that’s affordable · Voiced 용 stage, built 용 road, priced 용 wallet · 견고한 구조 | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961290247) |
+| **MACKIE** | **EM-91C** | 프로 음향 마이크 | 프로페셔널 품질 that’s affordable · Voiced 용 exceptional detail 및 versatility · 견고한 구조 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961290879) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

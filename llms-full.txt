@@ -234,6 +234,7 @@
 - [Powersoft Quattrocanali 8804 DSP 믹서 · 단테 I/O (7,800,000원)](https://smartstore.naver.com/audiofarm/products/13960748631): 4채널 · 총 9600W · 채널당 1600W@8Ω · 2400W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
 - [Powersoft Mezzo 322 AD 믹서 · 단테 I/O (1,940,000원)](https://smartstore.naver.com/audiofarm/products/13960749175): 2채널 · 총 320W · 채널당 160W @ 4Ω · 70V 160W/100V 160W · 내장 DSP · Dante/AES67
 - [Powersoft T902 A 믹서 · 단테 I/O (7,070,000원)](https://smartstore.naver.com/audiofarm/products/13960749815): 2채널 · 총 8000W · 3200W/ch @ 4Ω · 1800W/ch @ 8Ω · DSP
+- [Powersoft Mezzo 322 A+ 믹서 · 단테 I/O (1,870,000원)](https://smartstore.naver.com/audiofarm/products/13960750332): 2채널 · 총 320W · 채널당 160W @ 4Ω · 70V 160W/100V 160W · 내장 DSP · AES67
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

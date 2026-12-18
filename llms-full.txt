@@ -182,6 +182,7 @@
 - [Powersoft UNICA 4L 16K4 믹서 · 단테 I/O (15,810,000원)](https://smartstore.naver.com/audiofarm/products/13960720927): 4채널 총 16,000W, 채널당 4,000W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU
 - [Powersoft WMP SQUARE LEVEL Black 특수 자재 · AV 장비 (139,000원)](https://smartstore.naver.com/audiofarm/products/13960721341): Square, Black, 로터리 레벨, GPI, 10kΩ, 최대 100m
 - [Powersoft Ottocanali 8K4 DSP+D 믹서 · 단테 I/O (9,320,000원)](https://smartstore.naver.com/audiofarm/products/13960721808): 8채널 · 총 8,000W @ 4Ω · 채널당 1,000W @ 4Ω · 70V/100V Hi-Z 1,000W · DSP+D Dante/AES67
+- [Powersoft Duecanali 6404 DSP+ 믹서 · 단테 I/O (7,250,000원)](https://smartstore.naver.com/audiofarm/products/13960722281): 2채널 · 총 6400W · 채널당 3200W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

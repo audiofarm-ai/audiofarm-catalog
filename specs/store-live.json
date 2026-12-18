@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  557,
+    "count":  558,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10345,6 +10345,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961222034",
                          "summary":  "1 Mic/Line Input 및 2 스테레오 Line Inputs · 2-Band EQ · 5-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 1 마이크/line 입력",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "Mix8",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  170000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961222949",
+                         "summary":  "3-Band EQ · 8-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 2 마이크/line 입력 · 스튜디오-level audio 품질 · 2 스테레오 1/4\" line 입력",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

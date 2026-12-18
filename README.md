@@ -274,6 +274,7 @@
 | **MYFIX** | **마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery** | 프로 음향 마이크 | 핸드, 벨트팩 내장 Battery | 6,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960899867) |
 | **MYFIX** | **마이픽스 GW-42M 구즈넥** | 프로 음향 마이크 | 구즈넥(42cm) | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960900385) |
 | **MYFIX** | **마이픽스 18650 2P Case Battery 2P Case** | 프로 음향 마이크 | Battery 2P Case | 11,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960900852) |
+| **MYFIX** | **LW-902R** | 프로 음향 마이크 | 보급형 2채널 다이나믹 무선마이크 세트 / 900MHz 리시버 (LW-902R) * 1개 / + 다이나믹 핸드 (LW-901HA) * 2개 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960901377) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -400,6 +400,7 @@
 - [MYFIX MC-2 프로 음향 마이크 (22,760원)](https://smartstore.naver.com/audiofarm/products/13961026856): XLR(M)-XLR(F) 마이크 케이블 2m / 길이 2m / 24GA Spiral shield / 100% OFC
 - [MYFIX MC-5 프로 음향 마이크 (32,990원)](https://smartstore.naver.com/audiofarm/products/13961027451): XLR(M)-XLR(F) 마이크 케이블 5m / 길이 5m /
 - [MYFIX MC-10 프로 음향 마이크 (51,140원)](https://smartstore.naver.com/audiofarm/products/13961028119): XLR(M)-XLR(F) 마이크 케이블 10m / 길이 10m /
+- [MYFIX MC-2S 프로 음향 마이크 (30,020원)](https://smartstore.naver.com/audiofarm/products/13961029430): XLR(M)-XLR(F) 마이크 케이블 / 길이 2Sm / 2M 100% OFC
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

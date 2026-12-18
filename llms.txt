@@ -624,6 +624,7 @@
 - [MACKIE Thrash12v2 스피커 · PA 시스템 (795,000원)](https://smartstore.naver.com/audiofarm/products/13961257287): 1300W 앰프 · 1” 트위터 · 12” 우퍼 · Height: 24.2 / 614 mm
 - [MACKIE Thrash15v2 스피커 · PA 시스템 (910,000원)](https://smartstore.naver.com/audiofarm/products/13961257990): 1300W 앰프 · 1” 트위터 · 15” 우퍼 · Height: 27.2 / 691 mm
 - [MACKIE Thrash212 스피커 · PA 시스템 (580,000원)](https://smartstore.naver.com/audiofarm/products/13961258785): 1300W ultra-efficient Class-D 앰프 · 주파수 응답: 52Hz – 20kHz · 최대 SPL: 125 dB · Inputs 1 및 2 특징 XLR/TRS combo 입력
+- [MACKIE Thrash215 스피커 · PA 시스템 (754,500원)](https://smartstore.naver.com/audiofarm/products/13961259635): 1300W ultra-efficient Class-D 앰프 · x 주파수 응답: 38Hz – 20kHz (-10dB) · 최대 SPL: 126 dB
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

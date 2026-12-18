@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  489,
+    "count":  490,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9174,6 +9174,25 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "사운드킹 KG08+RM 8채널 아날로그 믹서 (랙마운트 포함)",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  387000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961165792",
+                         "summary":  "Mono 4+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  279,
+    "count":  280,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5282,6 +5282,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960927485",
                          "summary":  "이어셋 마이크 (3pin type)",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "WP-30",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  59000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960928092",
+                         "summary":  "라벨이어 핀마이크 (3pin type)",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  625,
+    "count":  626,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11674,6 +11674,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961273876",
                          "summary":  "Two 커스텀 8” low frequency 드라이버s · 400W Class-D 앰프 · 최대 12 Hours 배터리 Life (6 당 배터리)",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 SR18S 파워드 서브우퍼",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2470000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961274545",
+                         "summary":  "18인치 고효율 우퍼 (페라이트) · 앰프 출력 1600W 피크 Class-D · 주파수 응답 33Hz–200Hz (Deep 모드, -10dB) · 최대 SPL 133dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

@@ -642,6 +642,7 @@
 | **MACKIE** | **Thump15v4** | 스피커 · PA 시스템 | 1400W clean class-D 앰프 출력 · 1” Lavoce Italiana 커스텀 컴프레션 드라이버 · 15” high-성능 low frequency 우퍼 · Loudest volume | 1,255,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961262119) |
 | **MACKIE** | **Thump212** | 스피커 · PA 시스템 | 12인치 고성능 우퍼 · 1인치 컴프레션 드라이버 · 앰프 출력 1400W 피크 Class-D (LF 1200W / HF 200W) | 920,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961263071) |
 | **MACKIE** | **Thump215** | 스피커 · PA 시스템 | 15인치 고성능 우퍼 · 1인치 컴프레션 드라이버 · 앰프 출력 1400W 피크 Class-D (LF 1200W / HF 200W) | 959,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961263888) |
+| **MACKIE** | **SRM350v3** | 스피커 · PA 시스템 | 내장 2-채널 믹서 · 1000W system 전원 paired · 커스텀 transducers deliver gig-level volumes · room 예비 | 1,052,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961264513) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

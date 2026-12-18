@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **494종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **495종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -499,6 +499,7 @@
 | **HMH** | **SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 463,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961167531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9451 2심 22AWG 랙배선 호일쉴드 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 315,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168792) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **사운드킹 KG12+RM 12채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 551,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961169302) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

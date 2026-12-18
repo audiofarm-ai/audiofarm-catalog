@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  272,
+    "count":  273,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5145,6 +5145,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960922125",
                          "summary":  "중급 다이나믹 마이크 (높은 흡입력과 고음질로 보컬과 악기 수음에 적합) / 유선 다이나믹 마이크",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MD-48",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  79000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960922707",
+                         "summary":  "보급형 다이나믹 마이크 (하드케이스 포함) / 유선 다이나믹 마이크",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

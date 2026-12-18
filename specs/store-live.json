@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  160,
+    "count":  161,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -3080,6 +3080,24 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960721808",
                          "summary":  "8채널 · 총 8,000W @ 4Ω · 채널당 1,000W @ 4Ω · 70V/100V Hi-Z 1,000W · DSP+D Dante/AES67",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "Duecanali 6404 DSP+",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  7250000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960722281",
+                         "summary":  "2채널 · 총 6400W · 채널당 3200W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU",
                          "tags":  [
                                       "파워앰프",
                                       "음향프로세서",

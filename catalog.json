@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  575,
+    "count":  576,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10684,6 +10684,25 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961234848",
                          "summary":  "48-volt 팬텀 파워 · Route Audio 채널 3/4 · 2x4 192 kHz USB 녹음 · 6-채널 USB 믹서",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "ProFX10v3",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  610000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961235493",
+                         "summary":  "48-volt 팬텀 파워 · Route Audio 채널 3/4 · 10-채널 USB 믹서 · four 저노이즈, 고헤드룸 Onyx 프리앰프 that provide 60dB 게인",
                          "tags":  [
                                       "음향믹서",
                                       "디지털믹서",

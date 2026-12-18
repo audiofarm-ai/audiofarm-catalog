@@ -108,7 +108,7 @@
 | **E&W** | **AF-200** | 디지털/가전 > 음향가전 > 방송음향기기 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960003820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MASTER** | **MPX8000** | 디지털/가전 > 음향가전 > 방송음향기기 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958038573) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FL2-11000** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958039349) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **EX-4595 조 단위** | 디지털/가전 > 음향가전 > 방송음향기기 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958039886) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **EX-4595 조 단위** | 디지털/가전 > 음향가전 > 방송음향기기 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960004468) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **K-RD2A 랙 서랍** | 디지털/가전 > 음향가전 > 방송음향기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958040412) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **BGM-200 BGM 앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958040991) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **AD4595** | 디지털/가전 > 음향가전 > 방송음향기기 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960003018) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

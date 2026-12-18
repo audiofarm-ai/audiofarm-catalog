@@ -351,6 +351,7 @@
 - [MYFIX CPA10 특수 자재 · AV 장비 (166,000원)](https://smartstore.naver.com/audiofarm/products/13960975855): 1 Case load 4 pcs CPA10 (752W x 428D x 786H)
 - [MYFIX CPA18S 특수 자재 · AV 장비 (826,000원)](https://smartstore.naver.com/audiofarm/products/13960973779): 1 Case load 1 pcs CPA18S (752W x 612D x 912H)
 - [MYFIX LS-206 특수 자재 · AV 장비 (1,442,000원)](https://smartstore.naver.com/audiofarm/products/13960977403): LS-206 라인어레이 전용 플라잉 범퍼 / Line Array Flying Bumper
+- [MYFIX LS-208 특수 자재 · AV 장비 (1,508,000원)](https://smartstore.naver.com/audiofarm/products/13960978293): LS-208 라인어레이 전용 플라잉 범퍼 / Line Array Flying Bumper
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

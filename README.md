@@ -669,6 +669,7 @@
 | **MACKIE** | **DRM18S** | 스피커 · PA 시스템 | 2000W Class-D 앰프 · 3-Band Parametric EQ · Array 모드 (DRM12A Only) · DRM18S Features | 4,060,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961279962) |
 | **MACKIE** | **FB100** | 스피커 · PA 시스템 | Suspends 최대 four DRM12A 스피커s · Suspends 최대 two 서브우퍼s addition 스피커s (FKDRM18S 플라이웨어 키트 required 용 each 서브우퍼) | 4,140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961280421) |
 | **MACKIE** | **FKDRM18S** | 스피커 · PA 시스템 | Flyware kit 용 mounting Mackie DRM18S 서브우퍼 · Combine | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961281175) |
+| **MACKIE** | **CK100** | 스피커 · PA 시스템 | Mackie 서브우퍼 Caster Kit (용 DRM18S Active & 패시브) · Caster wheel kit 용 Mackie DRM18S 서브우퍼 · Works | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961281795) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

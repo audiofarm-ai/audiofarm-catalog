@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  645,
+    "count":  646,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12066,6 +12066,26 @@
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961286711",
+                         "summary":  "High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MACKIE MC-350",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  500000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961287385",
                          "summary":  "High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악",
                          "tags":  [
                                       "프로마이크",

@@ -379,6 +379,7 @@
 | **MYFIX** | **WA-R8T** | 스피커 · PA 시스템 | 실외용 코액시얼 방수 스피커 (하이 임피던스 전용) / 8" / 100V, 15W 320 x 340 x 240mm, 5.3kg | 353,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961002740) |
 | **MYFIX** | **WA-R8** | 스피커 · PA 시스템 | 실외용 코액시얼 방수 스피커 (로우 임피던스 전용) / 8" / 6Ω, 86dB, 320 x 340 x 240mm, 2.5kg | 309,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961003745) |
 | **MYFIX** | **DA-204** | 특수 자재 · AV 장비 | RMS 8Ω 400W x 2ch, RMS 4Ω 600W x 2ch, 5kg | 958,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961006507) |
+| **MYFIX** | **DA-206** | 특수 자재 · AV 장비 | RMS 8Ω 600W x 2ch, RMS 4Ω 950W x 2ch, 5kg | 1,178,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961007019) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

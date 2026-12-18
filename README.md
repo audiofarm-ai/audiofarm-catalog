@@ -672,6 +672,7 @@
 | **MACKIE** | **CK100** | 스피커 · PA 시스템 | Mackie 서브우퍼 Caster Kit (용 DRM18S Active & 패시브) · Caster wheel kit 용 Mackie DRM18S 서브우퍼 · Works | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961281795) |
 | **MACKIE** | **DRM212-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity · 12” High-excursion 우퍼 제공 minimal 디스토션 | 1,890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961282572) |
 | **MACKIE** | **DRM215-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity · 15” High-excursion 우퍼 제공 minimal 디스토션 | 2,070,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961283276) |
+| **MACKIE** | **DRM315-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity | 3,350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961284025) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

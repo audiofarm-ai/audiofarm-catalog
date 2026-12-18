@@ -548,6 +548,7 @@
 | **Seetronic** | **SCHF3-B** | 특수 자재 · AV 장비 | 스테인리스 XLR 암 은접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤4pF | 9,340원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961182414) |
 | **SoundKing** | **CXA051** | 특수 자재 · AV 장비 | C타입 입력 · XLR 출력 · 볼륨 조절 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961183063) |
 | **Seetronic** | **SCHM3-B** | 특수 자재 · AV 장비 | 스테인리스 XLR 수 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4 pF | 9,340원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961183514) |
+| **SoundKing** | **SD220** | 특수 자재 · AV 장비 | 5드럼 3심벌 · 10인치 스네어 · USB · 29프리셋 | 1,310,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961184198) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

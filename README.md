@@ -375,6 +375,7 @@
 | **MYFIX** | **MD-206A** | 프로 음향 마이크 | 충전식 포터블 액티브 스피커(무선마이크1개, Bluetooth, USB play) / Sub 6.5" HF: 2EA x 2", RMS60W, 배터리 12시간, UHF무선마 | 76,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960991690) |
 | **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 특수 자재 · AV 장비 | 벽부형 브라켓(AC전용) | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960996864) |
 | **MYFIX** | **마이픽스 AC Bridge Bracket 연결 브라켓** | 특수 자재 · AV 장비 | 연결 브라켓(AC전용) | 32,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960997389) |
+| **MYFIX** | **X-CUBE** | 스피커 · PA 시스템 | 설치용 하이파이 패시브 스피커 (국내 하이파이 제작업체와 콜라보 제작) / 50W, 4ohm, full range speaker | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960998434) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

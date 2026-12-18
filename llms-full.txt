@@ -433,6 +433,7 @@
 - [MYFIX MP-65 특수 자재 · AV 장비 (65,000원)](https://smartstore.naver.com/audiofarm/products/13961048995): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 65cm Mighty5&6 Top to Top
 - [MYFIX MP-75 스피커 · PA 시스템 (71,600원)](https://smartstore.naver.com/audiofarm/products/13961049754): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 75cm Mighty5&6 Sub to Sub
 - [MYFIX MP-110 스피커 · PA 시스템 (78,200원)](https://smartstore.naver.com/audiofarm/products/13961050477): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 110cm Mighty6 Sub to Top
+- [MYFIX MP-95 스피커 · PA 시스템 (74,900원)](https://smartstore.naver.com/audiofarm/products/13961051147): 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 95cm Mighty5 Sub to Top
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

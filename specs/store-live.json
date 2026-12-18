@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  259,
+    "count":  260,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4900,6 +4900,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960912111",
                          "summary":  "4pin (Shure타입) 벨트팩 전용 섹소폰(악기용) 마이크",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "CN-90S",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  2600000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960912946",
+                         "summary":  "UHF 무선 컨퍼런스 시스템(다 채널 구즈넥 구동에도 안정적 기술 채택) / 900MHz 컨퍼런스 메인 시스템",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

@@ -396,6 +396,7 @@
 | **MYFIX** | **FX-312** | 프로 음향 마이크 | 12채널 Mixer (랙날개 포함) / 10Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, | 1,079,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961015719) |
 | **MYFIX** | **FX-306** | 프로 음향 마이크 | 6채널 Mixer (랙날개 포함) / 4Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, US | 716,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961016539) |
 | **MYFIX** | **FX-308** | 프로 음향 마이크 | 8채널 Mixer (랙날개 포함) / 6Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, US | 782,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961017541) |
+| **MYFIX** | **FXP-308** | 믹서 · 단테 I/O | 8채널 파워드 믹서 / 170W*2, 8channel, blue side panel | 760,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961018344) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

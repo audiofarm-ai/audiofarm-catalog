@@ -225,7 +225,7 @@
 | **Powersoft** | **Quattrocanali 8804 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960752798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T302 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T302 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,780,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753786) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **HW-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960882518) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **HW-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960883418) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

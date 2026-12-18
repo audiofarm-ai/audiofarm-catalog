@@ -321,7 +321,7 @@
 | **MYFIX** | **WP-10B** | 프로 음향 마이크 | 타이 핀마이크 / Sennheiser 호환 | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960932885) |
 | **MYFIX** | **WP-10** | 프로 음향 마이크 | 라벨이어 핀마이크 / Sennheiser 호환 | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960933393) |
 | **MYFIX** | **WI-10** | 프로 음향 마이크 | 악기 변환 케이블 / Sennheiser 호환 | 54,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960933907) |
-| **MYFIX** | **WD-908F** | 프로 음향 마이크 | 8포트 안테나 분배기 세트 / WD-908F 분배기 1개 + WA-901 액티브안테나 2개 / +연결 동축 케이블 및 전원 케이블 포함 | 680,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960935113) |
+| **MYFIX** | **WD-908F** | 프로 음향 마이크 | 8포트 안테나 분배기 세트 / WD-908F 분배기 1개 + WA-901 액티브안테나 2개 / +연결 동축 케이블 및 전원 케이블 포함 | 749,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960935113) |
 | **MYFIX** | **WD-916F** | 프로 음향 마이크 | 16포트 안테나 분배기 세트 / WD-916F 분배기 1개 + WA-901 액티브안테나 2개 / +연결 동축 케이블 및 전원 케이블 포함 | 903,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960937005) |
 | **ALTO** | **TS108C** | 스피커 · PA 시스템 | 600W 피크/300W RMS, 8인치 서브+2.75인치 x6 컬럼, 블루투스, 전용 가방 포함 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960936446) |
 | **MYFIX** | **WA-901** | 프로 음향 마이크 | 지향성 액티브 안테나 | 298,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960937691) |

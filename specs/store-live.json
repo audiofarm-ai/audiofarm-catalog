@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  595,
+    "count":  596,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11075,6 +11075,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961250456",
                          "summary":  "50 watts RMS bi-amplified Class /B 앰프 출력 · TRS, RCA 및 3.5 mm 입력 · 4.5\" 우븐 우퍼",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "CR5BT",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  309000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961251521",
+                         "summary":  "100 watts RMS bi-amplified Class D 앰프 출력 · TRS, RCA 및 3.5 mm 입력 · 5.25\" 우븐 우퍼",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

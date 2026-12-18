@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  479,
+    "count":  480,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8988,6 +8988,26 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "MTP3C",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  6040,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961159887",
+                         "summary":  "3.5mm 스테레오 플러그 · 정격 전압 \u003c 50 V · 접촉 저항 subject on mating connector · 내전압 1000V DC",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

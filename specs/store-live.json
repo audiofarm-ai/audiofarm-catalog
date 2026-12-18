@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  246,
+    "count":  247,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4652,6 +4652,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960903837",
                          "summary":  "벨트팩 + 핀마이크",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "BW-2R",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  288000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960904317",
+                         "summary":  "보급형 2채널 다이나믹 무선마이크 세트 (랙장착 가능) / 900MHz 리시버 (BW-2R) * 1개 / + 다이나믹 핸드 (BW-2H) * 2개",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

@@ -300,6 +300,7 @@
 | **ALTO** | **TRUEMIX500** | 믹서 · 단테 I/O | 5채널, 마이크 입력 1개, USB 스테레오 녹음·재생, 2밴드 EQ | 100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960917978) |
 | **MYFIX** | **PSS-408** | 프로 음향 마이크 | 24채널 USB 충전 스테이션 / USB To USB-C 케이블 16개 포함 | 670,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960918762) |
 | **MYFIX** | **MG-58** | 프로 음향 마이크 | 구즈넥(57.5cm) Condenser MIC + 유선 베이스 | 270,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960919365) |
+| **MYFIX** | **MG-63C** | 프로 음향 마이크 | 구즈넥(63cm) Condenser MIC | 270,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960920035) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

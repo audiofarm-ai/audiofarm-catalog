@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  498,
+    "count":  499,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9336,6 +9336,25 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "MIX04-AU",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  188000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961172239",
+                         "summary":  "Mono 4+Stereo 2+AUX 1 · TRS 출력 · USB 오디오",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

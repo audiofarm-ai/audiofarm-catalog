@@ -495,6 +495,7 @@
 | **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 526,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961146683) |
 | **Seetronic** | **MP2X** | 특수 자재 · AV 장비 | 6.35 모노 플러그 크롬 · 연결 방식 Plug · 성별(암/수) Male · 정격 전류 depends on mating connector | 4,720원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961147185) |
 | **SoundKing** | **BA21200** | 믹서 · 단테 I/O | 2채널 · 1200W@8Ω · 1800W@4Ω · XLR/SPEAKON | 1,310,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961147876) |
+| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 252,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961148467) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

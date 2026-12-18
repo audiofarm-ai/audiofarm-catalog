@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  428,
+    "count":  429,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8015,6 +8015,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961078573",
                          "summary":  "4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "GL26A-T",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961079384",
+                         "summary":  "8x1인치 HF+2x6.5인치 LF · 400W+150W · 최대129dB · 8.5kg",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

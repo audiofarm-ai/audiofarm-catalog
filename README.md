@@ -167,7 +167,7 @@
 | **FH-02S** | **헤드셋 마이크 스킨컬러** | 프로 음향 마이크 | 헤드셋 마이크 · 스킨컬러 · 경량 착용형 | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960012032) |
 | **FCS-30W** | **천장형 실링 스피커 30W** | 스피커 · PA 시스템 | 천장 매립형 실링 스피커 · 30W | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958061983) |
 | **ARENA** | **EXZ-15P** | 스피커 · PA 시스템 | 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛 | 4,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958062621) |
-| **HMH** | **SQ50** | 스피커 · PA 시스템 | 컴팩트 캐비닛 스피커 · 브래킷 장착형 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958063172) |
+| **HMH** | **SQ50** | 스피커 · PA 시스템 | 컴팩트 캐비닛 스피커 · 브래킷 장착형 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960015955) |
 | **HMH** | **GD70 유선 보컬 마이크** | 프로 음향 마이크 | 유선 핸드마이크 · 보컬·스피치용 · XLR 연결 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958063788) |
 | **HMH** | **AVA056 마이크 하드케이스 세트** | 프로 음향 마이크 | 하드케이스 수납 · 마이크/거치 액세서리 구성 (사진 기준) | 340,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958064516) |
 | **HMH** | **DA-29 랙마운트 파워앰프** | 스피커 · PA 시스템 | 랙마운트형 파워앰프 · 블랙 | 1,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958065002) |

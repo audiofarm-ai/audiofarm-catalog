@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **580종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **581종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -585,6 +585,7 @@
 | **MACKIE** | **ProFX22v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,710,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961236839) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX30v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961237476) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 402VLZ4 402채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961238268) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 802VLZ4 802채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 480,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

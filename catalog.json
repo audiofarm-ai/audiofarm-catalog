@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  640,
+    "count":  641,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11970,6 +11970,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961283276",
                          "summary":  "1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity · 15” High-excursion 우퍼 제공 minimal 디스토션",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "DRM315-P",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  3350000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961284025",
+                         "summary":  "1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

@@ -251,7 +251,7 @@
 | **MYFIX** | **LW-901HA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903222) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-901B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903837) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BW-2R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **BW-1R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 177,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960904790) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **BW-1R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 195,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960904790) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BW-2H** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 89,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905838) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **LIVE1604** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,286,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960906383) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BW-2B** | 디지털/가전 > 음향가전 > 방송음향기기 | 69,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960906904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  446,
+    "count":  447,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -8363,6 +8363,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961136502",
                          "summary":  "2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "KC10D",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  980000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961137212",
+                         "summary":  "1.73인치 HF+10인치 LF · 300W+50W · 126dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

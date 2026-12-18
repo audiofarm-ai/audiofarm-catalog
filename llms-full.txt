@@ -544,6 +544,7 @@
 - [Seetronic SCMM3 특수 자재 · AV 장비 (3,840원)](https://smartstore.naver.com/audiofarm/products/13961186176): XLR 수 3핀 크롬쉘 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4pF
 - [SoundKing EJ780 스피커 · PA 시스템 (69,400원)](https://smartstore.naver.com/audiofarm/products/13961186941): 53mm 다이나믹 · 60Ω · 18Hz-25kHz · 3M 케이블
 - [Seetronic SCWF3 특수 자재 · AV 장비 (10,000원)](https://smartstore.naver.com/audiofarm/products/13961187528): IP65 XLR 암 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF
+- [Seetronic SCWM3 특수 자재 · AV 장비 (8,900원)](https://smartstore.naver.com/audiofarm/products/13961188209): IP65 XLR 수 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤4 pF
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

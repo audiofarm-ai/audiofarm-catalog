@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  359,
+    "count":  360,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6741,6 +6741,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961013633",
                          "summary":  "RMS 120W, 2 zone, FM, Bluetooth, USB/SD",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "PS-240",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  848000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961014327",
+                         "summary":  "RMS 240W, 2 zone, FM, Bluetooth, USB/SD",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

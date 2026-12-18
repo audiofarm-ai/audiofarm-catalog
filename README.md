@@ -566,6 +566,7 @@
 | **Seetronic** | **CNAC-FPX-20** | 특수 자재 · AV 장비 | SAC3FPX-20 전용 방수 커버 · 1개 | 2,740원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961196534) |
 | **BELDEN** | **HD-SDI** | 특수 자재 · AV 장비 | HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 743,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961200362) |
 | **Seetronic** | **SAHDMI-W** | 특수 자재 · AV 장비 | HDMI D형 메탈쉘 방수 커넥터 | 25,180원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961199557) |
+| **Seetronic** | **SCSF3** | 특수 자재 · AV 장비 | XLR 암 3핀 니켈쉘 은접점 | 4,060원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961201126) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -206,6 +206,7 @@
 - [Powersoft Mezzo 604 A+ 믹서 · 단테 I/O (2,830,000원)](https://smartstore.naver.com/audiofarm/products/13960733427): 4채널 · 총 600W · 채널당 150W @ 4Ω · 70V 150W/100V 125W · 내장 DSP · AES67
 - [Powersoft UNICA 4L 5K4 믹서 · 단테 I/O (8,690,000원)](https://smartstore.naver.com/audiofarm/products/13960734275): 4채널 총 5,000W, 채널당 1,250W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU
 - [Powersoft WM TOUCH 4.3 BLACK 특수 자재 · AV 장비 (680,000원)](https://smartstore.naver.com/audiofarm/products/13960734690): 4.3인치 LCD 16:9 300nits, PoE IEEE 802.3af, RJ45 100Mbps, BLACK
+- [Powersoft T904 DSP+D 믹서 · 단테 I/O (9,090,000원)](https://smartstore.naver.com/audiofarm/products/13960735116): 4채널 · 총 8000W · 2000W/ch @ 4Ω · 1600W/ch @ 8Ω · DSP · Dante
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

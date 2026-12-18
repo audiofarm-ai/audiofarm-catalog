@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **314종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **315종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -319,6 +319,7 @@
 | **MYFIX** | **XW-EA40** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960950612) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 디지털/가전 > 음향가전 > 방송음향기기 | 166,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960951211) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS15S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960952210) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **ND-65** | 디지털/가전 > 음향가전 > 방송음향기기 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960952778) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

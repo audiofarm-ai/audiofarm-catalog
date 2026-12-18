@@ -446,6 +446,7 @@
 | **MYFIX** | **MP-95** | 스피커 · PA 시스템 | 하이브리드 / 파워콘 / 제작 / (XLR& / ) / 95cm Mighty5 Sub to Top | 74,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961051147) |
 | **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 2,918,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961051813) |
 | **MYFIX** | **ST-67** | 스피커 · PA 시스템 | Speaker cable 100M Roll / size: 3.1x6.7mm / 100%CCA 50pcsx2 black | 168,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961052478) |
+| **MYFIX** | **ST-72** | 스피커 · PA 시스템 | Speaker cable 100M Roll / size: 3.35x7.2mm / 100%CCA 85pcsx2 black | 244,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961066578) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

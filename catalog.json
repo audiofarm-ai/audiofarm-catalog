@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  491,
+    "count":  492,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9210,6 +9210,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "HMH",
+                         "model":  "SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함)",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  463000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961167531",
+                         "summary":  "Mono 6+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

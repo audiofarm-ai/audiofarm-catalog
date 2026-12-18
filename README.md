@@ -617,6 +617,7 @@
 | **MACKIE** | **맥키 1402VLZ4 1402채널 아날로그 믹서** | 믹서 · 단테 I/O | 6 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling | 1,040,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961240615) |
 | **MACKIE** | **맥키 1642VLZ4 1642채널 아날로그 믹서** | 믹서 · 단테 I/O | 10 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling | 1,760,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961241453) |
 | **MACKIE** | **맥키 1604VLZ4 1604채널 아날로그 믹서** | 믹서 · 단테 I/O | 16 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling | 1,755,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961242258) |
+| **MACKIE** | **맥키 2404VLZ4 2404채널 아날로그 믹서** | 믹서 · 단테 I/O | 20 boutique-품질 Onyx 마이크 프리앰프 · Ultra-wide 60dB 게인 range · 128.5 dB dyna마이크 range · +22 dBu line 입력 handling | 2,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961243168) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

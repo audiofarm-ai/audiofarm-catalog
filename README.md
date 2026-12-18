@@ -678,6 +678,7 @@
 | **MACKIE** | **MC-150** | 특수 자재 · AV 장비 | 9.8 ft. detachable, high-품질, straight cable · locking bayonet 커넥터 · Gold-plated 1/4” adapter 및 캐리백 포함 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286109) |
 | **MYFIX** | **MACKIE MC-250** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286711) |
 | **MYFIX** | **MACKIE MC-350** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961287385) |
+| **MACKIE** | **MC-450** | 특수 자재 · AV 장비 | High-headroom, reference-품질 42mm transducers provide accurate reproduction mix 및 음악 | 770,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961288126) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

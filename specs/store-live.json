@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  382,
+    "count":  383,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7176,6 +7176,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961032025",
                          "summary":  "XLR(M)-6.35mm 모노 케이블 1.5m / 길이 1.5m / XLR(M)-6.35mono / Cable: 6.0MM",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "M5-2",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  19130,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961032612",
+                         "summary":  "XLR(M)-6.35mm 모노 케이블 2m / 길이 2m / 24 GA spiral shield",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

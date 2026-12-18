@@ -334,6 +334,7 @@
 | **MYFIX** | **AB-20** | 프로 음향 마이크 | 안테나 브라켓 _ 롱 벽부형 또는 스탠드 타입 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941099) |
 | **ALTO** | **TS112C** | 스피커 · PA 시스템 | 1200W 피크/600W RMS, 12인치 서브+2.75인치 x8 컬럼, 블루투스, 전용 가방 포함 | 930,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941731) |
 | **MYFIX** | **AD-5** | 프로 음향 마이크 | 안테나 동축 케이블 5M 50 | 36,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960942416) |
+| **MYFIX** | **AO-50** | 프로 음향 마이크 | 안테나 동축 연장케이블 RG-58 50 / 0.5m | 26,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943060) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

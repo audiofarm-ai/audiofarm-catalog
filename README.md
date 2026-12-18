@@ -314,6 +314,7 @@
 | **MYFIX** | **WP-30** | 프로 음향 마이크 | 라벨이어 핀마이크 (3pin type) | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960928092) |
 | **MYFIX** | **WP-30B** | 프로 음향 마이크 | 타이 핀마이크 (3pin type) / black | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960928757) |
 | **MYFIX** | **마이픽스 MH-40 헤드셋 마이크** | 프로 음향 마이크 | 헤드셋 마이크 (4pin type) / Shure 호환 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960929310) |
+| **MYFIX** | **마이픽스 WE-40 이어셋 마이크** | 프로 음향 마이크 | 이어셋 마이크 (4pin type) / Shure 호환 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960929850) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

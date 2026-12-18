@@ -585,6 +585,7 @@
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,659,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218088) |
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 546,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218892) |
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,797,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961219619) |
+| **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 592,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961220144) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

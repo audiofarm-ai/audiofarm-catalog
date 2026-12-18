@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  416,
+    "count":  417,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7778,6 +7778,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961067172",
                          "summary":  "Speaker cable 100M Roll / O.D.7.6mm / 0.2 CCA*48pcsx1.5mm2",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "SB-96",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  458600,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961067888",
+                         "summary":  "Speaker cable 100meters / O.D.9.6mm / 0.2 CCA*80pcsx2.5mm2",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

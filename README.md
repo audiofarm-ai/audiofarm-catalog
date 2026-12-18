@@ -360,6 +360,7 @@
 | **ALTO** | **TX212S** | 스피커 · PA 시스템 | 12인치 서브우퍼, 900W 피크/450W 연속, Class D, DSP 출력 모드 6종 | 955,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960972336) |
 | **MYFIX** | **CPA10** | 특수 자재 · AV 장비 | 1 Case load 4 pcs CPA10 (752W x 428D x 786H) | 166,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960975855) |
 | **MYFIX** | **CPA18S** | 특수 자재 · AV 장비 | 1 Case load 1 pcs CPA18S (752W x 612D x 912H) | 826,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960973779) |
+| **MYFIX** | **LS-206** | 특수 자재 · AV 장비 | LS-206 라인어레이 전용 플라잉 범퍼 / Line Array Flying Bumper | 1,442,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960977403) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

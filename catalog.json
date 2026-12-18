@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  543,
+    "count":  544,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10107,6 +10107,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961210457",
                          "summary":  "50Ω, RG-8, 10AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1168100,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961211136",
+                         "summary":  "50Ω, RG-8, 10AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

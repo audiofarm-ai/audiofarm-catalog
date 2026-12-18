@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  321,
+    "count":  322,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6047,6 +6047,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960961540",
                          "summary":  "코엑시얼 디자인 액티브 라인어레이 스피커 (12개 유닛 구성), FIR필터 탑재 / MF: 6EA x 4.2\", HF: 6EA x 2\" / RMS 1,000W, SPL 1",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "ALTO",
+                         "model":  "TS412",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  645500,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960962194",
+                         "summary":  "12인치 2웨이, 2500W 피크/1250W RMS, 블루투스, DSP, 3채널 믹서 내장",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

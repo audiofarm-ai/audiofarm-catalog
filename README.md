@@ -352,7 +352,7 @@
 | **HMH** | **MYFIX 마이픽스 COVER Mighty M10 Mighty M10 전용 소프트 케이스** | 특수 자재 · AV 장비 | Mighty M10 전용 소프트 케이스 / 1 Bag load 1 pcs Mighty M10 | 109,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960958230) |
 | **MYFIX** | **마이픽스 COVER Mighty M12 Mighty M12 전용 소프트 케이스** | 특수 자재 · AV 장비 | Mighty M12 전용 소프트 케이스 / 1 Bag load 1 pcs Mighty M12 | 109,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960958885) |
 | **MYFIX** | **마이픽스 COVER Mighty M15 Mighty M15 전용 소프트 케이스** | 특수 자재 · AV 장비 | Mighty M15 전용 소프트 케이스 / 1 Bag load 1 pcs Mighty M15 | 109,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960959663) |
-| **MYFIX** | **Mighty6** | 스피커 · PA 시스템 | 코엑시얼 디자인 액티브 라인어레이 스피커 (12개 유닛 구성), FIR필터 탑재 / MF: 6EA x 4.2", HF: 6EA x 2" / RMS 1,000W, SPL 1 | 3,554,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960960920) |
+| **MYFIX** | **Mighty6** | 스피커 · PA 시스템 | 코엑시얼 디자인 액티브 라인어레이 스피커 (12개 유닛 구성), FIR필터 탑재 / MF: 6EA x 4.2", HF: 6EA x 2" / RMS 1,000W, SPL 1 | 848,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960961540) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

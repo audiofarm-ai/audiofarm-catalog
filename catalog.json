@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  651,
+    "count":  652,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12180,6 +12180,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961290879",
                          "summary":  "프로페셔널 품질 that’s affordable · Voiced 용 exceptional detail 및 versatility · 견고한 구조",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "EM-91CU",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  120000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961291626",
+                         "summary":  "DAW Essentials Bundle 용 Waveform OEM includes 16 강력한 plugins like Equaliser, Compressor, Reverber8, 및 Limiter",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

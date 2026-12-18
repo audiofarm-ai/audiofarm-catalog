@@ -215,6 +215,7 @@
 | **Powersoft** | **Quattrocanali 2404 DSP** | 믹서 · 단테 I/O | 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 4,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960732890) |
 | **Powersoft** | **Mezzo 604 A+** | 믹서 · 단테 I/O | 4채널 · 총 600W · 채널당 150W @ 4Ω · 70V 150W/100V 125W · 내장 DSP · AES67 | 2,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960733427) |
 | **Powersoft** | **UNICA 4L 5K4** | 믹서 · 단테 I/O | 4채널 총 5,000W, 채널당 1,250W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU | 8,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960734275) |
+| **Powersoft** | **WM TOUCH 4.3 BLACK** | 특수 자재 · AV 장비 | 4.3인치 LCD 16:9 300nits, PoE IEEE 802.3af, RJ45 100Mbps, BLACK | 680,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960734690) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

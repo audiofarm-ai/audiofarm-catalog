@@ -366,6 +366,7 @@
 | **MYFIX** | **FD-208A** | 특수 자재 · AV 장비 | 1 Bag load 1 pcs FD-208A | 43,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960981433) |
 | **MYFIX** | **FD-210A** | 특수 자재 · AV 장비 | 1 Bag load 1 pcs FD-210A | 43,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960982082) |
 | **MYFIX** | **FD-212A** | 특수 자재 · AV 장비 | 1 Bag load 1 pcs FD-212A | 54,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960982881) |
+| **MYFIX** | **FD-215A** | 특수 자재 · AV 장비 | 1 Bag load 1 pcs FD-215A | 54,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960983569) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

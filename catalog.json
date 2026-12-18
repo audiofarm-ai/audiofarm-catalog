@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  274,
+    "count":  275,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -5185,6 +5185,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960923380",
                          "summary":  "스튜디오 콘덴서 마이크 (숏마운트 하드케이스 포함) / 유선 콘덴서 마이크",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "MS-30",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  28000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960924372",
+                         "summary":  "투명 아크릴 거치대 (무선마이크\u0026유선마이크 공용) / 코르크 보호 설계로 마이크 스크레치 보호",
                          "tags":  [
                                       "프로마이크",
                                       "공연용마이크",

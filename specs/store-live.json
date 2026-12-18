@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  239,
+    "count":  240,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4526,6 +4526,23 @@
                                       "교회마이크",
                                       "강대상마이크",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  6000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960899867",
+                         "summary":  "핸드, 벨트팩 내장 Battery",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

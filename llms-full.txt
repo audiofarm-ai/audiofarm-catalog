@@ -673,6 +673,7 @@
 - [MACKIE HM-800 믹서 · 단테 I/O (580,000원)](https://smartstore.naver.com/audiofarm/products/13961289600): 8채널 헤드폰 앰프, 19인치 랙마운트 · 헤드폰 출력 총 16개 (채널당 2개) · 채널별 Aux 입력으로 개별 믹스 구성 · 메인 스테레오 입력 · 스테레오 출력
 - [MACKIE EM-89D 프로 음향 마이크 (120,000원)](https://smartstore.naver.com/audiofarm/products/13961290247): 프로페셔널 품질 that’s affordable · Voiced 용 stage, built 용 road, priced 용 wallet · 견고한 구조
 - [MACKIE EM-91C 프로 음향 마이크 (140,000원)](https://smartstore.naver.com/audiofarm/products/13961290879): 프로페셔널 품질 that’s affordable · Voiced 용 exceptional detail 및 versatility · 견고한 구조
+- [MACKIE EM-91CU 프로 음향 마이크 (120,000원)](https://smartstore.naver.com/audiofarm/products/13961291626): DAW Essentials Bundle 용 Waveform OEM includes 16 강력한 plugins like Equaliser, Compressor, Reverber8, 및 Limiter
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

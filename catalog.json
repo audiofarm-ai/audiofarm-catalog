@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  424,
+    "count":  425,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -7935,6 +7935,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961075039",
                          "summary":  "4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 50955 4심 13AWG 스피커 케이블 100M 1롤",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  615900,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961075817",
+                         "summary":  "4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

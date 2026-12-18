@@ -314,7 +314,7 @@
 | **MYFIX** | **DW-901R** | 디지털/가전 > 음향가전 > 방송음향기기 | 221,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960946086) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DW-901B** | 디지털/가전 > 음향가전 > 방송음향기기 | 210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960946824) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS12S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,234,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960947475) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **X-ear** | 디지털/가전 > 음향가전 > 방송음향기기 | 804,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960948147) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **X-ear** | 디지털/가전 > 음향가전 > 방송음향기기 | 386,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960948813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

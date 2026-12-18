@@ -131,7 +131,7 @@
 | **Behringer** | **X32** | 믹서 · 단테 I/O | 40입력 25버스 · 32 Midas 프리앰프 · 25 모터 페이더 | 2,040,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958026441) |
 | **MYFIX** | **CG-920R** | 프로 음향 마이크 | 2채널 UHF 925MHz대 · 핸드형 2개 · 충전 도킹 스테이션 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958024645) |
 | **MYFIX** | **CG-910R** | 프로 음향 마이크 | 1채널 UHF 925MHz대 · 충전식 핸드마이크 · AUTO SCAN | 740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958025841) |
-| **MBHO** | **MBNM160E** | 프로 음향 마이크 | MBHO MBNM160E | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958037464) |
+| **MBHO** | **MBNM160E** | 프로 음향 마이크 | MBHO MBNM160E | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960018058) |
 | **E&W** | **AF-200** | 특수 자재 · AV 장비 | E&W AF-200 | 110,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003820) |
 | **MASTER** | **MPX8000** | 특수 자재 · AV 장비 | 400W+400W · MASTER SOUND MPX8000 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960017490) |
 | **FLAMMAN** | **FL2-11000** | 믹서 · 단테 I/O | 2000W + 2000W 출력 · 2채널 파워앰프 · 랙 장착형 | 2,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958039349) |

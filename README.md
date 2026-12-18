@@ -480,6 +480,7 @@
 | **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,634,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961136502) |
 | **SoundKing** | **KC10D** | 스피커 · PA 시스템 | 1.73인치 HF+10인치 LF · 300W+50W · 126dB | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961137212) |
 | **Seetronic** | **K3F2C-W** | 특수 자재 · AV 장비 | IP65 XLR 암 샤시 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF | 15,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961137903) |
+| **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 823,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961138642) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

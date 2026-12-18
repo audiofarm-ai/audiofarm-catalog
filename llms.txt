@@ -350,6 +350,7 @@
 - [MYFIX LS-206 특수 자재 · AV 장비 (1,442,000원)](https://smartstore.naver.com/audiofarm/products/13960977403): LS-206 라인어레이 전용 플라잉 범퍼 / Line Array Flying Bumper
 - [MYFIX LS-208 특수 자재 · AV 장비 (1,508,000원)](https://smartstore.naver.com/audiofarm/products/13960978293): LS-208 라인어레이 전용 플라잉 범퍼 / Line Array Flying Bumper
 - [MYFIX LX-208 특수 자재 · AV 장비 (1,453,000원)](https://smartstore.naver.com/audiofarm/products/13960979562): LX-208 & LX-118S 라인어레이 전용 플라잉 범퍼 / Line Array Flying Bumper
+- [MYFIX FD-208A 특수 자재 · AV 장비 (43,000원)](https://smartstore.naver.com/audiofarm/products/13960981433): 1 Bag load 1 pcs FD-208A
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -276,7 +276,7 @@
 | **MYFIX** | **MG-63B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 221,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960920700) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PD-14** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,010,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960921470) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MD-58** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960922125) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MD-48** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960922707) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MD-48** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960922707) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MC-68** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 530,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960923380) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MS-30** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 28,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960924372) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TRUEMIX600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960925078) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

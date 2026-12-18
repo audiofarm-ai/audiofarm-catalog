@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-18** · 총 **528종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-18** · 총 **529종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -533,6 +533,7 @@
 | **Seetronic** | **SL4FXX-PRO** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 11,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961190684) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,085,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961191525) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 936,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961192359) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 940,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193103) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

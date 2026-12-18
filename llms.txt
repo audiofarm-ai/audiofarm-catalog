@@ -274,7 +274,7 @@
 - [MYFIX FR-4H 프로 음향 마이크 (170,000원)](https://smartstore.naver.com/audiofarm/products/13960908430): 900MHz 다이나믹 핸드 마이크
 - [MYFIX FR-4B 프로 음향 마이크 (139,000원)](https://smartstore.naver.com/audiofarm/products/13960908861): 900MHz 벨트팩
 - [MYFIX MW-901G 프로 음향 마이크 (140,000원)](https://smartstore.naver.com/audiofarm/products/13960909360): 기타 일렉기타 섹소폰 악기용 무선시스템
-- [MYFIX MW2-901HA 프로 음향 마이크 (119,000원)](https://smartstore.naver.com/audiofarm/products/13960909849): 900MHz 1ch 다이나믹 핸드
+- [MYFIX MW2-901HA 프로 음향 마이크 (170,000원)](https://smartstore.naver.com/audiofarm/products/13960910455): 900MHz 1ch 다이나믹 핸드
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  502,
+    "count":  503,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9401,6 +9401,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961174090",
                          "summary":  "파워아웃 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 8723 4심 22AWG 호일쉴드 케이블 300M 1롤",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  538900,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961175004",
+                         "summary":  "4C(4심), 호일쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

@@ -301,6 +301,7 @@
 - [MYFIX EDGE2 특수 자재 · AV 장비 (14,000원)](https://smartstore.naver.com/audiofarm/products/13960925931): EDGE2 아크릴 거치대 (강대상 및 각도가 필요시 사용)
 - [MYFIX 마이픽스 MH-30 헤드셋 마이크 프로 음향 마이크 (79,000원)](https://smartstore.naver.com/audiofarm/products/13960926778): 헤드셋 마이크 (3pin type)
 - [MYFIX 마이픽스 WE-30 이어셋 마이크 프로 음향 마이크 (79,000원)](https://smartstore.naver.com/audiofarm/products/13960927485): 이어셋 마이크 (3pin type)
+- [MYFIX WP-30 프로 음향 마이크 (59,000원)](https://smartstore.naver.com/audiofarm/products/13960928092): 라벨이어 핀마이크 (3pin type)
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

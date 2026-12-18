@@ -381,6 +381,7 @@
 - [MYFIX PS-240 특수 자재 · AV 장비 (848,000원)](https://smartstore.naver.com/audiofarm/products/13961014327): RMS 240W, 2 zone, FM, Bluetooth, USB/SD
 - [MYFIX RM-80 특수 자재 · AV 장비 (1,343,000원)](https://smartstore.naver.com/audiofarm/products/13961014999): 8 channel, with rack mount
 - [MYFIX FX-312 프로 음향 마이크 (1,079,000원)](https://smartstore.naver.com/audiofarm/products/13961015719): 12채널 Mixer (랙날개 포함) / 10Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져,
+- [MYFIX FX-306 프로 음향 마이크 (716,000원)](https://smartstore.naver.com/audiofarm/products/13961016539): 6채널 Mixer (랙날개 포함) / 4Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, US
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

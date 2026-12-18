@@ -215,6 +215,7 @@
 - [Powersoft T904 A 믹서 · 단테 I/O (8,030,000원)](https://smartstore.naver.com/audiofarm/products/13960738477): 4채널 · 총 8000W · 2000W/ch @ 4Ω · 1600W/ch @ 8Ω · DSP
 - [Powersoft Mezzo 324 AD 믹서 · 단테 I/O (2,250,000원)](https://smartstore.naver.com/audiofarm/products/13960738849): 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · Dante/AES67
 - [Powersoft KIT MARITIME UNICA 특수 자재 · AV 장비 (1,180,000원)](https://smartstore.naver.com/audiofarm/products/13960739224): 외부 AC 필터+페라이트, IEC 60945:2002, IACS UR E10, UNICA 플랫폼용
+- [Powersoft Quattrocanali 2404 DSP+ 믹서 · 단테 I/O (5,230,000원)](https://smartstore.naver.com/audiofarm/products/13960739690): 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

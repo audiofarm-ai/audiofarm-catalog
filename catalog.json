@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  561,
+    "count":  562,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10422,6 +10422,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961225330",
                          "summary":  "High-임피던스 1/4\" 입력 · Thru 출력 · -15dB pads 보장 디스토션-free 성능 connecting high-출력 sources",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "MDB-1A",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  172000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961225901",
+                         "summary":  "High-임피던스 1/4\" 입력 · Thru 출력 · -20dB pad 보장 디스토션-free 성능 connecting high-level sources · 파워드 via 48v 팬텀 파워",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

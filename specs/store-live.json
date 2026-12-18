@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  604,
+    "count":  605,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11254,6 +11254,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961257990",
                          "summary":  "1300W 앰프 · 1” 트위터 · 15” 우퍼 · Height: 27.2 / 691 mm",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "Thrash212",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  580000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961258785",
+                         "summary":  "1300W ultra-efficient Class-D 앰프 · 주파수 응답: 52Hz – 20kHz · 최대 SPL: 125 dB · Inputs 1 및 2 특징 XLR/TRS combo 입력",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

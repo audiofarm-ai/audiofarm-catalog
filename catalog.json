@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  566,
+    "count":  567,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10515,6 +10515,26 @@
                                       "음향프로세서",
                                       "방송음향기기",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 MainStream 라이브 스트리밍 인터페이스",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  588000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961229167",
+                         "summary":  "XLR/TRS Combo Mic Input (+48V) (60dB) · 1/4” 헤드폰 Out · 1/4” 모니터 Outs · HDMI Input (1080p x 60fps capture)",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

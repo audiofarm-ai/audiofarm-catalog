@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  337,
+    "count":  338,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6340,6 +6340,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960986391",
                          "summary":  "충전식 스탠드형 액티브 스피커(Bluetooth, DSP장착) / 1x10\" Sub, (1x5\",1x1\")Fullrange, RMS 200W, SPL 118dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "Stage3",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1948000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960986977",
+                         "summary":  "스택형 액티브 스피커(Bluetooth, USB play, DSP장착) / Sub: 2EAx10\", MF: 6EAx3\", HF: 1EAx1\", RMS 200W, SPL 1",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

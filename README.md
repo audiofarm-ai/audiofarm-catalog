@@ -711,6 +711,7 @@
 | **MACKIE** | **맥키 ShowBox Footswitch ShowBox 전용 2버튼 풋스위치** | 특수 자재 · AV 장비 | Two-Button 풋스위치 용 ShowBox Looper 및 FX · Connect ShowBox · 포함 1/4" TRS cable | 99,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961314373) |
 | **MACKIE** | **맥키 SRM210V-Class/SRT210 Rolling Bag 롤링백** | 스피커 · PA 시스템 | 전용 롤링백 — Mackie SRM210 V-Class 또는 SRT210 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 · 이동과 상하차를 돕는 손잡이 | 230,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961315942) |
 | **MACKIE** | **맥키 SRM212V-Class/SRT212 Rolling Bag 롤링백** | 스피커 · PA 시스템 | 전용 롤링백 — Mackie SRM212 V-Class 또는 SRT212 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 · 이동과 상하차를 돕는 손잡이 | 245,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961317307) |
+| **MACKIE** | **맥키 SRM215V-Class/SRT215 Rolling Bag 롤링백** | 스피커 · PA 시스템 | 전용 롤링백 — Mackie SRM215 V-Class 또는 SRT215 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 · 이동과 상하차를 돕는 손잡이 | 265,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961318562) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

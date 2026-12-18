@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  535,
+    "count":  536,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9968,6 +9968,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961201126",
                          "summary":  "XLR 암 3핀 니켈쉘 은접점",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SCSM3",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  4060,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961202432",
+                         "summary":  "XLR 수 3핀 니켈쉘 은접점",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

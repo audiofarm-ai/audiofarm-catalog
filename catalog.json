@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  612,
+    "count":  613,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11414,6 +11414,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961265157",
                          "summary":  "내장 2-채널 믹서 · 1000W system 전원 paired · 커스텀 transducers deliver gig-level volumes · room 예비",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 SRT210 파워드 스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1296000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961265838",
+                         "summary":  "1600W Class-D 앰프 is 디자인ed 용 ultra-reliable, 안정적인 성능 · 주파수 응답: 47Hz – 20kHz · 최대 SPL: 128 dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

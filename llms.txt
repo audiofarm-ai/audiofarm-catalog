@@ -529,6 +529,7 @@
 - [SoundKing AI520 특수 자재 · AV 장비 (390,000원)](https://smartstore.naver.com/audiofarm/products/13961177941): 4xXLR 입력/출력 · 70M CAT5E SFTP · 그라운드 리프트
 - [SoundKing AM413 특수 자재 · AV 장비 (71,600원)](https://smartstore.naver.com/audiofarm/products/13961179124): 6.35/RCA/XLR 변환 · 패시브 · 그라운드 리프트
 - [Seetronic SAUSB-W-B 특수 자재 · AV 장비 (25,180원)](https://smartstore.naver.com/audiofarm/products/13961179934): USB A-B D형 블랙 · 연결 방식 USB · 성별(암/수) Female · 절연 저항 ≥ 100 MΩ
+- [SoundKing AM418 특수 자재 · AV 장비 (69,000원)](https://smartstore.naver.com/audiofarm/products/13961180771): 6.35 입력 · XLR 출력 · 링크 · 패시브
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

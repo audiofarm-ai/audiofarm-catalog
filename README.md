@@ -676,6 +676,7 @@
 | **MACKIE** | **DRM12A-P** | 스피커 · PA 시스템 | Triple 1” 티타늄 다이아프램 컴프레션 드라이버 array 제공 incredibly clarity 및 efficiency | 4,360,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961284682) |
 | **MACKIE** | **DRM18S-P** | 스피커 · PA 시스템 | DRM18S is acoustically 디자인ed | 2,410,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961285530) |
 | **MACKIE** | **MC-150** | 특수 자재 · AV 장비 | 9.8 ft. detachable, high-품질, straight cable · locking bayonet 커넥터 · Gold-plated 1/4” adapter 및 캐리백 포함 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286109) |
+| **MYFIX** | **MACKIE MC-250** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286711) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

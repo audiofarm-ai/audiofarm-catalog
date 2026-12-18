@@ -135,7 +135,7 @@
 | **E&W** | **AF-200** | 특수 자재 · AV 장비 | E&W AF-200 | 110,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003820) |
 | **MASTER** | **MPX8000** | 특수 자재 · AV 장비 | 400W+400W · MASTER SOUND MPX8000 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958038573) |
 | **FLAMMAN** | **FL2-11000** | 믹서 · 단테 I/O | 2000W + 2000W 출력 · 2채널 파워앰프 · 랙 장착형 | 2,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958039349) |
-| **E&W** | **EX-4595 조 단위** | 특수 자재 · AV 장비 | 조 단위 · E&W EX-4595 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958039886) |
+| **E&W** | **EX-4595 조 단위** | 특수 자재 · AV 장비 | 조 단위 · E&W EX-4595 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960004468) |
 | **E&W** | **K-RD2A 랙 서랍** | 특수 자재 · AV 장비 | 랙 장착형 서랍 · 슬라이딩 개폐 · 손잡이 · 블랙 | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958040412) |
 | **E&W** | **BGM-200 BGM 앰프** | 믹서 · 단테 I/O | BGM 전용 앰프 · 데스크톱형 | 130,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958040991) |
 | **E&W** | **AD4595** | 특수 자재 · AV 장비 | E&W AD4595 | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003018) |

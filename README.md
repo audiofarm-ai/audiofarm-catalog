@@ -286,6 +286,7 @@
 | **MYFIX** | **FR-4R** | 프로 음향 마이크 | 4채널 다이나믹 핸드마이크 세트(USB-C 전원 구동 가능) / 900MHz 리시버 (FR-4R) * 1개 / + 다이나믹 핸드 (FR-4H) * 4개 | 290,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960907947) |
 | **MYFIX** | **FR-4H** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960908430) |
 | **MYFIX** | **FR-4B** | 프로 음향 마이크 | 900MHz 벨트팩 | 139,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960908861) |
+| **MYFIX** | **MW-901G** | 프로 음향 마이크 | 기타 일렉기타 섹소폰 악기용 무선시스템 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960909360) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

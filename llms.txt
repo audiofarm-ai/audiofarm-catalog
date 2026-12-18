@@ -469,6 +469,7 @@
 - [Seetronic K3F2C-W 특수 자재 · AV 장비 (15,500원)](https://smartstore.naver.com/audiofarm/products/13961137903): IP65 XLR 암 샤시 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF
 - [BELDEN 벨덴 8477 2심 12AWG 스피커 케이블 150M 1롤 스피커 · PA 시스템 (823,800원)](https://smartstore.naver.com/audiofarm/products/13961138642): 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [SoundKing KC12D 스피커 · PA 시스템 (1,040,000원)](https://smartstore.naver.com/audiofarm/products/13961139388): 1.73인치 HF+12인치 LF · 300W+50W · 128dB
+- [Seetronic MBB75DFG 특수 자재 · AV 장비 (14,620원)](https://smartstore.naver.com/audiofarm/products/13961140205): 75Ω BNC 샤시 D형 니켈 금접점 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤3mΩ(inner) , ≤2mΩ (outer)
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -690,6 +690,7 @@
 | **MACKIE** | **DB-100** | 프로 음향 마이크 | Desktop 마이크 붐 암 용 마이크s 최대 2.3 lb · Rotates full 360 degrees · Clamp attaches most desks 및 tables | 230,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961294535) |
 | **MACKIE** | **PF-100** | 프로 음향 마이크 | PF-100 Pop Screen 용 EM Series 마이크s · Pop 필터 용 Mackie EM Series 마이크s | 74,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961295451) |
 | **MACKIE** | **맥키 ShowBox Gigbag 전용 가방** | 특수 자재 · AV 장비 | Gig 가방 용 ShowBox 및 Accessories | 165,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961296082) |
+| **MACKIE** | **맥키 Thrash212/GO Bag 전용 가방** | 스피커 · PA 시스템 | 전용 가방 — Mackie Thrash212 또는 Thrash212 GO 스피커 · 견고한 원단 유지 speaker 보호ed · 액세서리용 전면 포켓 · 이동용 견고한 손잡이 | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961296885) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

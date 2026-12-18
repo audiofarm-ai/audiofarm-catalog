@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  243,
+    "count":  244,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -4599,6 +4599,26 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "ALTO",
+                         "model":  "알토 BUSKER 버스커 충전식 블루투스 스피커 1통",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  455500,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960901798",
+                         "summary":  "6.5인치 우퍼+1인치 트위터, 200W 피크, 배터리, 3채널 믹서, Alesis FX",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

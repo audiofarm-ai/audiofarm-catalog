@@ -560,6 +560,7 @@
 | **Seetronic** | **SL4FXX-PRO** | 스피커 · PA 시스템 | 스피커 4극 케이블 커넥터 30A · 연결 방식 Speaker · 성별(암/수) Female · 정격 전류 32A rms | 11,760원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961190684) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 150m · IP65 | 3,085,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961191525) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 2m · IP65 | 936,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961192359) |
+| **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM4 멀티모드 · 2m · IP65 | 940,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193103) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

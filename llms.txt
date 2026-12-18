@@ -589,6 +589,7 @@
 - [MACKIE 맥키 DLZ Creator XS 팟캐스팅 디지털 믹서 믹서 · 단테 I/O (965,000원)](https://smartstore.naver.com/audiofarm/products/13961230060): 7” 고해상도 full-color 터치 디스플레이 · anti-glare coating · 2 discrete XLR/TRS combo 입력 · 스테레오 채널 · dual 1/4” TRS 입력
 - [MACKIE 맥키 DLZ Creator 팟캐스팅 디지털 믹서 믹서 · 단테 I/O (1,840,000원)](https://smartstore.naver.com/audiofarm/products/13961230817): 10.1” 고해상도 full-color 터치 디스플레이 · anti-glare coating · 4 discrete XLR/TRS combo 입력 · 스테레오 채널
 - [MACKIE 맥키 MobileMix 8채널 USB 전원 믹서 믹서 · 단테 I/O (440,000원)](https://smartstore.naver.com/audiofarm/products/13961231490): 2 마이크/instrument 입력 · XLR 및 1/4" combo 커넥터s, Hi-Z, low cut 및 48V 팬텀 파워 · 3 different Reverb types
+- [MACKIE ProFX10 믹서 · 단테 I/O (860,000원)](https://smartstore.naver.com/audiofarm/products/13961232248): Swappable, 충전식 GB-10 배터리 · Includes GB-10 충전식 배터리 용 최대 8 시간 mixing 및 녹음, miles
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

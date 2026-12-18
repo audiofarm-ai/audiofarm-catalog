@@ -492,7 +492,7 @@
 | **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 207,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCA-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961163476) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961164138) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **YJ56878** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 595,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961164595) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **YJ56878** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 192,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961166379) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCB** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,520원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961165215) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 KG08+RM 8채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 387,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961165792) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 

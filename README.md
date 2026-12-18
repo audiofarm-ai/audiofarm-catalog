@@ -281,6 +281,7 @@
 | **MYFIX** | **BW-2R** | 프로 음향 마이크 | 보급형 2채널 다이나믹 무선마이크 세트 (랙장착 가능) / 900MHz 리시버 (BW-2R) * 1개 / + 다이나믹 핸드 (BW-2H) * 2개 | 119,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960905373) |
 | **MYFIX** | **BW-1R** | 프로 음향 마이크 | 보급형 1채널 다이나믹 무선마이크 세트 (랙장착 가능) / 900MHz 리시버 (BW-2R) * 1개 / + 다이나믹 핸드 (BW-2H) * 1개 | 177,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960904790) |
 | **MYFIX** | **BW-2H** | 프로 음향 마이크 | 900MHz 다이나믹 핸드 마이크 | 89,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960905838) |
+| **ALTO** | **LIVE1604** | 믹서 · 단테 I/O | 16채널/4버스, XLR 입력 10개, 9밴드 그래픽 EQ, USB 오디오 | 1,286,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960906383) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

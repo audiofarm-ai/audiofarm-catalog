@@ -597,6 +597,7 @@
 | **MACKIE** | **MDB-USB** | 특수 자재 · AV 장비 | 고해상도 24bit/96kHz interface · 밸런스드, 로우 임피던스 XLR 출력 · 그라운드 리프트 · Output 레벨 컨트롤 · Mono switch | 376,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961226641) |
 | **MACKIE** | **M48** | 프로 음향 마이크 | 전원 W전체 또는 9v 배터리 · 최적 — condenser 마이크s 및 equipment that require 48v 팬텀 파워 · 파워드 by 포함 AC adapter 또는 9v 배터리 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961227262) |
 | **MACKIE** | **MTest-1** | 특수 자재 · AV 장비 | 1/4” TRS 및 TS · 1/8” TRS 및 TS · Quickly verify each pin via 6-way switch · 파워드 by single 9v 배터리 | 71,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961227883) |
+| **MACKIE** | **HM-4** | 믹서 · 단테 I/O | 4-채널 헤드폰 Amplifier · Share single 스테레오 source · 최대 4 pairs 헤드폰s · 파워드 via 포함 12v AC adapter | 100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961228571) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

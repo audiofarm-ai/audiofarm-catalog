@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  513,
+    "count":  514,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -9588,6 +9588,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961181864",
                          "summary":  "3.5mm 스테레오 입력 · XLR 출력 · 볼륨 조절",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Seetronic",
+                         "model":  "SCHF3-B",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  9340,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961182414",
+                         "summary":  "스테인리스 XLR 암 은접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤4pF",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

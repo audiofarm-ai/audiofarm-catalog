@@ -189,6 +189,7 @@
 | **Powersoft** | **UNICA 8M 1K8** | 믹서 · 단테 I/O | 8채널 총 1,000W, 채널당 125W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU | 8,690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960719267) |
 | **Powersoft** | **Ottocanali 12K4** | 믹서 · 단테 I/O | 8채널 · 총 12,000W @ 4Ω · 채널당 1,500W @ 4Ω · 70V/100V Hi-Z 1,500W · 메인/보조 입력 전환 | 10,950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960719722) |
 | **Powersoft** | **UNICA 8T** | 믹서 · 단테 I/O | 8채널 · 총 10kW · 채널당 1,250W@2.7Ω · 1RU · Dante/AES67 · DSP 내장 | 17,390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960720231) |
+| **Powersoft** | **UNICA 4L 16K4** | 믹서 · 단테 I/O | 4채널 총 16,000W, 채널당 4,000W, 70V/100V 하이임피던스·2Ω 로우임피던스, Dante/AES67, DSP, 1RU | 15,810,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960720927) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

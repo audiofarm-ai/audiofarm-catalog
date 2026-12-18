@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  140,
+    "count":  141,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -2727,6 +2727,24 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "Powersoft",
+                         "model":  "파워소프트 Duecanali 1604 DSP 2채널 파워앰프",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  3720000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13960694507",
+                         "summary":  "2채널 · 총 1600W · 채널당 800W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU",
+                         "tags":  [
+                                      "파워앰프",
+                                      "음향프로세서",
+                                      "방송음향기기",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

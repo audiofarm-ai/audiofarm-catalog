@@ -436,7 +436,7 @@
 - [MYFIX ST-72 스피커 · PA 시스템 (244,100원)](https://smartstore.naver.com/audiofarm/products/13961066578): Speaker cable 100M Roll / size: 3.35x7.2mm / 100%CCA 85pcsx2 black
 - [MYFIX SB-76 스피커 · PA 시스템 (300,200원)](https://smartstore.naver.com/audiofarm/products/13961067172): Speaker cable 100M Roll / O.D.7.6mm / 0.2 CCA*48pcsx1.5mm2
 - [MYFIX SB-96 스피커 · PA 시스템 (775,400원)](https://smartstore.naver.com/audiofarm/products/13961068499): Speaker cable 100meters / O.D.9.6mm / 0.2 CCA*80pcsx2.5mm2
-- [MYFIX MB-60 프로 음향 마이크 (343,100원)](https://smartstore.naver.com/audiofarm/products/13961069184): Microphone cable stereo 100M Roll / 100% OFC / 24GA OD=6MM
+- [MYFIX MB-60 프로 음향 마이크 (933,800원)](https://smartstore.naver.com/audiofarm/products/13961069861): Microphone cable stereo 100M Roll / 100% OFC / 24GA OD=6MM
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

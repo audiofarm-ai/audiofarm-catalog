@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  570,
+    "count":  571,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10593,6 +10593,25 @@
                                       "강의용마이크",
                                       "교회마이크",
                                       "강대상마이크",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "ProFX10",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  860000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961232248",
+                         "summary":  "Swappable, 충전식 GB-10 배터리 · Includes GB-10 충전식 배터리 용 최대 8 시간 mixing 및 녹음, miles",
+                         "tags":  [
+                                      "음향믹서",
+                                      "디지털믹서",
+                                      "음향프로세서",
+                                      "방송장비",
+                                      "프로음향",
                                       "오디오팜"
                                   ]
                      }

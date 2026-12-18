@@ -625,6 +625,7 @@
 | **MACKIE** | **ONYX24** | 믹서 · 단테 I/O | Multitrack 녹음 via USB 또는 SD card, 최대 24-bit/96kHz · 24-Bit / 96kHz Multitrack 녹음 · 24x4 아날로그 믹서 | 2,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961247221) |
 | **MACKIE** | **맥키 CR3.5 3.5인치 파워드 스튜디오 모니터 스피커 1조** | 스피커 · PA 시스템 | 50 watts RMS bi-amplified Class /B 앰프 출력 · TRS, RCA 및 3.5 mm 입력 · 3.5" 우븐 우퍼 | 141,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961248292) |
 | **MACKIE** | **맥키 CR3.5BT 3.5인치 파워드 스튜디오 모니터 스피커 1조 블루투스** | 스피커 · PA 시스템 | 50 watts RMS bi-amplified Class /B 앰프 출력 · TRS, RCA 및 3.5 mm 입력 · 3.5" 우븐 우퍼 | 176,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961249023) |
+| **MACKIE** | **맥키 CR4.5 4.5인치 파워드 스튜디오 모니터 스피커 1조** | 스피커 · PA 시스템 | 4.5인치 우븐 우퍼 · 1인치 실크 돔 트위터(보호 그릴) · 앰프 출력 50W RMS Class AB 바이앰프 | 198,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961249728) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  571,
+    "count":  572,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -10612,6 +10612,26 @@
                                       "음향프로세서",
                                       "방송장비",
                                       "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 ProFX6v3+ 6채널 아날로그 USB 믹서 블루투스",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  490000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961233035",
+                         "summary":  "2 Onyx 마이크 프리앰프 · 최대 60 dB 게인 및 초저노이즈 성능 · 24-Bit / 192 kHz 2x4 USB-C 오디오 인터페이스 · 2x4 USB-C 오디오 인터페이스",
+                         "tags":  [
+                                      "프로마이크",
+                                      "공연용마이크",
+                                      "회의용마이크",
+                                      "강의용마이크",
+                                      "교회마이크",
+                                      "강대상마이크",
                                       "오디오팜"
                                   ]
                      }

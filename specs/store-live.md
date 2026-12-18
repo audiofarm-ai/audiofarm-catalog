@@ -283,7 +283,7 @@
 | **MYFIX** | **EDGE2** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960925931) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 MH-30 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960926778) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WE-30 이어셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960927485) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **WP-30** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 59,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960928092) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **WP-30** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960928092) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-30B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960928757) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 MH-40 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960929310) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WE-40 이어셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960929850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -622,6 +622,7 @@
 | **MACKIE** | **ONYX8** | 믹서 · 단테 I/O | Multitrack 녹음 via USB 또는 SD card, 최대 24-bit/96kHz · 24-Bit / 96kHz Multitrack 녹음 · 8x4 아날로그 믹서 | 1,080,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961244890) |
 | **MACKIE** | **ONYX12** | 믹서 · 단테 I/O | Multitrack 녹음 via USB 또는 SD card, 최대 24-bit/96kHz · 14x4 아날로그 믹서 · 8 저노이즈 Onyx 프리앰프 that provide 60dB 게인 | 1,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961245668) |
 | **MACKIE** | **ONYX16** | 믹서 · 단테 I/O | Multitrack 녹음 via USB 또는 SD card, 최대 24-bit/96kHz · 18x4 아날로그 믹서 · 12 저노이즈 Onyx 프리앰프 that provide 60dB 게인 | 1,730,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961246419) |
+| **MACKIE** | **ONYX24** | 믹서 · 단테 I/O | Multitrack 녹음 via USB 또는 SD card, 최대 24-bit/96kHz · 24-Bit / 96kHz Multitrack 녹음 · 24x4 아날로그 믹서 | 2,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961247221) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

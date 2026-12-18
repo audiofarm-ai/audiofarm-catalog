@@ -634,6 +634,7 @@
 | **MACKIE** | **맥키 Thump GO 8인치 배터리 파워드 스피커** | 스피커 · PA 시스템 | Ultra-efficient 200W Class-D 앰프 · 8” 커스텀 high-출력 우퍼 용 signature “thump” · 1” 컴프레션 드라이버 용 clean, punchy highs | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961255014) |
 | **MACKIE** | **SRM-Flex** | 스피커 · PA 시스템 | 6-채널 Digital 믹서 · First Impressions NAMM 2020 · 유니버설 전원 공급 (100-240 VAC) | 1,970,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961255694) |
 | **MACKIE** | **SRM150** | 스피커 · PA 시스템 | 3-채널 믹서 · 3-band active EQ · 2 고헤드룸 Mackie Mic/line 프리앰프 · 48V 팬텀 파워 | 641,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961256456) |
+| **MACKIE** | **Thrash12v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 12” 우퍼 · Height: 24.2 / 614 mm | 795,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257287) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

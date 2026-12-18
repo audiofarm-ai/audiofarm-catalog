@@ -310,7 +310,7 @@
 | **MYFIX** | **EDGE2** | 특수 자재 · AV 장비 | EDGE2 아크릴 거치대 (강대상 및 각도가 필요시 사용) | 15,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960925931) |
 | **MYFIX** | **마이픽스 MH-30 헤드셋 마이크** | 프로 음향 마이크 | 헤드셋 마이크 (3pin type) | 87,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960926778) |
 | **MYFIX** | **마이픽스 WE-30 이어셋 마이크** | 프로 음향 마이크 | 이어셋 마이크 (3pin type) | 87,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960927485) |
-| **MYFIX** | **WP-30** | 프로 음향 마이크 | 라벨이어 핀마이크 (3pin type) | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960928092) |
+| **MYFIX** | **WP-30** | 프로 음향 마이크 | 라벨이어 핀마이크 (3pin type) | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960928092) |
 | **MYFIX** | **WP-30B** | 프로 음향 마이크 | 타이 핀마이크 (3pin type) / black | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960928757) |
 | **MYFIX** | **마이픽스 MH-40 헤드셋 마이크** | 프로 음향 마이크 | 헤드셋 마이크 (4pin type) / Shure 호환 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960929310) |
 | **MYFIX** | **마이픽스 WE-40 이어셋 마이크** | 프로 음향 마이크 | 이어셋 마이크 (4pin type) / Shure 호환 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960929850) |

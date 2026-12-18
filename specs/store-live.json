@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-18",
-    "count":  355,
+    "count":  356,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -6673,6 +6673,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13961010847",
                          "summary":  "4Ω 600W x 6CH RMS",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "PM-120",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1145000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13961011345",
+                         "summary":  "RMS 215W, 6 zone, FM, Bluetooth, USB/SD",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

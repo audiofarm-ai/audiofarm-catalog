@@ -561,6 +561,7 @@
 - [BELDEN 벨덴 7804S 광섬유 구리 전원 하이브리드 카메라 케이블 300M 1롤 특수 자재 · AV 장비 (1,500,300원)](https://smartstore.naver.com/audiofarm/products/13961208125): Fiber + copper + power, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 300M 1롤 특수 자재 · AV 장비 (813,900원)](https://smartstore.naver.com/audiofarm/products/13961209061): 50Ω, RG-58, 17AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤 특수 자재 · AV 장비 (402,500원)](https://smartstore.naver.com/audiofarm/products/13961209657): 50Ω, RG-58, 17AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2
+- [BELDEN 벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤 특수 자재 · AV 장비 (2,346,200원)](https://smartstore.naver.com/audiofarm/products/13961210457): 50Ω, RG-8, 10AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  720,
+    "count":  721,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13445,6 +13445,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13962275161",
                          "summary":  "10\" 3way 패시브 풀레인지 스피커 / LF: 2EA x 10\", MF: 2EA x 3\", HF: 2EA x3\", 8Ω RMS 450W SPL 129dB, 90° x",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 HC715B/HC715W (Black \u0026 White) HC 시리즈",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2630000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962276986",
+                         "summary":  "HC 시리즈 전용 15\" 서브우퍼 스피커 / 15\", 8Ω RMS700W, SPL130dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

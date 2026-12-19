@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  723,
+    "count":  724,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13510,6 +13510,26 @@
                                       "조선제일상점",
                                       "음향장비",
                                       "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 LX-118S/LX-118SW (Black \u0026 White) 18",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  5039000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962279776",
+                         "summary":  "18\" 싱글 패시브 라인어레이 서브우퍼 (러시아산 자작나무 인클로져) / Sub 18\"(네오디윰), 8Ω RMS 800W, SPL 138dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
                                   ]
                      }
                  ]

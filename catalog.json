@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  730,
+    "count":  731,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13630,6 +13630,26 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13962288642",
                          "summary":  "TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  5990000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962289285",
+                         "summary":  "TOP 12x1인치+3x8인치 · SUB 15인치 · 700W+400W · 126dB",
                          "tags":  [
                                       "PA스피커",
                                       "공연용스피커",

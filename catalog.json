@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  718,
+    "count":  719,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13416,6 +13416,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 5Y-1.5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  13190,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962262553",
+                         "summary":  "3.5mm 스테레오-6.35mm 모노 x2 Y케이블 1.5m / 길이 1.5m / 3.5 stereo-2x6.35mono Cable: / 4X8MM",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

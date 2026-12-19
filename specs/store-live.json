@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  722,
+    "count":  723,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13493,6 +13493,23 @@
                                       "매장스피커",
                                       "프로음향",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MYFIX",
+                         "model":  "마이픽스 LS-206/LS-206W (Black \u0026 White) 6.5",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  2025000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962279016",
+                         "summary":  "6.5\" 더블 패시브 라인어레이 스피커 / MF: 2EA x 6.5\" HF: 1EA x 1.75\" / 16Ω RMS 300W, SPL 130dB, 120° x 15° /",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
                                   ]
                      }
                  ]

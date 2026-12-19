@@ -714,6 +714,7 @@
 | **MACKIE** | **맥키 SRM215V-Class/SRT215 Rolling Bag 롤링백** | 스피커 · PA 시스템 | 전용 롤링백 — Mackie SRM215 V-Class 또는 SRT215 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 · 이동과 상하차를 돕는 손잡이 | 265,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961318562) |
 | **MACKIE** | **맥키 Thump215(15BST)/ShowBox Rolling Bag 롤링백** | 스피커 · PA 시스템 | 전용 롤링백 — Mackie Thump15v4, Thrash15v2 또는 other compatible 15" 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 | 260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961319850) |
 | **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 100M 1롤** | 특수 자재 · AV 장비 | 4C(4심), StarQuad, 편조쉴드, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 349,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962237130) |
+| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 300M 1롤** | 특수 자재 · AV 장비 | 4C(4심), StarQuad, 편조쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,074,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962237597) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

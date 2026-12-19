@@ -742,6 +742,7 @@
 - [MYFIX 마이픽스 HC715B/HC715W (Black & White) HC 시리즈 스피커 · PA 시스템 (2,630,000원)](https://smartstore.naver.com/audiofarm/products/13962276986): HC 시리즈 전용 15" 서브우퍼 스피커 / 15", 8Ω RMS700W, SPL130dB
 - [MYFIX LS-15SW 스피커 · PA 시스템 (3,367,000원)](https://smartstore.naver.com/audiofarm/products/13962278092): 15" 싱글 패시브 라인어레이 서브우퍼 / Sub 15", 8 / RMS 600W, SPL 132dB / 59.8 x 44.8 x 56cm, 39kg
 - [MYFIX 마이픽스 LS-206/LS-206W (Black & White) 6.5 특수 자재 · AV 장비 (2,025,000원)](https://smartstore.naver.com/audiofarm/products/13962279016): 6.5" 더블 패시브 라인어레이 스피커 / MF: 2EA x 6.5" HF: 1EA x 1.75" / 16Ω RMS 300W, SPL 130dB, 120° x 15° /
+- [MYFIX 마이픽스 LX-118S/LX-118SW (Black & White) 18 스피커 · PA 시스템 (5,039,000원)](https://smartstore.naver.com/audiofarm/products/13962279776): 18" 싱글 패시브 라인어레이 서브우퍼 (러시아산 자작나무 인클로져) / Sub 18"(네오디윰), 8Ω RMS 800W, SPL 138dB
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

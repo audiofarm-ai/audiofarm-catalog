@@ -746,6 +746,7 @@
 | **BELDEN** | **벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤** | 특수 자재 · AV 장비 | 4C(4심), 127가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,520,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962258350) |
 | **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 322,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259000) |
 | **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 653,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259542) |
+| **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 스피커 · PA 시스템 | Choose between 4 sources 및 3 모니터 pairs · 유연한 2x4 USB 녹음 interface · 고해상도 192kHz / 24-bit 녹음 및 재생 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260073) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

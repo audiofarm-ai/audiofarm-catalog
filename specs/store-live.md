@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-19** · 총 **683종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-19** · 총 **684종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -688,6 +688,7 @@
 | **MACKIE** | **맥키 Thump215(15BST)/ShowBox Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961319850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 349,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962237130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,074,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962237597) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 469,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962238080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

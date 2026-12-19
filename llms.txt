@@ -745,6 +745,7 @@
 - [MYFIX 마이픽스 LX-118S/LX-118SW (Black & White) 18 스피커 · PA 시스템 (5,039,000원)](https://smartstore.naver.com/audiofarm/products/13962279776): 18" 싱글 패시브 라인어레이 서브우퍼 (러시아산 자작나무 인클로져) / Sub 18"(네오디윰), 8Ω RMS 800W, SPL 138dB
 - [MYFIX VC-06 특수 자재 · AV 장비 (98,000원)](https://smartstore.naver.com/audiofarm/products/13962283820): 6W Volume control switch 80*80mm
 - [MYFIX VC-100 특수 자재 · AV 장비 (188,000원)](https://smartstore.naver.com/audiofarm/products/13962284431): 100W Volume control switch 114*64*70mm
+- [MYFIX VC-12 특수 자재 · AV 장비 (131,000원)](https://smartstore.naver.com/audiofarm/products/13962284972): 12W Volume control switch 80*80mm
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

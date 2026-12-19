@@ -749,6 +749,7 @@
 | **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 스피커 · PA 시스템 | Choose between 4 sources 및 3 모니터 pairs · 유연한 2x4 USB 녹음 interface · 고해상도 192kHz / 24-bit 녹음 및 재생 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260073) |
 | **MACKIE** | **맥키 ShowBox & Thump GO Battery (GB-100)** | 특수 자재 · AV 장비 | 최대 12 시간 사용 시간 · ShowBox 및 Thump GO · Identical 배터리 포함 · ProFX10 GO | 142,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260670) |
 | **MACKIE** | **맥키 Thrash GO Spare Battery (GB-200) 교체식** | 믹서 · 단테 I/O | 충전식 교체용 배터리 용 Thrash212 GO 배터리-파워드 오디오 믹서 · 최대 10 시간 사용 시간 · Thrash212 GO · 최대 6 시간 사용 시간 | 142,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962261316) |
+| **MACKIE** | **맥키 Thump212(12BST,12A,212XT) Rolling Bag** | 스피커 · PA 시스템 | 전용 롤링백 — Mackie Thump12v4, Thrash12v2 또는 other compatible 12" 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지 | 245,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962261877) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

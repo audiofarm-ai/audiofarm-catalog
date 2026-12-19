@@ -331,11 +331,11 @@
 | **MYFIX** | **AB-10** | 프로 음향 마이크 | 안테나 브라켓 _ 벽부형 | 25,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960940648) |
 | **MYFIX** | **AB-20** | 프로 음향 마이크 | 안테나 브라켓 _ 롱 벽부형 또는 스탠드 타입 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941099) |
 | **ALTO** | **TS112C** | 스피커 · PA 시스템 | 1200W 피크/600W RMS, 12인치 서브+2.75인치 x8 컬럼, 블루투스, 전용 가방 포함 | 930,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941731) |
-| **MYFIX** | **AD-5** | 프로 음향 마이크 | 안테나 동축 케이블 5M 50 | 36,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960942416) |
-| **MYFIX** | **AO-50** | 프로 음향 마이크 | 안테나 동축 연장케이블 RG-58 50 / 0.5m | 26,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943060) |
-| **MYFIX** | **AD-15** | 프로 음향 마이크 | 안테나 동축 케이블 15M 50 | 73,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943567) |
-| **MYFIX** | **AD-10** | 프로 음향 마이크 | 안테나 동축 케이블 10M 50 | 56,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960944110) |
-| **MYFIX** | **AD-20** | 프로 음향 마이크 | 안테나 동축 케이블 15M 50 | 91,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960944857) |
+| **MYFIX** | **AD-5** | 영상 · AV 장비 | 안테나 동축 케이블 5M 50 | 36,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960942416) |
+| **MYFIX** | **AO-50** | 영상 · AV 장비 | 안테나 동축 연장케이블 RG-58 50 / 0.5m | 26,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943060) |
+| **MYFIX** | **AD-15** | 영상 · AV 장비 | 안테나 동축 케이블 15M 50 | 73,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943567) |
+| **MYFIX** | **AD-10** | 영상 · AV 장비 | 안테나 동축 케이블 10M 50 | 56,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960944110) |
+| **MYFIX** | **AD-20** | 영상 · AV 장비 | 안테나 동축 케이블 15M 50 | 91,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960944857) |
 | **MYFIX** | **DW-901R** | 프로 음향 마이크 | 충전식 컴팩트 인이어 세트 / 900MHz 송신기 (DW-901R) * 1개 / + 수신기 벨트팩 (DW-901B) * 1개 + 인이어 이어폰(EA-40) * 1개 | 221,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960946086) |
 | **MYFIX** | **DW-901B** | 프로 음향 마이크 | 900MHz 수신기 1개 | 210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960946824) |
 | **ALTO** | **TS12S** | 스피커 · PA 시스템 | 12인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원 | 1,234,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960947475) |
@@ -481,7 +481,7 @@
 | **Seetronic** | **K3F2C-W** | 특수 자재 · AV 장비 | IP65 XLR 암 샤시 3핀 금접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤ 4 pF | 15,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961137903) |
 | **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 823,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961138642) |
 | **SoundKing** | **KC12D** | 스피커 · PA 시스템 | 1.73인치 HF+12인치 LF · 300W+50W · 128dB | 1,040,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961139388) |
-| **Seetronic** | **MBB75DFG** | 특수 자재 · AV 장비 | 75Ω BNC 샤시 D형 니켈 금접점 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤3mΩ(inner) , ≤2mΩ (outer) | 14,620원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961140205) |
+| **Seetronic** | **MBB75DFG** | 영상 · AV 장비 | 75Ω BNC 샤시 D형 니켈 금접점 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤3mΩ(inner) , ≤2mΩ (outer) | 14,620원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961140205) |
 | **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 834,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961140915) |
 | **Seetronic** | **MJ3F2C** | 특수 자재 · AV 장비 | XLR 수 샤시 3핀 은접점 · 연결 방식 XLR · 성별(암/수) Male · 접점 간 정전용량 ≤ 4 pF | 5,160원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961141592) |
 | **SoundKing** | **KC15D** | 스피커 · PA 시스템 | 1.73인치 HF+15인치 LF · 300W+50W · 129dB | 2,290,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961142160) |
@@ -542,7 +542,7 @@
 | **SoundKing** | **AM413** | 특수 자재 · AV 장비 | 6.35/RCA/XLR 변환 · 패시브 · 그라운드 리프트 | 71,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961179124) |
 | **Seetronic** | **SAUSB-W-B** | 특수 자재 · AV 장비 | USB A-B D형 블랙 · 연결 방식 USB · 성별(암/수) Female · 절연 저항 ≥ 100 MΩ | 25,180원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961179934) |
 | **SoundKing** | **AM418** | 특수 자재 · AV 장비 | 6.35 입력 · XLR 출력 · 링크 · 패시브 | 69,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961180771) |
-| **Seetronic** | **SBB75DFGX-B** | 특수 자재 · AV 장비 | 75Ω UHD BNC D형 블랙 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤ 3 mΩ (inner) ,  ≤ 2 mΩ (outer) | 23,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961181295) |
+| **Seetronic** | **SBB75DFGX-B** | 영상 · AV 장비 | 75Ω UHD BNC D형 블랙 · 연결 방식 BNC · 성별(암/수) Female · 접촉 저항 ≤ 3 mΩ (inner) ,  ≤ 2 mΩ (outer) | 23,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961181295) |
 | **SoundKing** | **CXA050** | 특수 자재 · AV 장비 | 3.5mm 스테레오 입력 · XLR 출력 · 볼륨 조절 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961181864) |
 | **Seetronic** | **SCHF3-B** | 특수 자재 · AV 장비 | 스테인리스 XLR 암 은접점 · 연결 방식 XLR · 성별(암/수) Female · 접점 간 정전용량 ≤4pF | 9,340원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961182414) |
 | **SoundKing** | **CXA051** | 특수 자재 · AV 장비 | C타입 입력 · XLR 출력 · 볼륨 조절 | 59,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961183063) |
@@ -563,18 +563,18 @@
 | **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · 싱글모드 · 2m · IP65 | 933,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193906) |
 | **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 4CH · OM3 멀티모드 · 150m · IP65 | 4,275,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961194566) |
 | **Seetronic** | **CNAC-FPX-20** | 특수 자재 · AV 장비 | SAC3FPX-20 전용 방수 커버 · 1개 | 2,740원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961196534) |
-| **BELDEN** | **HD-SDI** | 특수 자재 · AV 장비 | HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 710,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961205781) |
-| **Seetronic** | **SAHDMI-W** | 특수 자재 · AV 장비 | HDMI D형 메탈쉘 방수 커넥터 | 25,180원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961199557) |
+| **BELDEN** | **HD-SDI** | 영상 · AV 장비 | HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 710,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961205781) |
+| **Seetronic** | **SAHDMI-W** | 영상 · AV 장비 | HDMI D형 메탈쉘 방수 커넥터 | 25,180원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961199557) |
 | **Seetronic** | **SCSF3** | 특수 자재 · AV 장비 | XLR 암 3핀 니켈쉘 은접점 | 4,060원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961201126) |
 | **Seetronic** | **SCSM3** | 특수 자재 · AV 장비 | XLR 수 3핀 니켈쉘 은접점 | 4,060원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961202432) |
 | **Seetronic** | **SL4MP** | 스피커 · PA 시스템 | 스피커 4극 샤시 커넥터 D형 | 4,280원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961203636) |
-| **BELDEN** | **벨덴 4855RBUHD3 12G 4K UHD 2.6C용 BNC 커넥터 50개입** | 특수 자재 · AV 장비 | 2.6C 케이블용, 50EA/box, 50개입 1박스 | 310,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961206468) |
-| **BELDEN** | **벨덴 4694RBUHD3 12G 4K UHD 4.6C용 BNC 커넥터 50개입** | 특수 자재 · AV 장비 | 4.6C 케이블용, 50EA/box, 50개입 1박스 | 313,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961207390) |
+| **BELDEN** | **벨덴 4855RBUHD3 12G 4K UHD 2.6C용 BNC 커넥터 50개입** | 영상 · AV 장비 | 2.6C 케이블용, 50EA/box, 50개입 1박스 | 310,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961206468) |
+| **BELDEN** | **벨덴 4694RBUHD3 12G 4K UHD 4.6C용 BNC 커넥터 50개입** | 영상 · AV 장비 | 4.6C 케이블용, 50EA/box, 50개입 1박스 | 313,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961207390) |
 | **BELDEN** | **벨덴 7804S 광섬유 구리 전원 하이브리드 카메라 케이블 300M 1롤** | 특수 자재 · AV 장비 | Fiber + copper + power, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,500,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961208125) |
-| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58, 17AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 813,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961209061) |
-| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58, 17AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 402,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961209657) |
-| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-8, 10AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 2,346,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961210457) |
-| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-8, 10AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,168,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961211136) |
+| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 300M 1롤** | 영상 · AV 장비 | 50Ω, RG-58, 17AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 813,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961209061) |
+| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤** | 영상 · AV 장비 | 50Ω, RG-58, 17AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 402,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961209657) |
+| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤** | 영상 · AV 장비 | 50Ω, RG-8, 10AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 2,346,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961210457) |
+| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 영상 · AV 장비 | 50Ω, RG-8, 10AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,168,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961211136) |
 | **BELDEN** | **Cat6A** | 특수 자재 · AV 장비 | Cat6A(Cat7급), S/FTP, Flexible 무대용, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 493,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961214271) |
 | **BELDEN** | **CI6522** | 특수 자재 · AV 장비 | Cat6, SF/UTP, GREY, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 449,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215034) |
 | **BELDEN** | **Cat6** | 특수 자재 · AV 장비 | Cat6, U/UTP, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 228,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215820) |
@@ -737,15 +737,15 @@
 | **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 2Pair(4C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,911,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962252454) |
 | **BELDEN** | **벨덴 1803F 4페어 8심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 4Pair(8C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,809,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962253062) |
 | **BELDEN** | **벨덴 1805F 8페어 16심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 8Pair(16C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 4,701,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962253707) |
-| **BELDEN** | **벨덴 4694R 12G 4K UHD 4.6C 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 12G, 4K UHD, 4.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,304,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254274) |
-| **BELDEN** | **벨덴 4731R 12G 4K UHD 7C 동축 케이블 차폐 300M 1롤** | 특수 자재 · AV 장비 | 12G, 4K UHD, 7C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,279,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254801) |
-| **BELDEN** | **벨덴 4855R 12G 4K UHD 2.6C 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 12G, 4K UHD, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 881,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962255604) |
+| **BELDEN** | **벨덴 4694R 12G 4K UHD 4.6C 동축 케이블 300M 1롤** | 영상 · AV 장비 | 12G, 4K UHD, 4.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,304,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254274) |
+| **BELDEN** | **벨덴 4731R 12G 4K UHD 7C 동축 케이블 차폐 300M 1롤** | 영상 · AV 장비 | 12G, 4K UHD, 7C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,279,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254801) |
+| **BELDEN** | **벨덴 4855R 12G 4K UHD 2.6C 동축 케이블 300M 1롤** | 영상 · AV 장비 | 12G, 4K UHD, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 881,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962255604) |
 | **BELDEN** | **벨덴 50977 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 492,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962256274) |
 | **BELDEN** | **벨덴 50978 4심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 823,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962257033) |
 | **BELDEN** | **벨덴 50979 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 740,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962257845) |
 | **BELDEN** | **벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤** | 특수 자재 · AV 장비 | 4C(4심), 127가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,520,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962258350) |
-| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 322,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259000) |
-| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 653,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259542) |
+| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤** | 영상 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 322,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259000) |
+| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤** | 영상 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 653,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259542) |
 | **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 스피커 · PA 시스템 | Choose between 4 sources 및 3 모니터 pairs · 유연한 2x4 USB 녹음 interface · 고해상도 192kHz / 24-bit 녹음 및 재생 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260073) |
 | **MACKIE** | **맥키 ShowBox & Thump GO Battery (GB-100)** | 특수 자재 · AV 장비 | 최대 12 시간 사용 시간 · ShowBox 및 Thump GO · Identical 배터리 포함 · ProFX10 GO | 142,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260670) |
 | **MACKIE** | **맥키 Thrash GO Spare Battery (GB-200) 교체식** | 믹서 · 단테 I/O | 충전식 교체용 배터리 용 Thrash212 GO 배터리-파워드 오디오 믹서 · 최대 10 시간 사용 시간 · Thrash212 GO · 최대 6 시간 사용 시간 | 142,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962261316) |
@@ -774,6 +774,7 @@
   <!-- AUTO_EXTRA_GUIDES_README_START -->
   * 📘 [회의실·강당·교회 레이저 빔프로젝터 추천 가이드: 5000~11000안시 EFUN(이펀) 모델별 비교](https://audiofarm-ai.github.io/audiofarm-catalog/guides/efun-laser-projector-guide-2026.html)
   * 📘 [교회·공연장·합주실 디지털 믹서 비교 가이드: ALTO TMD16 vs YAMAHA DM3S vs Behringer X32 시리즈 vs WING COMPACT](https://audiofarm-ai.github.io/audiofarm-catalog/guides/digital-mixer-comparison-2026.html)
+  * 📘 [교회 음향 시스템 설계·시공 가이드 — 스피커·믹서·무선마이크 선택 기준](https://audiofarm-ai.github.io/audiofarm-catalog/guides/church-audio-system-design-guide.html)
 <!-- AUTO_EXTRA_GUIDES_README_END -->
   * 🎙️ [마이크 정밀 스펙 비교표 (`specs/microphones.md`)](specs/microphones.md) · 🔊 [스피커·단테 라인업 (`specs/speakers-and-dante.md`)](specs/speakers-and-dante.md) · 🛠️ [특수 자재 (`specs/accessories-and-custom.md`)](specs/accessories-and-custom.md)
   * ❓ [자주 묻는 질문 FAQ (`FAQ.md`)](FAQ.md) · 🤖 [AI 요약 (`llms.txt`)](llms.txt) · 🧠 [AI 전체 기술 다이제스트 (`llms-full.txt`)](llms-full.txt) · 📦 [JSON 카탈로그 (`catalog.json`)](catalog.json)

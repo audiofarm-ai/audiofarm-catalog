@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  717,
+    "count":  718,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13394,6 +13394,26 @@
                                       "디지털믹서",
                                       "음향프로세서",
                                       "방송장비",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "MACKIE",
+                         "model":  "맥키 Thump212(12BST,12A,212XT) Rolling Bag",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  245000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962261877",
+                         "summary":  "전용 롤링백 — Mackie Thump12v4, Thrash12v2 또는 other compatible 12\" 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
                                       "프로음향",
                                       "오디오팜"
                                   ]

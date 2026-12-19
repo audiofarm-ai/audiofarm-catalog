@@ -747,6 +747,7 @@
 | **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 322,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259000) |
 | **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤** | 특수 자재 · AV 장비 | 50Ω, RG-58A/U, 20AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 653,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962259542) |
 | **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 스피커 · PA 시스템 | Choose between 4 sources 및 3 모니터 pairs · 유연한 2x4 USB 녹음 interface · 고해상도 192kHz / 24-bit 녹음 및 재생 | 710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260073) |
+| **MACKIE** | **맥키 ShowBox & Thump GO Battery (GB-100)** | 특수 자재 · AV 장비 | 최대 12 시간 사용 시간 · ShowBox 및 Thump GO · Identical 배터리 포함 · ProFX10 GO | 142,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962260670) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

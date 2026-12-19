@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  687,
+    "count":  688,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12872,6 +12872,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13962240851",
                          "summary":  "2CH, 24AWG, 접지선 내장, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 1192A 4심 24AWG StarQuad 편조쉴드 150M 1롤",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  526800,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962241805",
+                         "summary":  "4C(4심), StarQuad, 편조쉴드, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

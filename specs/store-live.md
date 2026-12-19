@@ -6,22 +6,22 @@
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | **MBHO** | **MBNM 120E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936642705) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MBHO** | **MBNM 150E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936536730) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MBHO** | **MBNM 150E** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936536730) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MBHO** | **MBNM 350E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 1,050,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936529258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **RCF** | **EVOX J8** | 포터블 라인어레이 | 2,657,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13929362904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **오디오팜** | **라이다 센서 커버** | 특수 자재 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13926012130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **AUDIX** | **FP7** | 드럼 마이크 7피스 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Apollo** | **UF-5** | 음향 기기 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **RCF** | **EVOX J8** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,657,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13929362904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **라이다 센서 커버** | 디지털/가전 > 영상가전 > 프로젝터주변기기 > 기타프로젝터주변기기 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13926012130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **AUDIX** | **FP7** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Apollo** | **UF-5** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **RIO3224-D3** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,857,990원 | 무료배송 (설치비 별도) | [구매](https://smartstore.naver.com/audiofarm/products/13938106969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FL2-5000 파워앰프 2채널 500W+500W** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947727391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KANALS** | **MW-620** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 289,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949573714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ12** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949582492) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13950087618) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **ProFX16v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312987) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TMD16** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952037085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **ProFX16v3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312987) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TMD16** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952037085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **PSQ200NET** | 디지털/가전 > 음향가전 > 방송음향기기 | 740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952090770) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIPRO** | **ACT5801** | 프로 AV · 음향 장비 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947798134) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HELVIA** | **헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236104) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HELVIA** | **헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236104) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **PXM-12MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236836) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **EFUN** | **EL-DL906U** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 5,255,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957812827) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **EFUN** | **EL-M1107U** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 17,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957813409) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -38,7 +38,7 @@
 | **EFUN** | **EL-VLK706** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 3,930,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957818653) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE30M** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957950676) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957951495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **JTS** | **SIEM-111** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957986586) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **JTS** | **SIEM-111** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957986586) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **CM-502WT** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957987012) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **US-36G2** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957987944) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **RU8012DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957989542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -57,20 +57,20 @@
 | **HELVIA** | **ZEUS404X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996182) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **LD** | **Systems MAUI 28 G2 컬럼어레이 스피커 2000W 블루투스 믹서내장** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,430,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996738) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **SP-900 9채널 순차전원공급기** | 디지털/가전 > 음향가전 > 방송음향기기 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997200) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **QD-400** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **QD-400** | 디지털/가전 > 음향가전 > 리시버/앰프 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JBL** | **AS3** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 209,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998098) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **미가엘** | **ES10** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,080,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998536) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **미가엘** | **E9S** | 디지털/가전 > 음향가전 > 방송음향기기 | 880,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998950) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **MIC-2** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958002892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **AMS-001B** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 49,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958003435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **미가엘** | **ES10** | 디지털/가전 > 음향가전 > 노래반주기 | 1,080,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998536) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **미가엘** | **E9S** | 디지털/가전 > 음향가전 > 노래반주기 | 880,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998950) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **MIC-2** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958002892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **AMS-001B** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 49,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958003435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **SS-3U** | 디지털/가전 > 음향가전 > 방송음향기기 | 39,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958003865) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **SS-2U** | 디지털/가전 > 음향가전 > 방송음향기기 | 34,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958004233) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **KR-12UF** | 디지털/가전 > 음향가전 > 방송음향기기 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958004765) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **PAS-1200** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958005650) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **PAS-800** | 디지털/가전 > 음향가전 > 리시버/앰프 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958006746) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **PAS-1200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958005650) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **PAS-800** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958006746) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **GM-600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007140) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **NC-800** | 디지털/가전 > 음향가전 > 방송음향기기 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007506) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **CDP-1000** | 디지털/가전 > 음향가전 > 방송음향기기 | 290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **CDP-1000** | 디지털/가전 > 음향가전 > CD플레이어 | 290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **CM-300** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **ULXD4** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,850,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008984) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **ULXD2** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958009479) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -78,23 +78,23 @@
 | **SHURE** | **ULXD1** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958010669) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS410** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958011392) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **QLXD1** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958011905) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SHURE** | **P3RA** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958012574) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SHURE** | **P3RA** | 디지털/가전 > 음향가전 > 방송음향기기 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958012574) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS408** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958013103) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SHURE** | **P3T** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958013554) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SHURE** | **P3T** | 디지털/가전 > 음향가전 > 방송음향기기 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958013554) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIDAS** | **M32R** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014199) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **K&M** | **21020B 210/2 붐 마이크스탠드 블랙 독일** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014614) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **K&M** | **21020B 210/2 붐 마이크스탠드 블랙 독일** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014614) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIDAS** | **M32** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **SM58S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015497) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX315** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 448,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **ST-5000T** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958016446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX312** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 685,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017072) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **YAMAHA** | **Tio1608-D2** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **YAMAHA** | **Tio1608-D2** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX310** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 476,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017862) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **DM3** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,860,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958018465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Alto** | **ALTO TX308** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 394,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958018900) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Behringer** | **S32** | 디지털/가전 > 음향가전 > 오디오믹서 | 885,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958019417) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Behringer** | **S32** | 디지털/가전 > 음향가전 > 방송음향기기 | 885,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958019417) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Allen&Heath** | **CQ-20B** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,713,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020309) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Behringer** | **XR12** | 디지털/가전 > 음향가전 > 오디오믹서 | 445,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020937) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Behringer** | **XR12** | 디지털/가전 > 음향가전 > 방송음향기기 | 445,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020937) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **TURBOSOUND** | **TCI53-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958021495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING RACK 디지털믹서 48채널 랙형** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022107) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **TURBOSOUND** | **TCI52-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022575) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -126,22 +126,22 @@
 | **KODE** | **KDI-TWO 패시브 DI 박스** | 디지털/가전 > 음향가전 > 방송음향기기 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958050933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **GMB500** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008954) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **QW18 서브우퍼 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958052174) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **K-550 2채널 파워앰프** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960013797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **GB-200 구즈넥 마이크 베이스** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008277) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **K-550 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960013797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **GB-200 구즈넥 마이크 베이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008277) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FPS-80** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958054187) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **C312SET** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 11,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958058076) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **C312SET** | 디지털/가전 > 음향가전 > 스피커 > 스피커세트 | 11,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958058076) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ-8 스피커 RMS 200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960015237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FW900** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960012989) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KODE** | **SLT-440** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958059762) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **DA-216 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958060267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **DA-216 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958060267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ-6 스피커 150W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960014436) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FH-02S** | **헤드셋 마이크 스킨컬러** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960012032) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FCS-30W** | **천장형 실링 스피커 30W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958061983) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ARENA** | **EXZ-15P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958062621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960015955) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **GD70 유선 보컬 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960016706) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **AVA056 마이크 하드케이스 세트** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 340,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958064516) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **DA-29 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958065002) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **GD70 유선 보컬 마이크** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960016706) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **AVA056 마이크 하드케이스 세트** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 340,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958064516) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **DA-29 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958065002) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **K-RD2A** | 디지털/가전 > 음향가전 > 방송음향기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960005204) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **파워소프트 Duecanali 1604 DSP 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960694507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **파워소프트 Duecanali 1604 DSP+D 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960695364) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -224,42 +224,42 @@
 | **Powersoft** | **T302 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T302 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,780,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753786) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **HW-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960886011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **HW-910R** | 디지털/가전 > 음향가전 > 방송음향기기 | 870,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960887085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **HW-900D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 419,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960884570) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **HW-900C** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 496,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960885024) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **HW-910R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 870,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960887085) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **HW-900D** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 419,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960884570) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **HW-900C** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 496,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960885024) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **HW-900B** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960886576) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **UR-222D** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 892,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960888701) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **UR-222S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960889183) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **UR-222D** | 디지털/가전 > 음향가전 > 방송음향기기 | 892,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960888701) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **UR-222S** | 디지털/가전 > 음향가전 > 방송음향기기 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960889183) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **UT-222** | 디지털/가전 > 음향가전 > 방송음향기기 | 386,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960889671) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **UH-222** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 386,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960890226) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **UH-222** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 386,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960890226) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **HM-600S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960890988) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **HM-500S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960891484) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PW-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960892877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PW-910R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 254,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960894129) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PW-900D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 254,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960894726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PW-920R** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960892877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PW-910R** | 디지털/가전 > 음향가전 > 방송음향기기 | 254,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960894129) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PW-900D** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 254,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960894726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PW-900B** | 디지털/가전 > 음향가전 > 방송음향기기 | 232,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960895477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **GW-902R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 397,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960897514) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **GW-902R** | 디지털/가전 > 음향가전 > 방송음향기기 | 397,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960897514) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **GW-901HA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960897995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **GW-901B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960898578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **GW-901C** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 309,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899145) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 18650 Battery 핸드, 벨트팩 내장 Battery** | 디지털/가전 > 음향가전 > 방송음향기기 | 6,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960899867) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 GW-42M 구즈넥** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 18650 2P Case Battery 2P Case** | 디지털/가전 > 음향가전 > 방송음향기기 | 12,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960900852) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **LW-902R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960902726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **알토 BUSKER 버스커 충전식 블루투스 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 455,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960901798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **LW-902R** | 디지털/가전 > 음향가전 > 방송음향기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960902726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **알토 BUSKER 버스커 충전식 블루투스 스피커 1통** | 디지털/가전 > 음향가전 > 스피커 > 블루투스스피커 | 455,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960901798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-901HA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903222) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LW-901B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960903837) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **BW-2R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **BW-2R** | 디지털/가전 > 음향가전 > 방송음향기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BW-1R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 195,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960904790) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **BW-2H** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905838) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **LIVE1604** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,286,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960906383) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **BW-2H** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960905838) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **LIVE1604** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,286,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960906383) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BW-2B** | 디지털/가전 > 음향가전 > 방송음향기기 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960906904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FR-4R** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960907947) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FR-4H** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960908430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FR-4R** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960907947) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FR-4H** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960908430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FR-4B** | 디지털/가전 > 음향가전 > 방송음향기기 | 144,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960908861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MW-901G** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960909360) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MW2-901HA** | 디지털/가전 > 음향가전 > 방송음향기기 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960910455) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **LIVE2404** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **LIVE2404** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WS-30** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 227,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911537) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WS-40** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 227,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912111) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-90S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,861,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912946) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -268,17 +268,17 @@
 | **MYFIX** | **CN-40S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 4,214,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960915011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-40C** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,178,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960916121) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-40D** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,178,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960916921) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TRUEMIX500** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960917978) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TRUEMIX500** | 디지털/가전 > 음향가전 > 오디오믹서 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960917978) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PSS-408** | 디지털/가전 > 음향가전 > 방송음향기기 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960918762) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MG-58** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 298,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960919365) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MG-63C** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 298,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960920035) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MG-63B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 221,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960920700) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PD-14** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,112,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960921470) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MG-63B** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 221,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960920700) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PD-14** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,112,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960921470) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MD-58** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960922125) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MD-48** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960922707) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MC-68** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 584,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960923380) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MS-30** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 30,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960924372) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TRUEMIX600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960925078) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TRUEMIX600** | 디지털/가전 > 음향가전 > 오디오믹서 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960925078) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **EDGE2** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960925931) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 MH-30 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960926778) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WE-30 이어셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960927485) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -287,12 +287,12 @@
 | **MYFIX** | **마이픽스 MH-40 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960929310) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WE-40 이어셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960929850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-40B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960930447) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TRUEMIX800FX** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 242,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931059) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TRUEMIX800FX** | 디지털/가전 > 음향가전 > 오디오믹서 | 242,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931059) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WP-40 타이 핀마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931773) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 MH-10 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960932415) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-10B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960932885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-10** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933393) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **WI-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933907) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **WI-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933907) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WD-908F** | 디지털/가전 > 음향가전 > 방송음향기기 | 749,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960935113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WD-916F** | 디지털/가전 > 음향가전 > 방송음향기기 | 903,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960937005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS108C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960936446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -304,11 +304,11 @@
 | **MYFIX** | **AB-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960940648) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AB-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960941099) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS112C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 930,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960941731) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **AD-5** | 디지털/가전 > 음향가전 > 방송음향기기 | 36,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960942416) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **AO-50** | 디지털/가전 > 음향가전 > 방송음향기기 | 26,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **AD-15** | 디지털/가전 > 음향가전 > 방송음향기기 | 73,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943567) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **AD-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960944110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **AD-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 91,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960944857) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **AD-5** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 36,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960942416) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **AO-50** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 26,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **AD-15** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 73,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943567) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **AD-10** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960944110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **AD-20** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 91,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960944857) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DW-901R** | 디지털/가전 > 음향가전 > 방송음향기기 | 221,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960946086) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DW-901B** | 디지털/가전 > 음향가전 > 방송음향기기 | 210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960946824) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS12S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,234,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960947475) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -317,36 +317,36 @@
 | **MYFIX** | **XW-EA40** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960950612) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 디지털/가전 > 음향가전 > 방송음향기기 | 166,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960951211) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS15S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960952210) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **ND-65** | 디지털/가전 > 음향가전 > 방송음향기기 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960954080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **TD-112M** | 디지털/가전 > 음향가전 > 방송음향기기 | 716,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960956250) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **ND-65** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960954080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **TD-112M** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 716,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960956250) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960957066) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **MYFIX 마이픽스 COVER Mighty M10 Mighty M10 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958230) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 COVER Mighty M12 Mighty M12 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 COVER Mighty M15 Mighty M15 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960959663) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Mighty6** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 848,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960961540) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **MYFIX 마이픽스 COVER Mighty M10 Mighty M10 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958230) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 COVER Mighty M12 Mighty M12 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 COVER Mighty M15 Mighty M15 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960959663) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Mighty6** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 848,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960961540) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS412** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 645,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960962194) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Mighty5** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960969319) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Mighty5** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960969319) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS415** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 693,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960968224) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CPA12** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960970851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CPA12** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960970851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX212S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 955,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960972336) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CPA10** | 디지털/가전 > 음향가전 > 방송음향기기 | 166,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960975855) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CPA18S** | 디지털/가전 > 음향가전 > 방송음향기기 | 826,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960973779) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **LS-206** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,442,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960977403) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **LS-208** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,508,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960978293) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **LX-208** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,453,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960979562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FD-208A** | 디지털/가전 > 음향가전 > 방송음향기기 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960981433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FD-210A** | 디지털/가전 > 음향가전 > 방송음향기기 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FD-212A** | 디지털/가전 > 음향가전 > 방송음향기기 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982881) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FD-215A** | 디지털/가전 > 음향가전 > 방송음향기기 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960983569) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage1** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960984806) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960986391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage3** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960988301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 958,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960989546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FM-212A** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,024,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960990445) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MD-206A** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960991690) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CPA10** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 166,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960975855) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CPA18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 826,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960973779) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **LS-206** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,442,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960977403) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **LS-208** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,508,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960978293) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **LX-208** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,453,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960979562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FD-208A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960981433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FD-210A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FD-212A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982881) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FD-215A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960983569) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage1** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960984806) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage2** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960986391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage3** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960988301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 958,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960989546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FM-212A** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 1,024,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960990445) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MD-206A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960991690) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960996864) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 AC Bridge Bracket 연결 브라켓** | 디지털/가전 > 음향가전 > 방송음향기기 | 32,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960997389) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **X-CUBE** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960999088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **X-CUBE** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960999088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-R8T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 353,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961002740) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-R8** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 309,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961003745) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DA-204** | 디지털/가전 > 음향가전 > 방송음향기기 | 958,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961006507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -364,9 +364,9 @@
 | **MYFIX** | **PS-120** | 디지털/가전 > 음향가전 > 방송음향기기 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961013633) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-240** | 디지털/가전 > 음향가전 > 방송음향기기 | 848,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961014327) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RM-80** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,343,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961014999) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FX-312** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,079,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961015719) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FX-306** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 716,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961016539) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FX-308** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 782,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961017541) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FX-312** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,079,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961015719) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FX-306** | 디지털/가전 > 음향가전 > 오디오믹서 | 716,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961016539) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FX-308** | 디지털/가전 > 음향가전 > 오디오믹서 | 782,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961017541) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FXP-308** | 디지털/가전 > 음향가전 > 오디오믹서 | 760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961018344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FXP-508** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,266,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961019501) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BXP-310** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,068,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961020739) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -376,126 +376,126 @@
 | **MYFIX** | **DAP-4080** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,816,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961023952) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-840** | 디지털/가전 > 음향가전 > 방송음향기기 | 859,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961024583) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-2201** | 디지털/가전 > 음향가전 > 방송음향기기 | 551,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961025062) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **XLR-XLR** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 28,370원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961028808) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-3** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 23,420원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026193) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-2** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 22,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026856) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-5** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 32,990원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961027451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-10** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 51,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961028119) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-2S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 30,020원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961029430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-3S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 32,990원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961030121) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MC-5S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 39,260원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961030960) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 M5-1.5 XLR-6.35mm 모노 케이블 1.5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 17,480원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961032025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **M5-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 19,130원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961032612) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **M5-3** | 디지털/가전 > 음향가전 > 방송음향기기 | 22,430원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961033089) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **M5-5** | 디지털/가전 > 음향가전 > 방송음향기기 | 28,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961033642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **M5-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 45,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961034330) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 F5-1.5 XLR-6.35mm 모노 케이블 1.5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 18,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961034979) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **F5-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 19,130원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961035556) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **F5-3** | 디지털/가전 > 음향가전 > 방송음향기기 | 22,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961036090) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **F5-5** | 디지털/가전 > 음향가전 > 방송음향기기 | 29,030원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961036745) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5M-1.5 6.35mm 모노-6.35mm 모노 케이블 1.5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 16,490원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961037305) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **F5-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 45,860원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961037925) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5M-3 6.35mm 모노-6.35mm 모노 케이블 3m** | 디지털/가전 > 음향가전 > 방송음향기기 | 20,780원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961038418) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5M-2 6.35mm 모노-6.35mm 모노 케이블 2m** | 디지털/가전 > 음향가전 > 방송음향기기 | 18,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961038998) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5M-5 6.35mm 모노-6.35mm 모노 케이블 5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 27,050원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961039763) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5M-10 6.35mm 모노-6.35mm 모노 케이블 10m** | 디지털/가전 > 음향가전 > 방송음향기기 | 43,220원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961040364) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5Y-2 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 2m** | 디지털/가전 > 음향가전 > 방송음향기기 | 14,510원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961040990) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5Y-3 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 3m** | 디지털/가전 > 음향가전 > 방송음향기기 | 17,150원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961041570) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5Y-5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 24,080원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961042190) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 RY-1.5 3.5mm 스테레오-RCA x2 Y케이블 1.5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 12,860원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961042938) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5Y-10 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 10m** | 디지털/가전 > 음향가전 > 방송음향기기 | 38,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961043493) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **RY-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 14,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044188) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **RY-3** | 디지털/가전 > 음향가전 > 방송음향기기 | 16,820원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1811A 8심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,875,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961045263) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **RY-5** | 디지털/가전 > 음향가전 > 방송음향기기 | 22,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **RY-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 36,950원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046651) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 CY-1.5 2 RCA-C타입 오디오 케이블 1.5m** | 디지털/가전 > 음향가전 > 방송음향기기 | 34,310원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961047299) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CY-3** | 디지털/가전 > 음향가전 > 방송음향기기 | 37,280원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961048255) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MP-65** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961048995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MP-75** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 71,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961049754) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MP-110** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 78,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961050477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MP-95** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 74,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051147) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,918,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **ST-67** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 168,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961052478) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **ST-72** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 244,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961066578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **SB-76** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 300,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961067172) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **SB-96** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 775,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961068499) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MB-60** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961069861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **XLR-XLR** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 28,370원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961028808) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 23,420원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026193) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-2** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 22,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026856) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-5** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 32,990원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961027451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 51,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961028119) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-2S** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 30,020원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961029430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-3S** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 32,990원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961030121) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MC-5S** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 39,260원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961030960) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 M5-1.5 XLR-6.35mm 모노 케이블 1.5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 17,480원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961032025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **M5-2** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 19,130원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961032612) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **M5-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 22,430원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961033089) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **M5-5** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 28,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961033642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **M5-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 45,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961034330) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 F5-1.5 XLR-6.35mm 모노 케이블 1.5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 18,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961034979) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **F5-2** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 19,130원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961035556) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **F5-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 22,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961036090) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **F5-5** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 29,030원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961036745) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5M-1.5 6.35mm 모노-6.35mm 모노 케이블 1.5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 16,490원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961037305) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **F5-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 45,860원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961037925) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5M-3 6.35mm 모노-6.35mm 모노 케이블 3m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 20,780원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961038418) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5M-2 6.35mm 모노-6.35mm 모노 케이블 2m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 18,140원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961038998) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5M-5 6.35mm 모노-6.35mm 모노 케이블 5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 27,050원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961039763) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5M-10 6.35mm 모노-6.35mm 모노 케이블 10m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 43,220원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961040364) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5Y-2 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 2m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 14,510원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961040990) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5Y-3 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 3m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 17,150원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961041570) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5Y-5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 24,080원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961042190) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 RY-1.5 3.5mm 스테레오-RCA x2 Y케이블 1.5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 12,860원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961042938) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5Y-10 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 10m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 38,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961043493) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **RY-2** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 14,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044188) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **RY-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 16,820원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1811A 8심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 3,875,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961045263) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **RY-5** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 22,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **RY-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 36,950원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046651) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 CY-1.5 2 RCA-C타입 오디오 케이블 1.5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 34,310원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961047299) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CY-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 37,280원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961048255) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MP-65** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961048995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MP-75** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 71,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961049754) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MP-110** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 78,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961050477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MP-95** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 74,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051147) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,918,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **ST-67** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 168,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961052478) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **ST-72** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 244,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961066578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **SB-76** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 300,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961067172) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **SB-96** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 775,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961068499) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MB-60** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961069861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CT-78** | 디지털/가전 > 음향가전 > 방송음향기기 | 149,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961070495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 966,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961071329) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,542,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961072028) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,248,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961073111) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 829,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961073985) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,975,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961075039) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 615,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961075817) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,792,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961076714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 554,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961077769) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,042,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961078573) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 966,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961071329) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,542,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961072028) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,248,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961073111) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 829,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961073985) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,975,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961075039) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 615,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961075817) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,792,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961076714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 554,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961077769) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,042,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961078573) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **GL26A-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961079384) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 516,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961080023) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 516,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961080023) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **GL26SA-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961080858) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,816,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961125774) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,816,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961125774) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **P118** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 7,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961126333) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 785,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961126805) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 606,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961127613) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 785,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961126805) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 606,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961127613) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-FPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961128256) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,268,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961129091) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,268,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961129091) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-MC-02** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961129977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **HE-81** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 650,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961130868) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 629,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961131904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 629,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961131904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-MPAB** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961132593) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **FP208** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 353,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961133301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-MPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961133876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 353,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961134499) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 353,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961134499) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **KT12M** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961135173) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **J3F2C-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,520원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961135835) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,634,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961136502) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **J3F2C-W** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 13,520원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961135835) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,634,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961136502) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **KC10D** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961137212) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **K3F2C-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961137903) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 823,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961138642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **K3F2C-W** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961137903) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8477 2심 12AWG 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 823,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961138642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **KC12D** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961139388) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MBB75DFG** | 디지털/가전 > 음향가전 > 방송음향기기 | 14,620원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961140205) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 834,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961140915) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MJ3F2C** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,160원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961141592) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MBB75DFG** | 디지털/가전 > 영상가전 > 영상가전액세서리 > 기타액세서리 | 14,620원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961140205) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 834,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961140915) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MJ3F2C** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,160원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961141592) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **KC15D** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961142160) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 412,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961143163) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MK3F2C** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,160원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961143672) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 412,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961143163) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MK3F2C** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,160원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961143672) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA2300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 650,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961144217) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 273,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961144759) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MP2RX-BG** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 7,580원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961145335) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5100UP 2심 14AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 273,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961144759) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MP2RX-BG** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 7,580원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961145335) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961145972) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 526,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961146683) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MP2X** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961147185) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 526,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961146683) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MP2X** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961147185) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA21200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961147876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 252,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961148467) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MP3RX-BG** | 디지털/가전 > 음향가전 > 방송음향기기 | 8,240원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961149507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 252,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961148467) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MP3RX-BG** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 8,240원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961149507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA4300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961150273) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 169,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961150996) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MP3X** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961151875) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 169,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961150996) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MP3X** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961151875) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA4450** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961152512) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MP3X-B** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153240) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MP3X-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153240) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MT380** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961154544) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MT380** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961154544) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD2300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 925,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961155366) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MT380-2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961155932) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MT380-2** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961155932) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961157059) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MT390** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961157825) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 2,366,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961158335) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MT390** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961157825) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,366,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961158335) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD21200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961158914) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,189,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **MTP3C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 6,040원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159887) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,189,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **MTP3C** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 6,040원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159887) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961160558) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 641,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961161058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 641,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961161058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCA** | 디지털/가전 > 음향가전 > 방송음향기기 | 12,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961161656) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4450** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162319) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 207,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 207,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCA-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961163476) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961164138) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **YJ56878** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 192,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961166379) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **YJ56878** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 192,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961166379) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCB** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,520원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961165215) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 KG08+RM 8채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 387,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961165792) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCB-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961166938) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 463,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961167531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 463,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961167531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9451 2심 22AWG 랙배선 호일쉴드 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 315,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168792) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 KG12+RM 12채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 551,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961169302) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -515,82 +515,82 @@
 | **SoundKing** | **AM413** | 디지털/가전 > 음향가전 > 방송음향기기 | 71,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961179124) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAUSB-W-B** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961179934) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **AM418** | 디지털/가전 > 음향가전 > 방송음향기기 | 69,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961180771) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SBB75DFGX-B** | 디지털/가전 > 음향가전 > 방송음향기기 | 23,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961181295) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SBB75DFGX-B** | 디지털/가전 > 영상가전 > 영상가전액세서리 > 기타액세서리 | 23,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961181295) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA050** | 디지털/가전 > 음향가전 > 방송음향기기 | 59,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961181864) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCHF3-B** | 디지털/가전 > 음향가전 > 방송음향기기 | 9,340원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961182414) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCHF3-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 9,340원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961182414) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA051** | 디지털/가전 > 음향가전 > 방송음향기기 | 59,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961183063) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCHM3-B** | 디지털/가전 > 음향가전 > 방송음향기기 | 9,340원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961183514) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCHM3-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 9,340원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961183514) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **SD220** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961184198) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCMF3** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,840원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961184705) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCMF3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 3,840원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961184705) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **SD200** | 디지털/가전 > 음향가전 > 방송음향기기 | 793,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961185383) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCMM3** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,840원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961186176) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCMM3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 3,840원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961186176) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **EJ780** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 69,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961186941) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCWF3** | 디지털/가전 > 음향가전 > 방송음향기기 | 10,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961187528) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCWM3** | 디지털/가전 > 음향가전 > 방송음향기기 | 8,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961188209) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SE8FDYH-03** | 디지털/가전 > 음향가전 > 방송음향기기 | 24,960원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961188961) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SE8MC-B-1-NEW** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,160원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961189672) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SL4FXX-PRO** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 11,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961190684) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,085,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961191525) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 936,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961192359) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 940,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193103) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,275,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961194566) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCWF3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 10,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961187528) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCWM3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 8,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961188209) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SE8FDYH-03** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 24,960원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961188961) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SE8MC-B-1-NEW** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 5,160원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961189672) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SL4FXX-PRO** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 11,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961190684) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 3,085,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961191525) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 936,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961192359) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 940,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193103) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 4,275,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961194566) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-FPX-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961196534) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **HD-SDI** | 디지털/가전 > 음향가전 > 방송음향기기 | 710,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205781) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SAHDMI-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961199557) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCSF3** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961201126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SCSM3** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961202432) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SL4MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,280원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961203636) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 4855RBUHD3 12G 4K UHD 2.6C용 BNC 커넥터 50개입** | 디지털/가전 > 음향가전 > 방송음향기기 | 310,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961206468) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 4694RBUHD3 12G 4K UHD 4.6C용 BNC 커넥터 50개입** | 디지털/가전 > 음향가전 > 방송음향기기 | 313,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961207390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 7804S 광섬유 구리 전원 하이브리드 카메라 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,500,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961208125) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 813,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961209061) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 402,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961209657) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,346,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961210457) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,168,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961211136) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **Cat6A** | 디지털/가전 > 음향가전 > 방송음향기기 | 493,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961214271) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **CI6522** | 디지털/가전 > 음향가전 > 방송음향기기 | 449,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **Cat6** | 디지털/가전 > 음향가전 > 방송음향기기 | 228,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **AP700009** | 디지털/가전 > 음향가전 > 방송음향기기 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216363) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **AP700008** | 디지털/가전 > 음향가전 > 방송음향기기 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216819) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **HD-SDI** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 710,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205781) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SAHDMI-W** | 디지털/가전 > 영상가전 > 영상가전액세서리 > 기타액세서리 | 25,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961199557) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCSF3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961201126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SCSM3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961202432) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SL4MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 4,280원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961203636) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 4855RBUHD3 12G 4K UHD 2.6C용 BNC 커넥터 50개입** | 디지털/가전 > 영상가전 > 영상가전액세서리 > 기타액세서리 | 310,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961206468) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 4694RBUHD3 12G 4K UHD 4.6C용 BNC 커넥터 50개입** | 디지털/가전 > 영상가전 > 영상가전액세서리 > 기타액세서리 | 313,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961207390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 7804S 광섬유 구리 전원 하이브리드 카메라 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 1,500,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961208125) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 300M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 813,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961209061) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 7807A 50옴 RG-58 17AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 402,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961209657) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 300M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 2,346,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961210457) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 1,168,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961211136) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **Cat6A** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 493,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961214271) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **CI6522** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 449,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **Cat6** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 228,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **AP700009** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216363) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **AP700008** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216819) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **AP100008** | 디지털/가전 > 음향가전 > 방송음향기기 | 47,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961217411) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,659,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9778 악기 모노 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 546,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,797,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961219619) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 592,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220144) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9841 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 860,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220731) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,019,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961221372) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Mix5** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Mix8** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222949) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Mix12FX** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961223608) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,659,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9778 악기 모노 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 546,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,797,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961219619) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 592,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220144) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9841 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 기타케이블 | 860,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220731) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 기타케이블 | 1,019,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961221372) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Mix5** | 디지털/가전 > 음향가전 > 오디오믹서 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Mix8** | 디지털/가전 > 음향가전 > 오디오믹서 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222949) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Mix12FX** | 디지털/가전 > 음향가전 > 오디오믹서 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961223608) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-1P** | 디지털/가전 > 음향가전 > 방송음향기기 | 139,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961224410) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-2P** | 디지털/가전 > 음향가전 > 방송음향기기 | 172,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961225330) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-1A** | 디지털/가전 > 음향가전 > 방송음향기기 | 172,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961225901) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-USB** | 디지털/가전 > 음향가전 > 방송음향기기 | 376,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961226641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **M48** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227262) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **M48** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227262) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MTest-1** | 디지털/가전 > 음향가전 > 방송음향기기 | 71,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961228571) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 MainStream 라이브 스트리밍 인터페이스** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 588,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961229167) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 MainStream 라이브 스트리밍 인터페이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 588,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961229167) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DLZ Creator XS 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 965,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DLZ Creator 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230817) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 MobileMix 8채널 USB 전원 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961231490) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **ProFX10** | 디지털/가전 > 음향가전 > 오디오믹서 | 114,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961310531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX6v3+ 6채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233035) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 MobileMix 8채널 USB 전원 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961231490) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **ProFX10** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 114,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961310531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX6v3+ 6채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233035) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX10v3+ 10채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 670,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233639) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX12v3+ 12채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX12v3+ 12채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX6v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 420,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234848) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX10v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961235493) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX12v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961236132) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX22v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,710,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961236839) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX30v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961237476) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 402VLZ4 402채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961238268) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 802VLZ4 802채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 480,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 1202VLZ4 1202채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239828) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 1402VLZ4 1402채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961240615) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 1642VLZ4 1642채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961241453) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 1604VLZ4 1604채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,755,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961242258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 2404VLZ4 2404채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 2,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961243168) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 3204VLZ4 3204채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 3,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961244219) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 402VLZ4 402채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961238268) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 802VLZ4 802채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 480,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 1202VLZ4 1202채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239828) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 1402VLZ4 1402채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961240615) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 1642VLZ4 1642채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961241453) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 1604VLZ4 1604채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,755,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961242258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 2404VLZ4 2404채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961243168) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 3204VLZ4 3204채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961244219) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ONYX8** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,080,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961244890) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ONYX12** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961245668) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ONYX16** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,730,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961246419) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -602,132 +602,132 @@
 | **MACKIE** | **CR5BT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 309,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961251521) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **CR8BT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 437,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961252598) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **CR8SBT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 315,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961253423) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ShowBox 배터리 올인원 라이브 퍼포먼스 PA** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 1,240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961254293) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ShowBox 배터리 올인원 라이브 퍼포먼스 PA** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961254293) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Thump GO 8인치 배터리 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961255014) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **SRM-Flex** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961255694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **SRM150** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 641,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961256456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **SRM-Flex** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 1,970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961255694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **SRM150** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 641,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961256456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash12v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 795,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257287) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash15v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 910,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257990) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961260354) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thrash215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961297562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thrash215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961297562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump12v4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,025,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961261299) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump15v4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,255,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961262119) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thump212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961298952) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thump215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961299663) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thump212** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961298952) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thump215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961299663) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM350v3** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,052,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961264513) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM450v3** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,292,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961265157) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SRT210 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,296,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961265838) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SRT212 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,513,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961266603) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SRT215 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,860,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961267259) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **SRM210** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **SRM212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961316665) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **SRM215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961317931) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **SRM210** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **SRM212** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961316665) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **SRM215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961317931) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 C200 패시브 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 746,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961269968) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 C300Z 패시브 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961270583) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump15Sv4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,882,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961271294) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump18Sv4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,113,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961271959) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thump115S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961304242) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **MACKIE Thump118S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961303590) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thump115S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961304242) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **MACKIE Thump118S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961303590) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ThumpSub GO 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961273876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SR18S 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961274545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MX2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275102) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MX3500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,660,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275602) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Big Knob Passive 패시브 스튜디오 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Big Knob Studio 모니터 컨트롤러 · 오디오 인터페이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 510,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Big Knob Passive 패시브 스튜디오 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 방송음향기기 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Big Knob Studio 모니터 컨트롤러 · 오디오 인터페이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 510,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM212 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961277547) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM215 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961278025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM315 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961278722) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM12A 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961279450) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,060,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961279962) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **FB100** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961280421) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **FKDRM18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281175) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **CK100** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281795) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **FB100** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 4,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961280421) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **FKDRM18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281175) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **CK100** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281795) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM212-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961282572) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM215-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,070,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961283276) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM315-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961284025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM12A-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,360,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961284682) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM18S-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,410,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961285530) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **MC-150** | 디지털/가전 > 음향가전 > 방송음향기기 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286109) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MACKIE MC-250** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286711) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MACKIE MC-350** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961287385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **MC-450** | 디지털/가전 > 음향가전 > 방송음향기기 | 770,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **MC-150** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286109) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MACKIE MC-250** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286711) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MACKIE MC-350** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961287385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **MC-450** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 770,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-400** | 디지털/가전 > 음향가전 > 리시버/앰프 | 460,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288755) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-800** | 디지털/가전 > 음향가전 > 리시버/앰프 | 580,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961289600) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-89D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-91C** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290879) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **EM-91CU** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961291626) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961292545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **EM-USB** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293243) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **EM-Carbon** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293928) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DB-100** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961294535) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **PF-100** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 74,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961295451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ShowBox Gigbag 전용 가방** | 디지털/가전 > 음향가전 > 방송음향기기 | 165,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961296082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Thrash212/GO Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961296885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Thump GO Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961298244) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 DLM8 Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 121,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961300202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DLM12** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 157,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961300963) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DL16S** | 디지털/가전 > 음향가전 > 오디오믹서 | 145,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961301433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DL32S** | 디지털/가전 > 음향가전 > 오디오믹서 | 157,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302135) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 SR18S Cover 커버** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302945) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM-212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961305256) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 3204VLZ4 Mixer Cover 커버** | 디지털/가전 > 음향가전 > 오디오믹서 | 74,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961305912) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 402VLZ Mixer Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오믹서 | 96,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961306513) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Compact mixer Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961307209) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM-12A** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961307933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM-18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961308456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM-215** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM-315** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX10v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오믹서 | 97,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961311435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX12v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오믹서 | 117,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX6v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오믹서 | 96,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961313636) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **EM-91CU** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961291626) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961292545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **EM-USB** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293243) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **EM-Carbon** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293928) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DB-100** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961294535) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **PF-100** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 74,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961295451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ShowBox Gigbag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 165,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961296082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Thrash212/GO Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961296885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Thump GO Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961298244) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 DLM8 Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 121,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961300202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DLM12** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 157,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961300963) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DL16S** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 145,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961301433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DL32S** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 157,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302135) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 SR18S Cover 커버** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302945) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM-212** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961305256) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 3204VLZ4 Mixer Cover 커버** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 74,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961305912) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 402VLZ Mixer Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 96,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961306513) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Compact mixer Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961307209) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM-12A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961307933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM-18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961308456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM-215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM-315** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX10v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 97,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961311435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX12v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 117,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX6v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 96,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961313636) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ShowBox Footswitch ShowBox 전용 2버튼 풋스위치** | 디지털/가전 > 음향가전 > 방송음향기기 | 99,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961314373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 SRM210V-Class/SRT210 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315942) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 SRM212V-Class/SRT212 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 245,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961317307) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 SRM215V-Class/SRT215 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 265,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961318562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Thump215(15BST)/ShowBox Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961319850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 349,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962237130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,074,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962237597) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 469,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962238080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 229,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962238857) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 709,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962239774) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 355,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962240851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 526,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962241805) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962242628) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,417,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962243344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1512C 8채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 881,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962244017) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1512C 8채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,369,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962244578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1512C 8채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962245155) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962245726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,952,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962247061) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,804,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962247517) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,564,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962248075) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,381,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962248629) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1800B 1페어 2심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 311,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962249240) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 218,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962249821) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 333,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962250547) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 676,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962251198) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 951,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962251794) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,911,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962252454) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1803F 4페어 8심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,809,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962253062) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1805F 8페어 16심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 4,701,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962253707) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 4694R 12G 4K UHD 4.6C 동축 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,304,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962254274) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 4731R 12G 4K UHD 7C 동축 케이블 차폐 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,279,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962254801) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 4855R 12G 4K UHD 2.6C 동축 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 881,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962255604) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50977 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 492,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962256274) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50978 4심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 823,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962257033) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50979 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 740,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962257845) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962258350) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 322,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962259000) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 653,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962259542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 710,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962260073) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ShowBox & Thump GO Battery (GB-100)** | 디지털/가전 > 음향가전 > 방송음향기기 | 142,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962260670) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Thrash GO Spare Battery (GB-200) 교체식** | 디지털/가전 > 음향가전 > 오디오믹서 | 142,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Thump212(12BST,12A,212XT) Rolling Bag** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 245,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 5Y-1.5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,190원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962262553) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 SRM210V-Class/SRT210 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315942) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 SRM212V-Class/SRT212 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 245,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961317307) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 SRM215V-Class/SRT215 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 265,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961318562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Thump215(15BST)/ShowBox Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961319850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 349,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962237130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,074,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962237597) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 469,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962238080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 229,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962238857) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 709,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962239774) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 355,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962240851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 526,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962241805) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962242628) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,417,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962243344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1512C 8채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 881,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962244017) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1512C 8채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,369,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962244578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1512C 8채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962245155) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962245726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,952,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962247061) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 3,804,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962247517) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,564,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962248075) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 4,381,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962248629) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1800B 1페어 2심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 311,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962249240) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 218,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962249821) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 333,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962250547) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 676,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962251198) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 951,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962251794) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,911,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962252454) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1803F 4페어 8심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 3,809,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962253062) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1805F 8페어 16심 AES/EBU 110옴 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 4,701,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962253707) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 4694R 12G 4K UHD 4.6C 동축 케이블 300M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 1,304,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962254274) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 4731R 12G 4K UHD 7C 동축 케이블 차폐 300M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 3,279,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962254801) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 4855R 12G 4K UHD 2.6C 동축 케이블 300M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 881,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962255604) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50977 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 492,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962256274) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50978 4심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 823,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962257033) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50979 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 740,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962257845) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962258350) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 322,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962259000) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 653,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962259542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 방송음향기기 | 710,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962260073) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ShowBox & Thump GO Battery (GB-100)** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 142,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962260670) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Thrash GO Spare Battery (GB-200) 교체식** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 142,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Thump212(12BST,12A,212XT) Rolling Bag** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 245,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 5Y-1.5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 13,190원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962262553) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FA310W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,508,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962275161) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 HC715B/HC715W (Black & White) HC 시리즈** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,630,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962276986) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LS-15SW** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,367,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962278092) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,025,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279016) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,025,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279016) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 LX-118S/LX-118SW (Black & White) 18** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,039,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279776) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-06** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962283820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-100** | 디지털/가전 > 음향가전 > 방송음향기기 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962284431) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -735,7 +735,7 @@
 | **MYFIX** | **VC-24** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962285621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288071) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200W 우드 3-WAY 액티브 컬럼어레이 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962289285) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 5,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962289285) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

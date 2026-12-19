@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  729,
+    "count":  730,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13609,6 +13609,26 @@
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13962288071",
+                         "summary":  "TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB",
+                         "tags":  [
+                                      "PA스피커",
+                                      "공연용스피커",
+                                      "교회스피커",
+                                      "강당스피커",
+                                      "매장스피커",
+                                      "프로음향",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "SoundKing",
+                         "model":  "사운드킹 ARTOS 1200W 우드 3-WAY 액티브 컬럼어레이 1조",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  3190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962288642",
                          "summary":  "TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB",
                          "tags":  [
                                       "PA스피커",

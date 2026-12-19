@@ -736,6 +736,7 @@
 | **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 150M 1롤** | 특수 자재 · AV 장비 | 2Pair(4C), 110Ω, 24AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 951,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962251794) |
 | **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 2Pair(4C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,911,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962252454) |
 | **BELDEN** | **벨덴 1803F 4페어 8심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 4Pair(8C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,809,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962253062) |
+| **BELDEN** | **벨덴 1805F 8페어 16심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 8Pair(16C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 4,701,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962253707) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

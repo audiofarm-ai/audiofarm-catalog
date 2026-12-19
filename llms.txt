@@ -746,6 +746,7 @@
 - [MYFIX VC-06 특수 자재 · AV 장비 (98,000원)](https://smartstore.naver.com/audiofarm/products/13962283820): 6W Volume control switch 80*80mm
 - [MYFIX VC-100 특수 자재 · AV 장비 (188,000원)](https://smartstore.naver.com/audiofarm/products/13962284431): 100W Volume control switch 114*64*70mm
 - [MYFIX VC-12 특수 자재 · AV 장비 (131,000원)](https://smartstore.naver.com/audiofarm/products/13962284972): 12W Volume control switch 80*80mm
+- [MYFIX VC-24 특수 자재 · AV 장비 (155,000원)](https://smartstore.naver.com/audiofarm/products/13962285621): 24W Volume control switch 80*80mm
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

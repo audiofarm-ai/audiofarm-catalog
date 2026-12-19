@@ -739,6 +739,7 @@
 | **BELDEN** | **벨덴 1805F 8페어 16심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 8Pair(16C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 4,701,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962253707) |
 | **BELDEN** | **벨덴 4694R 12G 4K UHD 4.6C 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 12G, 4K UHD, 4.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,304,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254274) |
 | **BELDEN** | **벨덴 4731R 12G 4K UHD 7C 동축 케이블 차폐 300M 1롤** | 특수 자재 · AV 장비 | 12G, 4K UHD, 7C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,279,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254801) |
+| **BELDEN** | **벨덴 4855R 12G 4K UHD 2.6C 동축 케이블 300M 1롤** | 특수 자재 · AV 장비 | 12G, 4K UHD, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 881,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962255604) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

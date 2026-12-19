@@ -728,6 +728,7 @@
 | **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 특수 자재 · AV 장비 | 12CH, 24AWG, 접지선 내장, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,952,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962247061) |
 | **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 특수 자재 · AV 장비 | 12CH, 24AWG, 접지선 내장, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,804,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962247517) |
 | **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 특수 자재 · AV 장비 | 16CH, 24AWG, 접지선 내장, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,564,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962248075) |
+| **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 특수 자재 · AV 장비 | 16CH, 24AWG, 접지선 내장, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 4,381,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962248629) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

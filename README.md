@@ -743,6 +743,7 @@
 | **BELDEN** | **벨덴 50977 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 492,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962256274) |
 | **BELDEN** | **벨덴 50978 4심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 823,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962257033) |
 | **BELDEN** | **벨덴 50979 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 740,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962257845) |
+| **BELDEN** | **벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤** | 특수 자재 · AV 장비 | 4C(4심), 127가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,520,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962258350) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

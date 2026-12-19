@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-19** · 총 **695종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-19** · 총 **696종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -700,6 +700,7 @@
 | **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962245726) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,952,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962247061) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 1513C 12채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 3,804,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962247517) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,564,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962248075) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

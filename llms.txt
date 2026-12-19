@@ -737,6 +737,7 @@
 - [MACKIE 맥키 ShowBox & Thump GO Battery (GB-100) 특수 자재 · AV 장비 (142,000원)](https://smartstore.naver.com/audiofarm/products/13962260670): 최대 12 시간 사용 시간 · ShowBox 및 Thump GO · Identical 배터리 포함 · ProFX10 GO
 - [MACKIE 맥키 Thrash GO Spare Battery (GB-200) 교체식 믹서 · 단테 I/O (142,000원)](https://smartstore.naver.com/audiofarm/products/13962261316): 충전식 교체용 배터리 용 Thrash212 GO 배터리-파워드 오디오 믹서 · 최대 10 시간 사용 시간 · Thrash212 GO · 최대 6 시간 사용 시간
 - [MACKIE 맥키 Thump212(12BST,12A,212XT) Rolling Bag 스피커 · PA 시스템 (245,000원)](https://smartstore.naver.com/audiofarm/products/13962261877): 전용 롤링백 — Mackie Thump12v4, Thrash12v2 또는 other compatible 12" 스피커 · 부착된 바퀴로 차량 이동이 훨씬 수월 · 견고한 원단 스피커 손상 방지
+- [MYFIX 마이픽스 5Y-1.5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 특수 자재 · AV 장비 (13,190원)](https://smartstore.naver.com/audiofarm/products/13962262553): 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 1.5m / 길이 1.5m / 3.5 stereo-2x6.35mono Cable: / 4X8MM
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

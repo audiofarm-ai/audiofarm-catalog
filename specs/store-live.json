@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-19",
-    "count":  712,
+    "count":  713,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13301,6 +13301,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13962258350",
                          "summary":  "4C(4심), 127가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2",
+                         "tags":  [
+                                      "오디오팜",
+                                      "조선제일상점",
+                                      "음향장비",
+                                      "프로음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "BELDEN",
+                         "model":  "벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  322200,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13962259000",
+                         "summary":  "50Ω, RG-58A/U, 20AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2",
                          "tags":  [
                                       "오디오팜",
                                       "조선제일상점",

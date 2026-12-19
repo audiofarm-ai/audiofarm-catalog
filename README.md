@@ -754,6 +754,7 @@
 | **MYFIX** | **FA310W** | 스피커 · PA 시스템 | 10" 3way 패시브 풀레인지 스피커 / LF: 2EA x 10", MF: 2EA x 3", HF: 2EA x3", 8Ω RMS 450W SPL 129dB, 90° x | 1,508,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962275161) |
 | **MYFIX** | **마이픽스 HC715B/HC715W (Black & White) HC 시리즈** | 스피커 · PA 시스템 | HC 시리즈 전용 15" 서브우퍼 스피커 / 15", 8Ω RMS700W, SPL130dB | 2,630,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962276986) |
 | **MYFIX** | **LS-15SW** | 스피커 · PA 시스템 | 15" 싱글 패시브 라인어레이 서브우퍼 / Sub 15", 8 / RMS 600W, SPL 132dB / 59.8 x 44.8 x 56cm, 39kg | 3,367,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962278092) |
+| **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 특수 자재 · AV 장비 | 6.5" 더블 패시브 라인어레이 스피커 / MF: 2EA x 6.5" HF: 1EA x 1.75" / 16Ω RMS 300W, SPL 130dB, 120° x 15° / | 2,025,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962279016) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

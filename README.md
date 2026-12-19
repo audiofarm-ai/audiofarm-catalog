@@ -731,6 +731,7 @@
 | **BELDEN** | **벨덴 1514C 16채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 특수 자재 · AV 장비 | 16CH, 24AWG, 접지선 내장, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 4,381,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962248629) |
 | **BELDEN** | **벨덴 1800B 1페어 2심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 1Pair(2C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 311,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962249240) |
 | **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 100M 1롤** | 특수 자재 · AV 장비 | 1CH, 편조쉴드, 110Ω, 24AWG, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 218,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962249821) |
+| **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 150M 1롤** | 특수 자재 · AV 장비 | 1CH, 편조쉴드, 110Ω, 24AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 333,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962250547) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

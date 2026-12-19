@@ -760,6 +760,7 @@
 | **MYFIX** | **VC-100** | 특수 자재 · AV 장비 | 100W Volume control switch 114*64*70mm | 188,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284431) |
 | **MYFIX** | **VC-12** | 특수 자재 · AV 장비 | 12W Volume control switch 80*80mm | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284972) |
 | **MYFIX** | **VC-24** | 특수 자재 · AV 장비 | 24W Volume control switch 80*80mm | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962285621) |
+| **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 스피커 · PA 시스템 | TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB | 2,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962288071) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

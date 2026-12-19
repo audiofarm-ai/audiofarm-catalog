@@ -734,6 +734,7 @@
 | **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 150M 1롤** | 특수 자재 · AV 장비 | 1CH, 편조쉴드, 110Ω, 24AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 333,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962250547) |
 | **BELDEN** | **벨덴 1800F 1채널 편조쉴드 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 1CH, 편조쉴드, 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 676,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962251198) |
 | **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 150M 1롤** | 특수 자재 · AV 장비 | 2Pair(4C), 110Ω, 24AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 951,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962251794) |
+| **BELDEN** | **벨덴 1802B 2페어 4심 AES/EBU 110옴 300M 1롤** | 특수 자재 · AV 장비 | 2Pair(4C), 110Ω, 24AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,911,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962252454) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

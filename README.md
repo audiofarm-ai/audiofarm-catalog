@@ -779,6 +779,7 @@
 | **FLAMMAN** | **플라만 FCE-20W 실링스피커** | 스피커 · PA 시스템 | 170파이 타공홀 5인치 20w 실링스피커 | 150,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966767900) |
 | **FLAMMAN** | **플라만 FCE-30W/B 실링스피커** | 스피커 · PA 시스템 | 200파이 타공홀 6인치 30w 실링스피커 흰색/검정 | 200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966768402) |
 | **FLAMMAN** | **플라만 FCE-80W 실링스피커** | 스피커 · PA 시스템 | 240파이 타공홀 8인치 80w 실링스피커 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966768968) |
+| **FLAMMAN** | **플라만 MCI-30W 실링스피커** | 스피커 · PA 시스템 | 200파이 타공홀 5인치 30w 실링스피커 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966769759) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

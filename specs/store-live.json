@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  827,
+    "count":  828,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13028,6 +13028,22 @@
                          "tags":  [
                                       "마이크케이스",
                                       "마이크부품"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FL-Dolly 구루마",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  110000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966822202",
+                         "summary":  "구루마 (소)",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FL-Dolly 구루마",
+                                      "오디오팜"
                                   ]
                      }
                  ]

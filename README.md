@@ -784,6 +784,7 @@
 | **FLAMMAN** | **플라만 FCL-10W 2W 방수 컬럼스피커** | 스피커 · PA 시스템 | 2Way 흰색 10W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm | 100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966770943) |
 | **FLAMMAN** | **플라만 FCL-20W 2W 방수 컬럼스피커** | 스피커 · PA 시스템 | 2Way 흰색 20W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm | 110,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966771428) |
 | **FLAMMAN** | **플라만 FCL-30W 2W 방수 컬럼스피커** | 스피커 · PA 시스템 | 2Way 흰색 30W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966772054) |
+| **FLAMMAN** | **플라만 FCL-40W 2W 방수 컬럼스피커** | 스피커 · PA 시스템 | 2Way 흰색 40W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm | 130,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966772724) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

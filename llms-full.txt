@@ -852,6 +852,7 @@
 - [FLAMMAN 플라만 FL-Dolly 구루마 특수 자재 · AV 장비 (110,000원)](https://smartstore.naver.com/audiofarm/products/13966822202): 구루마 (소)
 - [FLAMMAN 플라만 FL2-Dolly 구루마 특수 자재 · AV 장비 (120,000원)](https://smartstore.naver.com/audiofarm/products/13966822756): 구루마 (대)
 - [FLAMMAN 플라만 FMG-001 랙공판넬 특수 자재 · AV 장비 (7,000원)](https://smartstore.naver.com/audiofarm/products/13966823295): 1구 공판넬
+- [FLAMMAN 플라만 FMG-002 랙공판넬 특수 자재 · AV 장비 (9,000원)](https://smartstore.naver.com/audiofarm/products/13966823720): 2구 공판넬
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

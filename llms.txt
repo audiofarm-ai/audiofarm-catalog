@@ -839,6 +839,7 @@
 - [FLAMMAN 플라만 FMX-WING 믹서케이스 특수 자재 · AV 장비 (550,000원)](https://smartstore.naver.com/audiofarm/products/13966814813): X32 WING 전용 믹서케이스
 - [FLAMMAN 플라만 FMX-WINGCP 믹서케이스 특수 자재 · AV 장비 (500,000원)](https://smartstore.naver.com/audiofarm/products/13966815719): X32 WING COMPACT 전용 믹서케이스
 - [FLAMMAN 플라만 FMX-M32 믹서케이스 특수 자재 · AV 장비 (550,000원)](https://smartstore.naver.com/audiofarm/products/13966816433): M32 전용 믹서케이스
+- [FLAMMAN 플라만 FMX-M32R 믹서케이스 특수 자재 · AV 장비 (500,000원)](https://smartstore.naver.com/audiofarm/products/13966817049): M32R 전용 믹서케이스
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

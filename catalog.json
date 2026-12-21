@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  771,
+    "count":  772,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12153,6 +12153,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FMF-9U 9U 콤바인케이스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMF-12U 12U 콤바인케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  462000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966784963",
+                         "summary":  "12U 믹서랙케이스 앞뒤뚜껑없음,바퀴있음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FMF-12U 12U 콤바인케이스",
                                       "오디오팜"
                                   ]
                      }

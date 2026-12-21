@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  802,
+    "count":  803,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12641,6 +12641,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FEC-6U 6U 이펙터케이스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FEC-8U 8U 이펙터케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  350000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966805222",
+                         "summary":  "8U 이펙터 케이스 앞뒤뚜껑있음,바퀴없음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FEC-8U 8U 이펙터케이스",
                                       "오디오팜"
                                   ]
                      }

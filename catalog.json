@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  736,
+    "count":  737,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11612,6 +11612,21 @@
                                       "FLAMMAN",
                                       "플라만 FDI-TWO 다이렉트박스",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FPW-48V 팬텀전원공급기",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  79000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966763088",
+                         "summary":  "2채널 팬텀전원공급기",
+                         "tags":  [
+                                      "팬텀전원",
+                                      "마이크전원"
                                   ]
                      }
                  ]

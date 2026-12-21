@@ -61,7 +61,6 @@
 | **EFUN** | **EL-C605U** | 레이저 빔프로젝터 | 6000안시 · WUXGA(1920x1200) · 3LCD 램프 · 렌즈시프트 · HDMI 2개 | 1,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957816952) |
 | **EFUN** | **EL-VL526U** | 레이저 빔프로젝터 | 5200안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개 | 2,483,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957817312) |
 | **EFUN** | **EL-VL566U** | 레이저 빔프로젝터 | 5600안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개 | 3,090,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957817724) |
-| **EFUN** | **EL-VL736UD** | 레이저 빔프로젝터 | 7200안시 · WUXGA(1920x1200) · 3LCD 레이저 · 렌즈시프트 · HDMI 2개 | 3,890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957818223) |
 | **Electro-Voice** | **EVOLVE30M** | 스피커 · PA 시스템 | 1500W · 최대 125dB · 10인치 서브우퍼 · 8채널 디지털 믹서 · 블루투스 TWS | 3,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957950676) |
 | **Electro-Voice** | **EVOLVE50** | 스피커 · PA 시스템 | 1500W · 최대 129dB · 12인치 서브우퍼 · 블루투스 TWS · QuickSmart 앱 제어 | 4,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957951495) |
 | **JTS** | **SIEM-111** | 프로 음향 마이크 | UHF PLL · 961채널 · 스테레오/모노 전환 · AA 12시간 이상 | 1,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957986586) |

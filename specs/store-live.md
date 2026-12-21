@@ -616,7 +616,7 @@
 | **MACKIE** | **Thump115S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961304242) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **MACKIE Thump118S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961303590) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ThumpSub GO 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961273876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 SR18S 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961274545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 SR18S 파워드 서브우퍼** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,480,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961274545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MX2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275102) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MX3500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,670,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275602) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Big Knob Passive 패시브 스튜디오 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 방송음향기기 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

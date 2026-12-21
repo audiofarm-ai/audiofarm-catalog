@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  784,
+    "count":  785,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12353,6 +12353,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FAF-6U 6U 인스톨케이스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FAF-9U 9U 인스톨케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  280000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966793483",
+                         "summary":  "9U 인스톨용랙케이스 앞뒤뚜껑없음,바퀴있음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FAF-9U 9U 인스톨케이스",
                                       "오디오팜"
                                   ]
                      }

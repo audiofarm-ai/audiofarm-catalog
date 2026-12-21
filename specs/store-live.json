@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  812,
+    "count":  813,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12801,6 +12801,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FJC-002 잡자재케이스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FJC-004 잡자재케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  473000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966811463",
+                         "summary":  "잡자재케이스 (소) 바퀴있음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FJC-004 잡자재케이스",
                                       "오디오팜"
                                   ]
                      }

@@ -563,7 +563,7 @@
 - [BELDEN 벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤 특수 자재 · AV 장비 (1,019,600원)](https://smartstore.naver.com/audiofarm/products/13961221372): RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [MACKIE Mix5 믹서 · 단테 I/O (110,000원)](https://smartstore.naver.com/audiofarm/products/13961222034): 1 Mic/Line Input 및 2 스테레오 Line Inputs · 2-Band EQ · 5-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 1 마이크/line 입력
 - [MACKIE Mix8 믹서 · 단테 I/O (170,000원)](https://smartstore.naver.com/audiofarm/products/13961222949): 3-Band EQ · 8-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 2 마이크/line 입력 · 스튜디오-level audio 품질 · 2 스테레오 1/4" line 입력
-- [MACKIE Mix12FX 믹서 · 단테 I/O (250,000원)](https://smartstore.naver.com/audiofarm/products/13961223608): 4 Mic/Line Inputs w/ Low-Cut Filters · 4 스테레오 Line 채널s · 3-Band EQ · 12 Integrated Selectable 이펙트
+- [MACKIE Mix12FX 믹서 · 단테 I/O (280,000원)](https://smartstore.naver.com/audiofarm/products/13961223608): 4 Mic/Line Inputs w/ Low-Cut Filters · 4 스테레오 Line 채널s · 3-Band EQ · 12 Integrated Selectable 이펙트
 - [MACKIE MDB-1P 특수 자재 · AV 장비 (149,000원)](https://smartstore.naver.com/audiofarm/products/13961224410): 패시브 Direct Box · High-임피던스 1/4" 입력 · Thru 출력 · -15dB pad 보장 디스토션-free 성능 connecting high-level sources
 - [MACKIE MDB-2P 특수 자재 · AV 장비 (182,000원)](https://smartstore.naver.com/audiofarm/products/13961225330): High-임피던스 1/4" 입력 · Thru 출력 · -15dB pads 보장 디스토션-free 성능 connecting high-출력 sources
 - [MACKIE MDB-1A 특수 자재 · AV 장비 (182,000원)](https://smartstore.naver.com/audiofarm/products/13961225901): High-임피던스 1/4" 입력 · Thru 출력 · -20dB pad 보장 디스토션-free 성능 connecting high-level sources · 파워드 via 48v 팬텀 파워

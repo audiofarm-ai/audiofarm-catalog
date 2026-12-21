@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **739종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **740종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -744,6 +744,7 @@
 | **FLAMMAN** | **플라만 FPW-48V 팬텀전원공급기** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966763088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 MCF-1.5M XLR 마이크케이블 1.5M** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 15,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966763638) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 MCF-5.0M XLR 마이크케이블 5M** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 20,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966764149) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **FLAMMAN** | **플라만 MCF-10.0M XLR 마이크케이블 10M** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 25,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966765037) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

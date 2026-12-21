@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **801종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **802종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -806,6 +806,7 @@
 | **FLAMMAN** | **플라만 FMFC-16U 16U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 630,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966803027) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FEC-2U 2U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966803552) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FEC-4U 4U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966804054) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **FLAMMAN** | **플라만 FEC-6U 6U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966804721) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

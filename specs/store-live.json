@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  832,
+    "count":  833,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13104,6 +13104,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966830834",
                          "summary":  "1구 선반",
+                         "tags":  [
+                                      "랙선반",
+                                      "음향랙"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FS-002 랙선반",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  39000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966831754",
+                         "summary":  "2구 선반",
                          "tags":  [
                                       "랙선반",
                                       "음향랙"

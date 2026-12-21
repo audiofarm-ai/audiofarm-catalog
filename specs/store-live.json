@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  748,
+    "count":  749,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11795,6 +11795,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966769759",
                          "summary":  "200파이 타공홀 5인치 30w 실링스피커",
+                         "tags":  [
+                                      "스피커시스템",
+                                      "스피커음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 MCS-30W 실링스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  250000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966770418",
+                         "summary":  "230파이 타공홀 6인치 30w 실링스피커",
                          "tags":  [
                                       "스피커시스템",
                                       "스피커음향"

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  723,
+    "count":  724,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11409,6 +11409,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966748014",
                          "summary":  "국산 2채널 채널당 200W 멀티앰프 USB,블루투스,팬텀 24V",
+                         "tags":  [
+                                      "음향증폭",
+                                      "오디오앰프"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FLA-800U 4채널 멀티앰프",
+                         "category":  "믹서 · 단테 I/O",
+                         "origin":  null,
+                         "priceKRW":  1180000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966748897",
+                         "summary":  "국산 4채널 채널당 200W 멀티앰프 USB,블루투스,팬텀 24V",
                          "tags":  [
                                       "음향증폭",
                                       "오디오앰프"

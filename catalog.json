@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  835,
+    "count":  836,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13154,6 +13154,24 @@
                                       "FLAMMAN",
                                       "플라만 FSL-003 슬라이딩선반",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "EFUN",
+                         "model":  "이펀 EL-YPS626U 6200lm 단초점 레이저 프로젝터 설치비 포함",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  6000000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966915774",
+                         "summary":  "6,200lm · 단초점 · 레이저 광원 · 고광량 프로젝터 · 설치비 포함",
+                         "tags":  [
+                                      "방문설치",
+                                      "무료설치",
+                                      "단초점프로젝터",
+                                      "영상투사기",
+                                      "레이저프로젝터"
                                   ]
                      }
                  ]

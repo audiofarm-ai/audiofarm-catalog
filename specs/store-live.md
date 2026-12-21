@@ -665,7 +665,7 @@
 | **MACKIE** | **DRM-215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM-315** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 205,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX10v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961311435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX12v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 117,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX12v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 118,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX6v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 96,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961313636) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ShowBox Footswitch ShowBox 전용 2버튼 풋스위치** | 디지털/가전 > 음향가전 > 방송음향기기 | 99,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961314373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SRM210V-Class/SRT210 Rolling Bag 롤링백** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315942) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

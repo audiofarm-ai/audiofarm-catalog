@@ -836,6 +836,7 @@
 | **FLAMMAN** | **플라만 FEC-6U 6U 이펙터케이스** | 특수 자재 · AV 장비 | 6U 이펙터 케이스 앞뒤뚜껑있음,바퀴없음 | 320,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966804721) |
 | **FLAMMAN** | **플라만 FEC-8U 8U 이펙터케이스** | 특수 자재 · AV 장비 | 8U 이펙터 케이스 앞뒤뚜껑있음,바퀴없음 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966805222) |
 | **FLAMMAN** | **플라만 FEC-10U 10U 이펙터케이스** | 특수 자재 · AV 장비 | 10U 이펙터 케이스 앞뒤뚜껑있음,바퀴없음 | 370,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966805892) |
+| **FLAMMAN** | **플라만 FLC-2U 2U 슬라이딩도어케이스** | 특수 자재 · AV 장비 | 2U 슬라이딩 도어랙 앞뒤뚜껑 있음,바퀴없음 | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966806448) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

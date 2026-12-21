@@ -582,7 +582,7 @@
 | **MACKIE** | **ONYX12** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961245668) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ONYX16** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,730,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961246419) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ONYX24** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961247221) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 CR3.5 3.5인치 파워드 스튜디오 모니터 스피커 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 141,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961248292) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 CR3.5 3.5인치 파워드 스튜디오 모니터 스피커 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 151,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961248292) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 CR3.5BT 3.5인치 파워드 스튜디오 모니터 스피커 1조 블루투스** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 176,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961249023) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 CR4.5 4.5인치 파워드 스튜디오 모니터 스피커 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 198,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961249728) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 CR4.5BT 4.5인치 파워드 스튜디오 모니터 스피커 1조 블루투스** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 221,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961250456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

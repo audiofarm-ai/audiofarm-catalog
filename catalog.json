@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  822,
+    "count":  823,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12950,6 +12950,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966817644",
                          "summary":  "4U 무선마이크케이스",
+                         "tags":  [
+                                      "마이크케이스",
+                                      "마이크부품"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FWC-6U 6U 무선마이크케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  270000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966818280",
+                         "summary":  "6U 무선마이크케이스",
                          "tags":  [
                                       "마이크케이스",
                                       "마이크부품"

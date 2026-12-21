@@ -555,7 +555,7 @@
 | **MACKIE** | **MDB-1A** | 디지털/가전 > 음향가전 > 방송음향기기 | 182,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961225901) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-USB** | 디지털/가전 > 음향가전 > 방송음향기기 | 386,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961226641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **M48** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 141,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227262) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **MTest-1** | 디지털/가전 > 음향가전 > 방송음향기기 | 71,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **MTest-1** | 디지털/가전 > 음향가전 > 방송음향기기 | 92,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961228571) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 MainStream 라이브 스트리밍 인터페이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 598,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961229167) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DLZ Creator XS 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 975,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

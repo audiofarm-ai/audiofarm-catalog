@@ -764,6 +764,7 @@
 | **FLAMMAN** | **플라만 FGM-550 구즈넥마이크** | 프로 음향 마이크 | 검정 550mm 고급 구즈넥 마이크 팬텀,AAA베터리 겸용 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966753270) |
 | **FLAMMAN** | **플라만 FGM-600B 구즈넥마이크** | 프로 음향 마이크 | 검정 600mm 고급 구즈넥 마이크 팬텀,AAA배터리 겸용 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966754097) |
 | **FLAMMAN** | **플라만 FGM-600G 구즈넥마이크** | 프로 음향 마이크 | 회색 600mm 고급 구즈넥 마이크 팬텀,AAA배터리 겸용 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966754771) |
+| **FLAMMAN** | **플라만 FPD-ONE 다이렉트박스** | 특수 자재 · AV 장비 | 1채널 패시브 다이렉트박스 | 57,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966755362) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

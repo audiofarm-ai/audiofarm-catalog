@@ -550,7 +550,7 @@
 | **MACKIE** | **Mix5** | 디지털/가전 > 음향가전 > 오디오믹서 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Mix8** | 디지털/가전 > 음향가전 > 오디오믹서 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222949) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Mix12FX** | 디지털/가전 > 음향가전 > 오디오믹서 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961223608) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **MDB-1P** | 디지털/가전 > 음향가전 > 방송음향기기 | 139,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961224410) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **MDB-1P** | 디지털/가전 > 음향가전 > 방송음향기기 | 149,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961224410) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-2P** | 디지털/가전 > 음향가전 > 방송음향기기 | 172,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961225330) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-1A** | 디지털/가전 > 음향가전 > 방송음향기기 | 182,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961225901) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MDB-USB** | 디지털/가전 > 음향가전 > 방송음향기기 | 376,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961226641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

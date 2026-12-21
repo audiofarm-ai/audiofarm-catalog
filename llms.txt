@@ -777,6 +777,7 @@
 - [FLAMMAN 플라만 FCL-30B 2W 방수 컬럼스피커 스피커 · PA 시스템 (120,000원)](https://smartstore.naver.com/audiofarm/products/13966774451): 2Way 검정색 30W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm
 - [FLAMMAN 플라만 FCL-40B 2W 방수 컬럼스피커 스피커 · PA 시스템 (130,000원)](https://smartstore.naver.com/audiofarm/products/13966775169): 2Way 검정색 40W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm
 - [FLAMMAN 플라만 FPS-40 Max 40W 패션스피커 1개 스피커 · PA 시스템 (200,000원)](https://smartstore.naver.com/audiofarm/products/13966775638): 4인치 Max 40W 스피커 (1개금액) 8옴전용 70V,100V,8Ohm
+- [FLAMMAN 플라만 FPS-120 Max 120W 패션스피커 1개 스피커 · PA 시스템 (300,000원)](https://smartstore.naver.com/audiofarm/products/13966776211): 6인치 Max 120W 스피커 (1개금액) 8옴전용 70V,100V,8Ohm
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

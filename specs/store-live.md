@@ -643,7 +643,7 @@
 | **MACKIE** | **EM-89D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-91C** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290879) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-91CU** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961291626) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961292545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961292545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-USB** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293243) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-Carbon** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293928) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DB-100** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961294535) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

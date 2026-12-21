@@ -842,6 +842,7 @@
 | **FLAMMAN** | **플라만 FLC-9U 9U 슬라이딩도어케이스** | 특수 자재 · AV 장비 | 9U 슬라이딩 도어랙 앞뒤뚜껑 있음,바퀴있음 | 550,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966808137) |
 | **FLAMMAN** | **플라만 FLC-12U 12U 슬라이딩도어케이스** | 특수 자재 · AV 장비 | 12U 슬라이딩 도어랙 앞뒤뚜껑 있음,바퀴있음 | 630,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966808769) |
 | **FLAMMAN** | **플라만 FLC-16U 16U 슬라이딩도어케이스** | 특수 자재 · AV 장비 | 16U 슬라이딩 도어랙 앞뒤뚜껑 있음,바퀴있음 | 670,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966809374) |
+| **FLAMMAN** | **플라만 FJC-001 잡자재케이스** | 특수 자재 · AV 장비 | 잡자재케이스 (중)바퀴있음 | 583,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966809960) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

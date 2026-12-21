@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  814,
+    "count":  815,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12830,6 +12830,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966812117",
                          "summary":  "접이식 믹서케이스",
+                         "tags":  [
+                                      "믹서보호용품",
+                                      "믹서액세서리"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMX-X32 믹서케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  550000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966812909",
+                         "summary":  "X32 전용 믹서 케이스",
                          "tags":  [
                                       "믹서보호용품",
                                       "믹서액세서리"

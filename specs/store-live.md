@@ -640,7 +640,7 @@
 | **MACKIE** | **MC-450** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 770,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-400** | 디지털/가전 > 음향가전 > 리시버/앰프 | 460,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288755) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-800** | 디지털/가전 > 음향가전 > 리시버/앰프 | 580,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961289600) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **EM-89D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **EM-89D** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-91C** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961290879) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-91CU** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961291626) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 EM-91CU+ 라지 다이아프램 USB 콘덴서 마이크** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961292545) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

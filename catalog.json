@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  734,
+    "count":  735,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11579,6 +11579,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FPD-TWO 다이렉트박스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FDI-ONE 다이렉트박스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  90000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966761797",
+                         "summary":  "1채널 패시브 다이렉트박스",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FDI-ONE 다이렉트박스",
                                       "오디오팜"
                                   ]
                      }

@@ -750,6 +750,7 @@
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 스피커 · PA 시스템 | TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB | 2,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962288071) |
 | **SoundKing** | **사운드킹 ARTOS 1200W 우드 3-WAY 액티브 컬럼어레이 1조** | 스피커 · PA 시스템 | TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB | 3,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962288642) |
 | **SoundKing** | **사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조** | 스피커 · PA 시스템 | TOP 12x1인치+3x8인치 · SUB 15인치 · 700W+400W · 126dB | 5,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962289285) |
+| **FLAMMAN** | **플라만 MLA-200U 2채널 멀티앰프** | 믹서 · 단테 I/O | 국산 2채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V | 780,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966744874) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

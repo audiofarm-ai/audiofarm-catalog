@@ -606,7 +606,7 @@
 | **MACKIE** | **맥키 SRT210 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,296,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961265838) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SRT212 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,513,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961266603) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 SRT215 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,860,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961267259) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **SRM210** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **SRM210** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 148,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM212** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961316665) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961317931) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 C200 패시브 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961269968) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

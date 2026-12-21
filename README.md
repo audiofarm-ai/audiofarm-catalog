@@ -620,7 +620,7 @@
 | **MACKIE** | **맥키 Thump GO 8인치 배터리 파워드 스피커** | 스피커 · PA 시스템 | Ultra-efficient 200W Class-D 앰프 · 8” 커스텀 high-출력 우퍼 용 signature “thump” · 1” 컴프레션 드라이버 용 clean, punchy highs | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961255014) |
 | **MACKIE** | **SRM-Flex** | 스피커 · PA 시스템 | 6-채널 Digital 믹서 · First Impressions NAMM 2020 · 유니버설 전원 공급 (100-240 VAC) | 1,980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961255694) |
 | **MACKIE** | **SRM150** | 스피커 · PA 시스템 | 3-채널 믹서 · 3-band active EQ · 2 고헤드룸 Mackie Mic/line 프리앰프 · 48V 팬텀 파워 | 680,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961256456) |
-| **MACKIE** | **Thrash12v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 12” 우퍼 · Height: 24.2 / 614 mm | 795,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257287) |
+| **MACKIE** | **Thrash12v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 12” 우퍼 · Height: 24.2 / 614 mm | 825,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257287) |
 | **MACKIE** | **Thrash15v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 15” 우퍼 · Height: 27.2 / 691 mm | 946,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257990) |
 | **MACKIE** | **Thrash212** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · 주파수 응답: 52Hz – 20kHz · 최대 SPL: 125 dB · Inputs 1 및 2 특징 XLR/TRS combo 입력 | 1,040,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961260354) |
 | **MACKIE** | **Thrash215** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · x 주파수 응답: 38Hz – 20kHz (-10dB) · 최대 SPL: 126 dB | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961297562) |

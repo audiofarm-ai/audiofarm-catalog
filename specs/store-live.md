@@ -636,7 +636,7 @@
 | **MACKIE** | **DRM18S-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,420,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961285530) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MC-150** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286109) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MACKIE MC-250** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286711) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MACKIE MC-350** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961287385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MACKIE MC-350** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 510,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961287385) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MC-450** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 770,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-400** | 디지털/가전 > 음향가전 > 리시버/앰프 | 470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961288755) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-800** | 디지털/가전 > 음향가전 > 리시버/앰프 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961289600) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

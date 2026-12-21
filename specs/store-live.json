@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  809,
+    "count":  810,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12753,6 +12753,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FLC-12U 12U 슬라이딩도어케이스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FLC-16U 16U 슬라이딩도어케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  670000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966809374",
+                         "summary":  "16U 슬라이딩 도어랙 앞뒤뚜껑 있음,바퀴있음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FLC-16U 16U 슬라이딩도어케이스",
                                       "오디오팜"
                                   ]
                      }

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  818,
+    "count":  819,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12890,6 +12890,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966814813",
                          "summary":  "X32 WING 전용 믹서케이스",
+                         "tags":  [
+                                      "믹서보호용품",
+                                      "믹서액세서리"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMX-WINGCP 믹서케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  500000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966815719",
+                         "summary":  "X32 WING COMPACT 전용 믹서케이스",
                          "tags":  [
                                       "믹서보호용품",
                                       "믹서액세서리"

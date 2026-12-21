@@ -620,7 +620,7 @@
 | **MACKIE** | **MX2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275102) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MX3500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,660,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961275602) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Big Knob Passive 패시브 스튜디오 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 방송음향기기 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Big Knob Studio 모니터 컨트롤러 · 오디오 인터페이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 510,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Big Knob Studio 모니터 컨트롤러 · 오디오 인터페이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961276883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM212 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961277547) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM215 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961278025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DRM315 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961278722) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

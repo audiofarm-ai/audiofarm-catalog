@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  760,
+    "count":  761,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11978,6 +11978,22 @@
                          "tags":  [
                                       "전원시퀀서",
                                       "순차전원"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMC-4U 4U 콤바인케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  385000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966777268",
+                         "summary":  "4U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FMC-4U 4U 콤바인케이스",
+                                      "오디오팜"
                                   ]
                      }
                  ]

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  813,
+    "count":  814,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12818,6 +12818,21 @@
                                       "FLAMMAN",
                                       "플라만 FJC-004 잡자재케이스",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMX-M12U 믹서케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  330000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966812117",
+                         "summary":  "접이식 믹서케이스",
+                         "tags":  [
+                                      "믹서보호용품",
+                                      "믹서액세서리"
                                   ]
                      }
                  ]

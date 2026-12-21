@@ -795,6 +795,7 @@
 | **FLAMMAN** | **플라만 FMC-4U 4U 콤바인케이스** | 특수 자재 · AV 장비 | 4U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음 | 385,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966777268) |
 | **FLAMMAN** | **플라만 FMC-6U 6U 콤바인케이스** | 특수 자재 · AV 장비 | 6U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음 | 429,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966777795) |
 | **FLAMMAN** | **플라만 FMC-9U 9U 콤바인케이스** | 특수 자재 · AV 장비 | 9U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음 | 550,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966778259) |
+| **FLAMMAN** | **플라만 FMC-12U 12U 콤바인케이스** | 특수 자재 · AV 장비 | 12U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음 | 616,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966778812) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

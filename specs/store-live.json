@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  776,
+    "count":  777,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12229,6 +12229,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966787814",
                          "summary":  "4U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음",
+                         "tags":  [
+                                      "랙케이스",
+                                      "음향랙"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FAC-6U 6U 앰프랙케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  350000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966788728",
+                         "summary":  "6U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음",
                          "tags":  [
                                       "랙케이스",
                                       "음향랙"

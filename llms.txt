@@ -758,6 +758,7 @@
 - [FLAMMAN 플라만 FPW-48V 팬텀전원공급기 특수 자재 · AV 장비 (79,000원)](https://smartstore.naver.com/audiofarm/products/13966763088): 2채널 팬텀전원공급기
 - [FLAMMAN 플라만 MCF-1.5M XLR 마이크케이블 1.5M 특수 자재 · AV 장비 (15,000원)](https://smartstore.naver.com/audiofarm/products/13966763638): XLR-XLR OFC HIGH QUALITY 1.5M 케이블
 - [FLAMMAN 플라만 MCF-5.0M XLR 마이크케이블 5M 특수 자재 · AV 장비 (20,000원)](https://smartstore.naver.com/audiofarm/products/13966764149): XLR-XLR OFC HIGH QUALITY 5M 케이블
+- [FLAMMAN 플라만 MCF-10.0M XLR 마이크케이블 10M 특수 자재 · AV 장비 (25,000원)](https://smartstore.naver.com/audiofarm/products/13966765037): XLR-XLR OFC HIGH QUALITY 10M 케이블
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

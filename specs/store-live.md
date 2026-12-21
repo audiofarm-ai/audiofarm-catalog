@@ -561,7 +561,7 @@
 | **MACKIE** | **맥키 DLZ Creator XS 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 975,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DLZ Creator 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,850,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230817) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 MobileMix 8채널 USB 전원 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 450,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961231490) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **ProFX10** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 114,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961310531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **ProFX10** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 115,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961310531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX6v3+ 6채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233035) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX10v3+ 10채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 670,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233639) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX12v3+ 12채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

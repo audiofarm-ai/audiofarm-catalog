@@ -857,6 +857,7 @@
 | **FLAMMAN** | **플라만 FWC-6U 6U 무선마이크케이스** | 특수 자재 · AV 장비 | 6U 무선마이크케이스 | 270,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966818280) |
 | **FLAMMAN** | **플라만 FMX-ONE 마이크케이스** | 특수 자재 · AV 장비 | 1구 마이스케이스 | 35,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966819013) |
 | **FLAMMAN** | **플라만 FMX-12 마이크케이스** | 특수 자재 · AV 장비 | 12구 마이크케이스 (케이블 저장공간있음) | 220,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966819772) |
+| **FLAMMAN** | **플라만 FMX-16 마이크케이스** | 특수 자재 · AV 장비 | 16구 마이크케이스 (케이블 저장공간있음) | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966820480) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  737,
+    "count":  738,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11627,6 +11627,23 @@
                          "tags":  [
                                       "팬텀전원",
                                       "마이크전원"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 MCF-1.5M XLR 마이크케이블 1.5M",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  15000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966763638",
+                         "summary":  "XLR-XLR OFC HIGH QUALITY 1.5M 케이블",
+                         "tags":  [
+                                      "XLR케이블",
+                                      "마이크케이블",
+                                      "마이크선",
+                                      "음향케이블"
                                   ]
                      }
                  ]

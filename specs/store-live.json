@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  741,
+    "count":  742,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11689,6 +11689,21 @@
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966765651",
+                         "summary":  "T자마이크 스탠드",
+                         "tags":  [
+                                      "마이크거치대",
+                                      "마이크부품"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FBS-200B 마이크스탠드",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  82000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966766197",
                          "summary":  "T자마이크 스탠드",
                          "tags":  [
                                       "마이크거치대",

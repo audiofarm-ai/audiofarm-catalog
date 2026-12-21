@@ -593,7 +593,7 @@
 | **MACKIE** | **맥키 Thump GO 8인치 배터리 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961255014) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM-Flex** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 1,980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961255694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM150** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 680,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961256456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **Thrash12v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 795,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257287) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **Thrash12v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 825,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257287) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash15v2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 946,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961257990) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash212** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961260354) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thrash215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961297562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

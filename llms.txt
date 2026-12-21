@@ -846,6 +846,7 @@
 - [FLAMMAN 플라만 FMX-12 마이크케이스 특수 자재 · AV 장비 (220,000원)](https://smartstore.naver.com/audiofarm/products/13966819772): 12구 마이크케이스 (케이블 저장공간있음)
 - [FLAMMAN 플라만 FMX-16 마이크케이스 특수 자재 · AV 장비 (240,000원)](https://smartstore.naver.com/audiofarm/products/13966820480): 16구 마이크케이스 (케이블 저장공간있음)
 - [FLAMMAN 플라만 FMX-24 마이크케이스 특수 자재 · AV 장비 (260,000원)](https://smartstore.naver.com/audiofarm/products/13966821306): 24구 마이크케이스 (케이블 저장공간있음)
+- [FLAMMAN 플라만 FL-Dolly 구루마 특수 자재 · AV 장비 (110,000원)](https://smartstore.naver.com/audiofarm/products/13966822202): 구루마 (소)
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

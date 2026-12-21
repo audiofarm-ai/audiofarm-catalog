@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  821,
+    "count":  822,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12938,6 +12938,21 @@
                          "tags":  [
                                       "믹서보호용품",
                                       "믹서액세서리"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FWC-4U 4U 무선마이크케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  250000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966817644",
+                         "summary":  "4U 무선마이크케이스",
+                         "tags":  [
+                                      "마이크케이스",
+                                      "마이크부품"
                                   ]
                      }
                  ]

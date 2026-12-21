@@ -854,6 +854,7 @@
 | **FLAMMAN** | **플라만 FMX-M32 믹서케이스** | 특수 자재 · AV 장비 | M32 전용 믹서케이스 | 550,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966816433) |
 | **FLAMMAN** | **플라만 FMX-M32R 믹서케이스** | 특수 자재 · AV 장비 | M32R 전용 믹서케이스 | 500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966817049) |
 | **FLAMMAN** | **플라만 FWC-4U 4U 무선마이크케이스** | 특수 자재 · AV 장비 | 4U 무선마이크케이스 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966817644) |
+| **FLAMMAN** | **플라만 FWC-6U 6U 무선마이크케이스** | 특수 자재 · AV 장비 | 6U 무선마이크케이스 | 270,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966818280) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

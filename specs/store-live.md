@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **829종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **830종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -834,6 +834,7 @@
 | **FLAMMAN** | **플라만 FMX-24 마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966821306) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FL-Dolly 구루마** | 디지털/가전 > 음향가전 > 방송음향기기 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966822202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FL2-Dolly 구루마** | 디지털/가전 > 음향가전 > 방송음향기기 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966822756) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **FLAMMAN** | **플라만 FMG-001 랙공판넬** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966823295) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

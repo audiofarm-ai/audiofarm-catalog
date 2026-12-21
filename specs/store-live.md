@@ -662,7 +662,7 @@
 | **MACKIE** | **맥키 Compact mixer Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961307209) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM-12A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 163,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961307933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM-18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 205,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961308456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM-215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM-215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM-315** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961309797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX10v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 97,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961311435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX12v3(+) Carry Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 117,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961312202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

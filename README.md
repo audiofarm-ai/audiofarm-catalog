@@ -772,6 +772,7 @@
 | **FLAMMAN** | **플라만 MCF-1.5M XLR 마이크케이블 1.5M** | 특수 자재 · AV 장비 | XLR-XLR OFC HIGH QUALITY 1.5M 케이블 | 15,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966763638) |
 | **FLAMMAN** | **플라만 MCF-5.0M XLR 마이크케이블 5M** | 특수 자재 · AV 장비 | XLR-XLR OFC HIGH QUALITY 5M 케이블 | 20,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966764149) |
 | **FLAMMAN** | **플라만 MCF-10.0M XLR 마이크케이블 10M** | 특수 자재 · AV 장비 | XLR-XLR OFC HIGH QUALITY 10M 케이블 | 25,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966765037) |
+| **FLAMMAN** | **플라만 FBS-100B 마이크스탠드** | 특수 자재 · AV 장비 | T자마이크 스탠드 | 80,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966765651) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

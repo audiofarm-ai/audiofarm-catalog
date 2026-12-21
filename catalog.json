@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  743,
+    "count":  744,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11720,6 +11720,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966766664",
                          "summary":  "보급형 모니터 스피커스탠드",
+                         "tags":  [
+                                      "스피커설치",
+                                      "스피커고정"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FPS-005B 스피커스탠드",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  50000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966767243",
+                         "summary":  "중급 스피커스탠드 중간 지지대 메탈제질 상단봉 조임고급",
                          "tags":  [
                                       "스피커설치",
                                       "스피커고정"

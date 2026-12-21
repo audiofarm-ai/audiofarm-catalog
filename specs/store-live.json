@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  739,
+    "count":  740,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11656,6 +11656,23 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966764149",
                          "summary":  "XLR-XLR OFC HIGH QUALITY 5M 케이블",
+                         "tags":  [
+                                      "XLR케이블",
+                                      "마이크케이블",
+                                      "마이크선",
+                                      "음향케이블"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 MCF-10.0M XLR 마이크케이블 10M",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  25000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966765037",
+                         "summary":  "XLR-XLR OFC HIGH QUALITY 10M 케이블",
                          "tags":  [
                                       "XLR케이블",
                                       "마이크케이블",

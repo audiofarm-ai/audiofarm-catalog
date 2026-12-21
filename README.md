@@ -657,7 +657,7 @@
 | **MACKIE** | **FKDRM18S** | 스피커 · PA 시스템 | Flyware kit 용 mounting Mackie DRM18S 서브우퍼 · Combine | 590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961281175) |
 | **MACKIE** | **CK100** | 스피커 · PA 시스템 | Mackie 서브우퍼 Caster Kit (용 DRM18S Active & 패시브) · Caster wheel kit 용 Mackie DRM18S 서브우퍼 · Works | 260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961281795) |
 | **MACKIE** | **DRM212-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity · 12” High-excursion 우퍼 제공 minimal 디스토션 | 1,900,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961282572) |
-| **MACKIE** | **DRM215-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity · 15” High-excursion 우퍼 제공 minimal 디스토션 | 2,070,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961283276) |
+| **MACKIE** | **DRM215-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity · 15” High-excursion 우퍼 제공 minimal 디스토션 | 2,080,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961283276) |
 | **MACKIE** | **DRM315-P** | 스피커 · PA 시스템 | 1.4” 티타늄 다이아프램 컴프레션 드라이버 제공 maximum tran예비ncy 및 clarity | 3,350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961284025) |
 | **MACKIE** | **DRM12A-P** | 스피커 · PA 시스템 | Triple 1” 티타늄 다이아프램 컴프레션 드라이버 array 제공 incredibly clarity 및 efficiency | 4,370,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961284682) |
 | **MACKIE** | **DRM18S-P** | 스피커 · PA 시스템 | DRM18S is acoustically 디자인ed | 2,420,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961285530) |

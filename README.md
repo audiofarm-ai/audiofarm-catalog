@@ -623,7 +623,7 @@
 | **MACKIE** | **Thrash12v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 12” 우퍼 · Height: 24.2 / 614 mm | 825,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257287) |
 | **MACKIE** | **Thrash15v2** | 스피커 · PA 시스템 | 1300W 앰프 · 1” 트위터 · 15” 우퍼 · Height: 27.2 / 691 mm | 946,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961257990) |
 | **MACKIE** | **Thrash212** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · 주파수 응답: 52Hz – 20kHz · 최대 SPL: 125 dB · Inputs 1 및 2 특징 XLR/TRS combo 입력 | 1,050,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961260354) |
-| **MACKIE** | **Thrash215** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · x 주파수 응답: 38Hz – 20kHz (-10dB) · 최대 SPL: 126 dB | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961297562) |
+| **MACKIE** | **Thrash215** | 스피커 · PA 시스템 | 1300W ultra-efficient Class-D 앰프 · x 주파수 응답: 38Hz – 20kHz (-10dB) · 최대 SPL: 126 dB | 165,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961297562) |
 | **MACKIE** | **Thump12v4** | 스피커 · PA 시스템 | 1400W clean class-D 앰프 출력 · 1” Lavoce Italiana 커스텀 컴프레션 드라이버 · 12” high-성능 low frequency 우퍼 · Loudest volume | 1,025,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961261299) |
 | **MACKIE** | **Thump15v4** | 스피커 · PA 시스템 | 1400W clean class-D 앰프 출력 · 1” Lavoce Italiana 커스텀 컴프레션 드라이버 · 15” high-성능 low frequency 우퍼 · Loudest volume | 1,255,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961262119) |
 | **MACKIE** | **Thump212** | 스피커 · PA 시스템 | 12인치 고성능 우퍼 · 1인치 컴프레션 드라이버 · 앰프 출력 1400W 피크 Class-D (LF 1200W / HF 200W) | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961298952) |

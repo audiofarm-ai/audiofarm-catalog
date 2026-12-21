@@ -779,6 +779,7 @@
 - [FLAMMAN 플라만 FPS-40 Max 40W 패션스피커 1개 스피커 · PA 시스템 (200,000원)](https://smartstore.naver.com/audiofarm/products/13966775638): 4인치 Max 40W 스피커 (1개금액) 8옴전용 70V,100V,8Ohm
 - [FLAMMAN 플라만 FPS-120 Max 120W 패션스피커 1개 스피커 · PA 시스템 (300,000원)](https://smartstore.naver.com/audiofarm/products/13966776211): 6인치 Max 120W 스피커 (1개금액) 8옴전용 70V,100V,8Ohm
 - [FLAMMAN 플라만 SL-610 순차전원공급기 특수 자재 · AV 장비 (380,000원)](https://smartstore.naver.com/audiofarm/products/13966776756): 6채널 순차전원공급기 총 10개 제품 연결가능
+- [FLAMMAN 플라만 FMC-4U 4U 콤바인케이스 특수 자재 · AV 장비 (385,000원)](https://smartstore.naver.com/audiofarm/products/13966777268): 4U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

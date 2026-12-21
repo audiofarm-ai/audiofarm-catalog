@@ -769,6 +769,7 @@
 | **FLAMMAN** | **플라만 FDI-ONE 다이렉트박스** | 특수 자재 · AV 장비 | 1채널 패시브 다이렉트박스 | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966761797) |
 | **FLAMMAN** | **플라만 FDI-TWO 다이렉트박스** | 특수 자재 · AV 장비 | 2채널 패시브 다이렉트박스 | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966762542) |
 | **FLAMMAN** | **플라만 FPW-48V 팬텀전원공급기** | 특수 자재 · AV 장비 | 2채널 팬텀전원공급기 | 79,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966763088) |
+| **FLAMMAN** | **플라만 MCF-1.5M XLR 마이크케이블 1.5M** | 특수 자재 · AV 장비 | XLR-XLR OFC HIGH QUALITY 1.5M 케이블 | 15,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966763638) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

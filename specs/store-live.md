@@ -564,7 +564,7 @@
 | **MACKIE** | **ProFX10** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 115,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961310531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX6v3+ 6채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233035) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ProFX10v3+ 10채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 680,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961233639) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 ProFX12v3+ 12채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 ProFX12v3+ 12채널 아날로그 USB 믹서 블루투스** | 디지털/가전 > 음향가전 > 오디오믹서 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX6v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 430,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961234848) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX10v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 620,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961235493) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX12v3** | 디지털/가전 > 음향가전 > 오디오믹서 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961236132) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

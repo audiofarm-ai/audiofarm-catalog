@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **763종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **764종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -768,6 +768,7 @@
 | **FLAMMAN** | **플라만 FMC-4U 4U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 385,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966777268) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FMC-6U 6U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 429,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966777795) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FMC-9U 9U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966778259) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **FLAMMAN** | **플라만 FMC-12U 12U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 616,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966778812) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

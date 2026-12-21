@@ -847,6 +847,7 @@
 | **FLAMMAN** | **플라만 FJC-004 잡자재케이스** | 특수 자재 · AV 장비 | 잡자재케이스 (소) 바퀴있음 | 473,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966811463) |
 | **FLAMMAN** | **플라만 FMX-M12U 믹서케이스** | 특수 자재 · AV 장비 | 접이식 믹서케이스 | 330,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966812117) |
 | **FLAMMAN** | **플라만 FMX-X32 믹서케이스** | 특수 자재 · AV 장비 | X32 전용 믹서 케이스 | 550,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966812909) |
+| **FLAMMAN** | **플라만 FMX-X32CP 믹서케이스** | 특수 자재 · AV 장비 | X32 COMPACT 전용 믹서케이스 | 500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966813576) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

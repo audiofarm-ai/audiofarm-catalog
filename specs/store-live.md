@@ -647,7 +647,7 @@
 | **MACKIE** | **EM-USB** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293243) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **EM-Carbon** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 370,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961293928) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DB-100** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961294535) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **PF-100** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 74,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961295451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **PF-100** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 75,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961295451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ShowBox Gigbag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 165,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961296082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Thrash212/GO Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961296885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Thump GO Bag 전용 가방** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961298244) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

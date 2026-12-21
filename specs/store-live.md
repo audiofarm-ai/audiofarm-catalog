@@ -574,7 +574,7 @@
 | **MACKIE** | **맥키 802VLZ4 802채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 480,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 1202VLZ4 1202채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 730,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961239828) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 1402VLZ4 1402채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,040,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961240615) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 1642VLZ4 1642채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961241453) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 1642VLZ4 1642채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,770,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961241453) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 1604VLZ4 1604채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,755,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961242258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 2404VLZ4 2404채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961243168) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 3204VLZ4 3204채널 아날로그 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961244219) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

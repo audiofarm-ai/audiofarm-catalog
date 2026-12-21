@@ -587,7 +587,7 @@
 | **MACKIE** | **맥키 CR4.5 4.5인치 파워드 스튜디오 모니터 스피커 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 208,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961249728) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 CR4.5BT 4.5인치 파워드 스튜디오 모니터 스피커 1조 블루투스** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 242,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961250456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **CR5BT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 319,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961251521) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **CR8BT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 437,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961252598) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **CR8BT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 447,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961252598) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **CR8SBT** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 335,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961253423) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ShowBox 배터리 올인원 라이브 퍼포먼스 PA** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961254293) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Thump GO 8인치 배터리 파워드 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961255014) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

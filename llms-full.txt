@@ -857,6 +857,7 @@
 - [FLAMMAN 플라만 FS-002 랙선반 특수 자재 · AV 장비 (39,000원)](https://smartstore.naver.com/audiofarm/products/13966831754): 2구 선반
 - [FLAMMAN 플라만 FSL-002 슬라이딩선반 특수 자재 · AV 장비 (90,000원)](https://smartstore.naver.com/audiofarm/products/13966832357): 2구 슬라이딩선반
 - [FLAMMAN 플라만 FSL-003 슬라이딩선반 특수 자재 · AV 장비 (95,000원)](https://smartstore.naver.com/audiofarm/products/13966833196): 3구 슬라이딩선반
+- [EFUN 이펀 EL-YPS626U 6200lm 단초점 레이저 프로젝터 설치비 포함 특수 자재 · AV 장비 (6,000,000원)](https://smartstore.naver.com/audiofarm/products/13966915774): 6,200lm · 단초점 · 레이저 광원 · 고광량 프로젝터 · 설치비 포함
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

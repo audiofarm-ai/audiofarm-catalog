@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  796,
+    "count":  797,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12545,6 +12545,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FMFC-6U 6U 아크릴도어케이스",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMFC-9U 9U 아크릴도어케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  520000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966801618",
+                         "summary":  "9U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FMFC-9U 9U 아크릴도어케이스",
                                       "오디오팜"
                                   ]
                      }

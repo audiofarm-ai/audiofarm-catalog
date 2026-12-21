@@ -609,7 +609,7 @@
 | **MACKIE** | **SRM210** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961315316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM212** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 153,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961316665) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **SRM215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961317931) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 C200 패시브 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 746,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961269968) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 C200 패시브 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961269968) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 C300Z 패시브 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961270583) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump15Sv4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,882,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961271294) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Thump18Sv4** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,113,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961271959) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

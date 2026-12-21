@@ -655,7 +655,7 @@
 | **MACKIE** | **DLM12** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 167,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961300963) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DL16S** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961301433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DL32S** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 167,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302135) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 SR18S Cover 커버** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 195,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302945) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 SR18S Cover 커버** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 205,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961302945) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM-212** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 163,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961305256) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 3204VLZ4 Mixer Cover 커버** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 75,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961305912) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 402VLZ Mixer Bag 전용 가방** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 97,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961306513) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **725종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **724종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -29,7 +29,6 @@
 | **EFUN** | **이펀 EL-S507W+ 5000안시 WXGA 3LCD 빔프로젝터** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957814484) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **EFUN** | **이펀 EL-S516U+ 5000안시 WUXGA 3LCD 빔프로젝터** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 1,299,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957815131) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **EFUN** | **EL-YS505U** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 2,364,950원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957815572) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **EFUN** | **EL-YS505W** | 디지털/가전 > 영상가전 > 프로젝터 > LCD | 1,687,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957816129) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE30M** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957950676) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957951495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **SIEM-111** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957986586) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

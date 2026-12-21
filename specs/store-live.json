@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  829,
+    "count":  830,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13059,6 +13059,22 @@
                          "tags":  [
                                       "FLAMMAN",
                                       "플라만 FL2-Dolly 구루마",
+                                      "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMG-001 랙공판넬",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  7000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966823295",
+                         "summary":  "1구 공판넬",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FMG-001 랙공판넬",
                                       "오디오팜"
                                   ]
                      }

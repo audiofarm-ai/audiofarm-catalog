@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  730,
+    "count":  731,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11515,6 +11515,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966753270",
                          "summary":  "검정 550mm 고급 구즈넥 마이크 팬텀,AAA베터리 겸용",
+                         "tags":  [
+                                      "구즈넥마이크",
+                                      "음향수음"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FGM-600B 구즈넥마이크",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  350000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966754097",
+                         "summary":  "검정 600mm 고급 구즈넥 마이크 팬텀,AAA배터리 겸용",
                          "tags":  [
                                       "구즈넥마이크",
                                       "음향수음"

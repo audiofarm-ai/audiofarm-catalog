@@ -829,6 +829,7 @@
 | **FLAMMAN** | **플라만 FAFC-24U 24U 아크릴도어케이스** | 특수 자재 · AV 장비 | 24U 아크릴도어 인스톨용랙케이스 앞쪽만뚜껑있음,바퀴있음 | 550,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966800297) |
 | **FLAMMAN** | **플라만 FMFC-6U 6U 아크릴도어케이스** | 특수 자재 · AV 장비 | 6U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음 | 490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966801052) |
 | **FLAMMAN** | **플라만 FMFC-9U 9U 아크릴도어케이스** | 특수 자재 · AV 장비 | 9U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음 | 520,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966801618) |
+| **FLAMMAN** | **플라만 FMFC-12U 12U 아크릴도어케이스** | 특수 자재 · AV 장비 | 12U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음 | 570,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966802260) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

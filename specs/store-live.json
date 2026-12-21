@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  744,
+    "count":  745,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11738,6 +11738,21 @@
                          "tags":  [
                                       "스피커설치",
                                       "스피커고정"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FCE-20W 실링스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  150000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966767900",
+                         "summary":  "170파이 타공홀 5인치 20w 실링스피커",
+                         "tags":  [
+                                      "스피커시스템",
+                                      "스피커음향"
                                   ]
                      }
                  ]

@@ -839,6 +839,7 @@
 - [FLAMMAN 플라만 FMX-X32 믹서케이스 특수 자재 · AV 장비 (550,000원)](https://smartstore.naver.com/audiofarm/products/13966812909): X32 전용 믹서 케이스
 - [FLAMMAN 플라만 FMX-X32CP 믹서케이스 특수 자재 · AV 장비 (500,000원)](https://smartstore.naver.com/audiofarm/products/13966813576): X32 COMPACT 전용 믹서케이스
 - [FLAMMAN 플라만 FMX-X32PRO 믹서케이스 특수 자재 · AV 장비 (500,000원)](https://smartstore.naver.com/audiofarm/products/13966814253): X32PRODUCER 전용 믹서케이스
+- [FLAMMAN 플라만 FMX-WING 믹서케이스 특수 자재 · AV 장비 (550,000원)](https://smartstore.naver.com/audiofarm/products/13966814813): X32 WING 전용 믹서케이스
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

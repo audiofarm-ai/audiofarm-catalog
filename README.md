@@ -762,6 +762,7 @@
 | **FLAMMAN** | **플라만 TL-1200B 6채널 미니앰프** | 믹서 · 단테 I/O | 국산 6채널 채널당 100W 멀티앰프 USB,블루투스 | 650,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966751809) |
 | **FLAMMAN** | **플라만 FW-990 무선마이크** | 프로 음향 마이크 | 2CH 900 Mhz 무선마이크 트루다이버시티 | 1,400,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966752514) |
 | **FLAMMAN** | **플라만 FGM-550 구즈넥마이크** | 프로 음향 마이크 | 검정 550mm 고급 구즈넥 마이크 팬텀,AAA베터리 겸용 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966753270) |
+| **FLAMMAN** | **플라만 FGM-600B 구즈넥마이크** | 프로 음향 마이크 | 검정 600mm 고급 구즈넥 마이크 팬텀,AAA배터리 겸용 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966754097) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

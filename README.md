@@ -753,6 +753,7 @@
 | **FLAMMAN** | **플라만 MLA-200U 2채널 멀티앰프** | 믹서 · 단테 I/O | 국산 2채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V | 780,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966744874) |
 | **FLAMMAN** | **플라만 MLA-400U 4채널 멀티앰프** | 믹서 · 단테 I/O | 국산 4채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V | 880,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966745694) |
 | **FLAMMAN** | **플라만 MLA-600U 6채널 멀티앰프** | 믹서 · 단테 I/O | 국산 6채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966746484) |
+| **FLAMMAN** | **플라만 MLA-1200U 12채널 멀티앰프** | 믹서 · 단테 I/O | 국산 12채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V | 1,600,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966747358) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

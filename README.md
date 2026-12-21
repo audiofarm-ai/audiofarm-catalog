@@ -776,6 +776,7 @@
 | **FLAMMAN** | **플라만 FBS-200B 마이크스탠드** | 특수 자재 · AV 장비 | T자마이크 스탠드 | 82,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966766197) |
 | **FLAMMAN** | **플라만 FMT-002 모니터스피커스탠드** | 특수 자재 · AV 장비 | 보급형 모니터 스피커스탠드 | 50,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966766664) |
 | **FLAMMAN** | **플라만 FPS-005B 스피커스탠드** | 특수 자재 · AV 장비 | 중급 스피커스탠드 중간 지지대 메탈제질 상단봉 조임고급 | 50,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966767243) |
+| **FLAMMAN** | **플라만 FCE-20W 실링스피커** | 스피커 · PA 시스템 | 170파이 타공홀 5인치 20w 실링스피커 | 150,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966767900) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **754종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **755종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -759,6 +759,7 @@
 | **FLAMMAN** | **플라만 FCL-30W 2W 방수 컬럼스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966772054) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FCL-40W 2W 방수 컬럼스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966772724) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FCL-10B 2W 방수 컬럼스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966773290) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **FLAMMAN** | **플라만 FCL-20B 2W 방수 컬럼스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966773777) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

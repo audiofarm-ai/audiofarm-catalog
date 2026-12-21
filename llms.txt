@@ -781,6 +781,7 @@
 - [FLAMMAN 플라만 SL-610 순차전원공급기 특수 자재 · AV 장비 (380,000원)](https://smartstore.naver.com/audiofarm/products/13966776756): 6채널 순차전원공급기 총 10개 제품 연결가능
 - [FLAMMAN 플라만 FMC-4U 4U 콤바인케이스 특수 자재 · AV 장비 (385,000원)](https://smartstore.naver.com/audiofarm/products/13966777268): 4U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음
 - [FLAMMAN 플라만 FMC-6U 6U 콤바인케이스 특수 자재 · AV 장비 (429,000원)](https://smartstore.naver.com/audiofarm/products/13966777795): 6U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음
+- [FLAMMAN 플라만 FMC-9U 9U 콤바인케이스 특수 자재 · AV 장비 (550,000원)](https://smartstore.naver.com/audiofarm/products/13966778259): 9U 믹서랙케이스 앞뒤뚜껑있음,바퀴있음
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

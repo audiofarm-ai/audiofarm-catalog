@@ -818,6 +818,7 @@
 - [FLAMMAN 플라만 FMFC-9U 9U 아크릴도어케이스 특수 자재 · AV 장비 (520,000원)](https://smartstore.naver.com/audiofarm/products/13966801618): 9U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음
 - [FLAMMAN 플라만 FMFC-12U 12U 아크릴도어케이스 특수 자재 · AV 장비 (570,000원)](https://smartstore.naver.com/audiofarm/products/13966802260): 12U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음
 - [FLAMMAN 플라만 FMFC-16U 16U 아크릴도어케이스 특수 자재 · AV 장비 (630,000원)](https://smartstore.naver.com/audiofarm/products/13966803027): 16U 아크릴도어 믹서랙케이스 앞쪽만뚜껑있음,바퀴있음
+- [FLAMMAN 플라만 FEC-2U 2U 이펙터케이스 특수 자재 · AV 장비 (260,000원)](https://smartstore.naver.com/audiofarm/products/13966803552): 2U 이펙터 케이스 앞뒤뚜껑있음,바퀴없음
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

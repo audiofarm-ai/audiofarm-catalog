@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **718종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-21** · 총 **719종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -723,6 +723,7 @@
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288071) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200W 우드 3-WAY 액티브 컬럼어레이 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 5,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962289285) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **FLAMMAN** | **플라만 MLA-200U 2채널 멀티앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 780,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966744874) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

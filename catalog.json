@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  782,
+    "count":  783,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12322,6 +12322,22 @@
                          "tags":  [
                                       "랙케이스",
                                       "음향랙"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FAF-4U 4U 인스톨케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  220000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966792355",
+                         "summary":  "4U 인스톨용랙케이스 앞뒤뚜껑없음,바퀴없음",
+                         "tags":  [
+                                      "FLAMMAN",
+                                      "플라만 FAF-4U 4U 인스톨케이스",
+                                      "오디오팜"
                                   ]
                      }
                  ]

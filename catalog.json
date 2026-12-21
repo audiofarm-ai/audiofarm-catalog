@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  774,
+    "count":  775,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12202,6 +12202,21 @@
                                       "FLAMMAN",
                                       "플라만 FMF-20U 20U 콤바인케이스",
                                       "오디오팜"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FAC-2U 2U 앰프랙케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  280000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966787100",
+                         "summary":  "2U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음",
+                         "tags":  [
+                                      "랙케이스",
+                                      "음향랙"
                                   ]
                      }
                  ]

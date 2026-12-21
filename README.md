@@ -817,6 +817,7 @@
 | **FLAMMAN** | **플라만 FAF-4U 4U 인스톨케이스** | 특수 자재 · AV 장비 | 4U 인스톨용랙케이스 앞뒤뚜껑없음,바퀴없음 | 220,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966792355) |
 | **FLAMMAN** | **플라만 FAF-6U 6U 인스톨케이스** | 특수 자재 · AV 장비 | 6U 인스톨용랙케이스 앞뒤뚜껑없음,바퀴없음 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966792872) |
 | **FLAMMAN** | **플라만 FAF-9U 9U 인스톨케이스** | 특수 자재 · AV 장비 | 9U 인스톨용랙케이스 앞뒤뚜껑없음,바퀴있음 | 280,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966793483) |
+| **FLAMMAN** | **플라만 FAF-12U 12U 인스톨케이스** | 특수 자재 · AV 장비 | 12U 인스톨용랙케이스 앞뒤뚜껑없음,바퀴있음 | 300,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966794238) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

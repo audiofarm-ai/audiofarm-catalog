@@ -809,6 +809,7 @@
 | **FLAMMAN** | **플라만 FAC-2U 2U 앰프랙케이스** | 특수 자재 · AV 장비 | 2U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음 | 280,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966787100) |
 | **FLAMMAN** | **플라만 FAC-4U 4U 앰프랙케이스** | 특수 자재 · AV 장비 | 4U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음 | 320,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966787814) |
 | **FLAMMAN** | **플라만 FAC-6U 6U 앰프랙케이스** | 특수 자재 · AV 장비 | 6U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음 | 350,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966788728) |
+| **FLAMMAN** | **플라만 FAC-8U 8U 앰프랙케이스** | 특수 자재 · AV 장비 | 8U 앰프랙케이스 앞뒤뚜껑있음,바퀴없음 | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966789477) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

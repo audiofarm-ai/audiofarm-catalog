@@ -748,6 +748,7 @@
 - [FLAMMAN 플라만 FLA-800U 4채널 멀티앰프 믹서 · 단테 I/O (1,180,000원)](https://smartstore.naver.com/audiofarm/products/13966748897): 국산 4채널 채널당 200W 멀티앰프 USB,블루투스,팬텀 24V
 - [FLAMMAN 플라만 FLA-1200U 6채널 멀티앰프 믹서 · 단테 I/O (1,380,000원)](https://smartstore.naver.com/audiofarm/products/13966749770): 국산 6채널 채널당 200W 멀티앰프 USB,블루투스,팬텀 24V
 - [FLAMMAN 플라만 TL-400B 2채널 미니앰프 믹서 · 단테 I/O (250,000원)](https://smartstore.naver.com/audiofarm/products/13966750510): 국산 2채널 채널당 200W 멀티앰프 USB,블루투스
+- [FLAMMAN 플라만 TL-800B 4채널 미니앰프 믹서 · 단테 I/O (450,000원)](https://smartstore.naver.com/audiofarm/products/13966751222): 국산 4채널 채널당 100W 멀티앰프 USB,블루투스
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

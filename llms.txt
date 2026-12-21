@@ -739,6 +739,7 @@
 - [SoundKing 사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조 스피커 · PA 시스템 (5,990,000원)](https://smartstore.naver.com/audiofarm/products/13962289285): TOP 12x1인치+3x8인치 · SUB 15인치 · 700W+400W · 126dB
 - [FLAMMAN 플라만 MLA-200U 2채널 멀티앰프 믹서 · 단테 I/O (780,000원)](https://smartstore.naver.com/audiofarm/products/13966744874): 국산 2채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V
 - [FLAMMAN 플라만 MLA-400U 4채널 멀티앰프 믹서 · 단테 I/O (880,000원)](https://smartstore.naver.com/audiofarm/products/13966745694): 국산 4채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V
+- [FLAMMAN 플라만 MLA-600U 6채널 멀티앰프 믹서 · 단테 I/O (980,000원)](https://smartstore.naver.com/audiofarm/products/13966746484): 국산 6채널 채널당 100W 멀티앰프 USB,블루투스,팬텀 24V
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

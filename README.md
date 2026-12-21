@@ -662,7 +662,7 @@
 | **MACKIE** | **DRM12A-P** | 스피커 · PA 시스템 | Triple 1” 티타늄 다이아프램 컴프레션 드라이버 array 제공 incredibly clarity 및 efficiency | 4,370,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961284682) |
 | **MACKIE** | **DRM18S-P** | 스피커 · PA 시스템 | DRM18S is acoustically 디자인ed | 2,420,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961285530) |
 | **MACKIE** | **MC-150** | 특수 자재 · AV 장비 | 9.8 ft. detachable, high-품질, straight cable · locking bayonet 커넥터 · Gold-plated 1/4” adapter 및 캐리백 포함 | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286109) |
-| **MYFIX** | **MACKIE MC-250** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286711) |
+| **MYFIX** | **MACKIE MC-250** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 270,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961286711) |
 | **MYFIX** | **MACKIE MC-350** | 특수 자재 · AV 장비 | High-headroom, reference-품질 50mm transducers provide accurate reproduction mix 및 음악 | 510,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961287385) |
 | **MACKIE** | **MC-450** | 특수 자재 · AV 장비 | High-headroom, reference-품질 42mm transducers provide accurate reproduction mix 및 음악 | 780,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961288126) |
 | **MACKIE** | **HM-400** | 믹서 · 단테 I/O | 4채널 헤드폰 앰프, 19인치 랙마운트 1U · 헤드폰 출력 총 12개 (채널당 3개) · 채널별 Aux 입력과 밸런스 컨트롤로 메인/Aux 믹스 · 채널별 뮤트 · 스테레오/2채널 모드 스위치 | 470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961288755) |

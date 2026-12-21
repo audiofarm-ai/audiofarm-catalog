@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  826,
+    "count":  827,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -13010,6 +13010,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966820480",
                          "summary":  "16구 마이크케이스 (케이블 저장공간있음)",
+                         "tags":  [
+                                      "마이크케이스",
+                                      "마이크부품"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FMX-24 마이크케이스",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  260000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966821306",
+                         "summary":  "24구 마이크케이스 (케이블 저장공간있음)",
                          "tags":  [
                                       "마이크케이스",
                                       "마이크부품"

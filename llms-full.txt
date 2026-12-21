@@ -765,6 +765,7 @@
 - [FLAMMAN 플라만 FBS-100B 마이크스탠드 특수 자재 · AV 장비 (80,000원)](https://smartstore.naver.com/audiofarm/products/13966765651): T자마이크 스탠드
 - [FLAMMAN 플라만 FBS-200B 마이크스탠드 특수 자재 · AV 장비 (82,000원)](https://smartstore.naver.com/audiofarm/products/13966766197): T자마이크 스탠드
 - [FLAMMAN 플라만 FMT-002 모니터스피커스탠드 특수 자재 · AV 장비 (50,000원)](https://smartstore.naver.com/audiofarm/products/13966766664): 보급형 모니터 스피커스탠드
+- [FLAMMAN 플라만 FPS-005B 스피커스탠드 특수 자재 · AV 장비 (50,000원)](https://smartstore.naver.com/audiofarm/products/13966767243): 중급 스피커스탠드 중간 지지대 메탈제질 상단봉 조임고급
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

@@ -709,7 +709,7 @@
 | **MACKIE** | **맥키 Big Knob Studio Plus 모니터 컨트롤러** | 디지털/가전 > 음향가전 > 방송음향기기 | 720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962260073) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 ShowBox & Thump GO Battery (GB-100)** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 152,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962260670) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 Thrash GO Spare Battery (GB-200) 교체식** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 152,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261316) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 Thump212(12BST,12A,212XT) Rolling Bag** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 245,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 Thump212(12BST,12A,212XT) Rolling Bag** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 255,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962261877) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 5Y-1.5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 13,190원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962262553) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FA310W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,508,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962275161) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 HC715B/HC715W (Black & White) HC 시리즈** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,630,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962276986) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

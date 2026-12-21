@@ -866,6 +866,7 @@
 | **FLAMMAN** | **플라만 FS-001 랙선반** | 특수 자재 · AV 장비 | 1구 선반 | 33,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966830834) |
 | **FLAMMAN** | **플라만 FS-002 랙선반** | 특수 자재 · AV 장비 | 2구 선반 | 39,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966831754) |
 | **FLAMMAN** | **플라만 FSL-002 슬라이딩선반** | 특수 자재 · AV 장비 | 2구 슬라이딩선반 | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966832357) |
+| **FLAMMAN** | **플라만 FSL-003 슬라이딩선반** | 특수 자재 · AV 장비 | 3구 슬라이딩선반 | 95,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966833196) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

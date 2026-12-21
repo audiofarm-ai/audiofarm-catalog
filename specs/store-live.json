@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  756,
+    "count":  757,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11915,6 +11915,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13966774451",
                          "summary":  "2Way 검정색 30W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm",
+                         "tags":  [
+                                      "컬럼스피커",
+                                      "방수스피커"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FCL-40B 2W 방수 컬럼스피커",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  130000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966775169",
+                         "summary":  "2Way 검정색 40W 방수형(IP66) 컬럼스피커 70V,100V,8Ohm",
                          "tags":  [
                                       "컬럼스피커",
                                       "방수스피커"

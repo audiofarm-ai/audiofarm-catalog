@@ -558,7 +558,7 @@
 | **MACKIE** | **MTest-1** | 디지털/가전 > 음향가전 > 방송음향기기 | 71,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961227883) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **HM-4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961228571) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 MainStream 라이브 스트리밍 인터페이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 588,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961229167) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **맥키 DLZ Creator XS 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 965,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **맥키 DLZ Creator XS 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 975,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 DLZ Creator 팟캐스팅 디지털 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,850,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961230817) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **맥키 MobileMix 8채널 USB 전원 믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961231490) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **ProFX10** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 114,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961310531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

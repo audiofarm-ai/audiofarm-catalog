@@ -631,7 +631,7 @@
 | **MACKIE** | **CK100** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961281795) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM212-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,900,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961282572) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM215-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,080,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961283276) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MACKIE** | **DRM315-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961284025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MACKIE** | **DRM315-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,360,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961284025) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM12A-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,370,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961284682) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **DRM18S-P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,420,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961285530) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **MC-150** | 디지털/가전 > 음향가전 > 헤드폰/헤드셋 > 유선헤드폰/헤드셋 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961286109) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

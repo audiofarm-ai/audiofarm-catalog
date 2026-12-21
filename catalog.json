@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-21",
-    "count":  728,
+    "count":  729,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11487,6 +11487,22 @@
                          "tags":  [
                                       "음향증폭",
                                       "오디오앰프"
+                                  ]
+                     },
+                     {
+                         "brand":  "FLAMMAN",
+                         "model":  "플라만 FW-990 무선마이크",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1400000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13966752514",
+                         "summary":  "2CH 900 Mhz 무선마이크 트루다이버시티",
+                         "tags":  [
+                                      "마이크음향",
+                                      "음향수음",
+                                      "무선음향"
                                   ]
                      }
                  ]

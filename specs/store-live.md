@@ -410,7 +410,7 @@
 | **MYFIX** | **MB-60** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 943,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961069861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CT-78** | 디지털/가전 > 음향가전 > 방송음향기기 | 159,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961070495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 976,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961071329) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,542,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961072028) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,552,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961072028) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,258,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961073111) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 839,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961073985) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,975,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961075039) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

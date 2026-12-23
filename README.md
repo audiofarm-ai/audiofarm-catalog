@@ -746,7 +746,7 @@
 | **MYFIX** | **VC-06** | 특수 자재 · AV 장비 | 6W Volume control switch 80*80mm | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962283820) |
 | **MYFIX** | **VC-100** | 특수 자재 · AV 장비 | 100W Volume control switch 114*64*70mm | 198,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284431) |
 | **MYFIX** | **VC-12** | 특수 자재 · AV 장비 | 12W Volume control switch 80*80mm | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284972) |
-| **MYFIX** | **VC-24** | 특수 자재 · AV 장비 | 24W Volume control switch 80*80mm | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962285621) |
+| **MYFIX** | **VC-24** | 특수 자재 · AV 장비 | 24W Volume control switch 80*80mm | 165,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962285621) |
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 스피커 · PA 시스템 | TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB | 2,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962288071) |
 | **SoundKing** | **사운드킹 ARTOS 1200W 우드 3-WAY 액티브 컬럼어레이 1조** | 스피커 · PA 시스템 | TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB | 3,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962288642) |
 | **SoundKing** | **사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조** | 스피커 · PA 시스템 | TOP 12x1인치+3x8인치 · SUB 15인치 · 700W+400W · 126dB | 5,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962289285) |

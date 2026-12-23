@@ -110,7 +110,7 @@
 | **MIPRO** | **ACT-5814A** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958048698) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **PL-AUDIO** | **F151PRO** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958049331) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **RD3UA** | 디지털/가전 > 음향가전 > 방송음향기기 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960005970) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **KODE** | **KDI-TWO 패시브 DI 박스** | 디지털/가전 > 음향가전 > 방송음향기기 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958050933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **KODE** | **KDI-TWO 패시브 DI 박스** | 디지털/가전 > 음향가전 > 방송음향기기 | 200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958050933) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **GMB500** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960008954) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **QW18 서브우퍼 스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958052174) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **K-550 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960013797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

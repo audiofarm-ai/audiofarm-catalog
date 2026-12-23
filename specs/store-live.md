@@ -546,7 +546,7 @@
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,807,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961219619) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 602,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220144) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9841 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 기타케이블 | 870,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220731) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 기타케이블 | 1,019,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961221372) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 기타케이블 | 1,029,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961221372) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Mix5** | 디지털/가전 > 음향가전 > 오디오믹서 | 138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Mix8** | 디지털/가전 > 음향가전 > 오디오믹서 | 185,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961222949) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MACKIE** | **Mix12FX** | 디지털/가전 > 음향가전 > 오디오믹서 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961223608) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

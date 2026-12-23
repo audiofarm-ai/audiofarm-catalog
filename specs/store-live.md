@@ -475,7 +475,7 @@
 | **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 641,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961161058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCA** | 디지털/가전 > 음향가전 > 방송음향기기 | 12,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961161656) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4450** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162319) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 207,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 217,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961162850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCA-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961163476) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961164138) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **YJ56878** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 202,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961166379) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

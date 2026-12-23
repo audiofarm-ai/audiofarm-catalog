@@ -31,7 +31,7 @@
 | **JTS** | **RU8012DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957989542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **RU-8011DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957991449) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING COMPACT 48채널 디지털믹서** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,700,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MASTER** | **MPX9000** | 디지털/가전 > 음향가전 > 오디오믹서 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990508) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MASTER** | **MPX9000** | 디지털/가전 > 음향가전 > 오디오믹서 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990508) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KLARK** | **DN200** | 디지털/가전 > 음향가전 > 방송음향기기 | 450,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957990976) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **PR12A** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957992021) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **DM3S** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,426,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957992578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

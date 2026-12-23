@@ -82,7 +82,7 @@
 | **Behringer** | **S32** | 디지털/가전 > 음향가전 > 방송음향기기 | 895,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958019417) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Allen&Heath** | **CQ-20B** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,723,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020309) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **XR12** | 디지털/가전 > 음향가전 > 방송음향기기 | 455,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020937) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **TURBOSOUND** | **TCI53-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958021495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **TURBOSOUND** | **TCI53-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958021495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING RACK 디지털믹서 48채널 랙형** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,450,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022107) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **TURBOSOUND** | **TCI52-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022575) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING BK 블랙 디지털믹서 48채널** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958023048) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

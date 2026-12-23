@@ -305,7 +305,7 @@
 | **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 디지털/가전 > 음향가전 > 방송음향기기 | 166,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960951211) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS15S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960952210) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **ND-65** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960954080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **TD-112M** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 716,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960956250) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **TD-112M** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 726,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960956250) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960957066) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **MYFIX 마이픽스 COVER Mighty M10 Mighty M10 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958230) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 COVER Mighty M12 Mighty M12 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

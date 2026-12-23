@@ -525,7 +525,7 @@
 | **Seetronic** | **SAC3MPB-N-W** | 특수 자재 · AV 장비 | IP65 파워아웃 샤시 커넥터 20A/250V · 정격 전류 20A IEC/20A UL · 정격 전압 250V AC IEC/300V AC UL · 접촉 저항 ≤ 5 mΩ | 7,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961175928) |
 | **SoundKing** | **CXA048** | 특수 자재 · AV 장비 | 출력: 8 x XLR female · RJ45 · 팬텀 지원 | 119,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961176546) |
 | **Seetronic** | **SAC3MPX** | 특수 자재 · AV 장비 | IP65 파워 수 샤시 커넥터 · 정격 전류 16A TUV RH(20A UL) · 정격 전압 250V AC TUV RH (300V AC UL) · 접촉 저항 ≤ 5 mΩ | 12,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961177064) |
-| **SoundKing** | **AI520** | 특수 자재 · AV 장비 | 4xXLR 입력/출력 · 70M CAT5E SFTP · 그라운드 리프트 | 390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961177941) |
+| **SoundKing** | **AI520** | 특수 자재 · AV 장비 | 4xXLR 입력/출력 · 70M CAT5E SFTP · 그라운드 리프트 | 400,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961177941) |
 | **SoundKing** | **AM413** | 특수 자재 · AV 장비 | 6.35/RCA/XLR 변환 · 패시브 · 그라운드 리프트 | 71,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961179124) |
 | **Seetronic** | **SAUSB-W-B** | 특수 자재 · AV 장비 | USB A-B D형 블랙 · 연결 방식 USB · 성별(암/수) Female · 절연 저항 ≥ 100 MΩ | 25,180원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961179934) |
 | **SoundKing** | **AM418** | 특수 자재 · AV 장비 | 6.35 입력 · XLR 출력 · 링크 · 패시브 | 69,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961180771) |

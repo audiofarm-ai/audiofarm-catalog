@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-23",
-    "count":  757,
+    "count":  758,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11933,6 +11933,22 @@
                          "url":  "https://smartstore.naver.com/audiofarm/products/13971673892",
                          "summary":  "Full HD 1920x1080 · 레이저 광원 · 투사비 0.5 단초점 · HDMI 2",
                          "tags":  "단초점프로젝터"
+                     },
+                     {
+                         "brand":  "뷰소닉",
+                         "model":  "ViewSonic LS860WU 레이저 프로젝터 WUXGA",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  10000000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13971675247",
+                         "summary":  "5,000 ANSI · WUXGA 1920x1200 · 레이저 광원 · HDBaseT · 렌즈 시프트",
+                         "tags":  [
+                                      "WUXGA",
+                                      "영상투사기",
+                                      "레이저프로젝터"
+                                  ]
                      }
                  ]
 }

@@ -441,7 +441,7 @@
 | **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 4C(4심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,258,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961073111) |
 | **BELDEN** | **벨덴 5002UP 4심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 839,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961073985) |
 | **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,975,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961075039) |
-| **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 615,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961075817) |
+| **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 625,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961075817) |
 | **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,792,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961076714) |
 | **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 554,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961077769) |
 | **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,042,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961078573) |

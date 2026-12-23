@@ -564,7 +564,7 @@
 | **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 영상 · AV 장비 | 50Ω, RG-8, 10AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,168,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961211136) |
 | **BELDEN** | **Cat6A** | 특수 자재 · AV 장비 | Cat6A(Cat7급), S/FTP, Flexible 무대용, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 493,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961214271) |
 | **BELDEN** | **CI6522** | 특수 자재 · AV 장비 | Cat6, SF/UTP, GREY, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 459,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215034) |
-| **BELDEN** | **Cat6** | 특수 자재 · AV 장비 | Cat6, U/UTP, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 228,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215820) |
+| **BELDEN** | **Cat6** | 특수 자재 · AV 장비 | Cat6, U/UTP, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 238,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961215820) |
 | **BELDEN** | **AP700009** | 특수 자재 · AV 장비 | STP, Cat6 & 6A, 50EA/box, 50개입 1박스 | 76,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961216363) |
 | **BELDEN** | **AP700008** | 특수 자재 · AV 장비 | UTP, Cat6, 50EA/box, 50개입 1박스 | 56,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961216819) |
 | **BELDEN** | **AP100008** | 특수 자재 · AV 장비 | UTP Tool, Cat6 & 6A, 1EA, 1개 | 47,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961217411) |

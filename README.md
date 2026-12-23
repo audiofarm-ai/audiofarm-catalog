@@ -61,7 +61,7 @@
 | **MASTER** | **MPX9000** | 믹서 · 단테 I/O | 10채널 · 650W+650W(4Ω) · 32비트 이펙트 · USB MP3 | 950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990508) |
 | **KLARK** | **DN200** | 특수 자재 · AV 장비 | 2채널 액티브 DI · +48V 팬텀 · Sum/Split · 트랜스포머 절연 출력 · -20dB 패드 | 450,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957990976) |
 | **E&W** | **PR12A** | 스피커 · PA 시스템 | 12인치 2웨이 · 연속 500W · USB/SD · 4채널 입력 | 600,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957992021) |
-| **YAMAHA** | **DM3S** | 믹서 · 단테 I/O | 16모노+1스테레오 · 9인치 멀티터치 · 18x18 USB · 96kHz · 18 이펙트 | 2,426,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957992578) |
+| **YAMAHA** | **DM3S** | 믹서 · 단테 I/O | 16모노+1스테레오 · 9인치 멀티터치 · 18x18 USB · 96kHz · 18 이펙트 | 2,436,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957992578) |
 | **AUDIX** | **ADX51** | 프로 음향 마이크 | 프리폴라라이즈드 콘덴서 · 카디오이드 · 40Hz-18kHz · -10dB 패드 · 150Hz 베이스 롤오프 | 373,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993047) |
 | **AUDIX** | **D6X** | 프로 음향 마이크 | 다이나믹 카디오이드 · 25Hz-17kHz · 3단 보이스 스위치(Deep/Balanced/Natural) · 최대 SPL 144dB | 498,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993465) |
 | **HMH** | **AVA-0620** | 프로 음향 마이크 | 콘덴서 · 하이퍼카디오이드 · 30Hz-20kHz · 팬텀 11-52V · 스위칭 베이스 포함 | 650,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957993878) |

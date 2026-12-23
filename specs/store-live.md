@@ -341,7 +341,7 @@
 | **MYFIX** | **DA-208** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,298,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961007444) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DA-404** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,694,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961007944) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DA-406** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961008478) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **MA-200** | 디지털/가전 > 음향가전 > 방송음향기기 | 694,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961009004) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **MA-200** | 디지털/가전 > 음향가전 > 방송음향기기 | 704,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961009004) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **SURGE-2** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961009498) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Zone-410** | 디지털/가전 > 음향가전 > 방송음향기기 | 749,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961010292) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Zone-610** | 디지털/가전 > 음향가전 > 방송음향기기 | 782,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961010847) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

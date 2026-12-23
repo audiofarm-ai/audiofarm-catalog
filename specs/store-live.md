@@ -128,7 +128,7 @@
 | **HMH** | **SQ50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960015955) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **GD70 유선 보컬 마이크** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960016706) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **AVA056 마이크 하드케이스 세트** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958064516) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **DA-29 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958065002) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **DA-29 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958065002) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **K-RD2A** | 디지털/가전 > 음향가전 > 방송음향기기 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960005204) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **파워소프트 Duecanali 1604 DSP 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960694507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **파워소프트 Duecanali 1604 DSP+D 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960695364) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

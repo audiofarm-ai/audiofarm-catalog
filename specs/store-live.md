@@ -362,7 +362,7 @@
 | **MYFIX** | **AT-8080** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961023088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DAP-4080** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,826,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961023952) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-840** | 디지털/가전 > 음향가전 > 방송음향기기 | 859,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961024583) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PS-2201** | 디지털/가전 > 음향가전 > 방송음향기기 | 551,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961025062) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PS-2201** | 디지털/가전 > 음향가전 > 방송음향기기 | 561,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961025062) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **XLR-XLR** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 28,370원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961028808) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MC-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 23,420원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026193) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MC-2** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 22,760원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961026856) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

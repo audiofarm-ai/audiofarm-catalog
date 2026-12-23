@@ -246,7 +246,7 @@
 | **MYFIX** | **FR-4B** | 디지털/가전 > 음향가전 > 방송음향기기 | 154,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960908861) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MW-901G** | 디지털/가전 > 음향가전 > 방송음향기기 | 165,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960909360) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MW2-901HA** | 디지털/가전 > 음향가전 > 방송음향기기 | 198,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960910455) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **LIVE2404** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **LIVE2404** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911051) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WS-30** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 237,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960911537) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WS-40** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 237,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912111) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CN-90S** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,871,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960912946) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

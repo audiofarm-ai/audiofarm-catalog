@@ -332,7 +332,7 @@
 | **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 프로 음향 마이크 | 인이어 이어폰 (고급) / X-ear & DW 벨트팩 이어폰 (고급형) | 166,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960951211) |
 | **ALTO** | **TS15S** | 스피커 · PA 시스템 | 15인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원 | 990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960952210) |
 | **MYFIX** | **ND-65** | 특수 자재 · AV 장비 | ND-65 전용 세로 설치형 브라켓 | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960954080) |
-| **MYFIX** | **TD-112M** | 특수 자재 · AV 장비 | TD-112M 전용 소프트 케이스 / 1 Bag load 1 pcs TD-112M | 716,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960956250) |
+| **MYFIX** | **TD-112M** | 특수 자재 · AV 장비 | TD-112M 전용 소프트 케이스 / 1 Bag load 1 pcs TD-112M | 726,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960956250) |
 | **ALTO** | **TS18S** | 스피커 · PA 시스템 | 18인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원 | 1,140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960957066) |
 | **HMH** | **MYFIX 마이픽스 COVER Mighty M10 Mighty M10 전용 소프트 케이스** | 특수 자재 · AV 장비 | Mighty M10 전용 소프트 케이스 / 1 Bag load 1 pcs Mighty M10 | 109,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960958230) |
 | **MYFIX** | **마이픽스 COVER Mighty M12 Mighty M12 전용 소프트 케이스** | 특수 자재 · AV 장비 | Mighty M12 전용 소프트 케이스 / 1 Bag load 1 pcs Mighty M12 | 109,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960958885) |

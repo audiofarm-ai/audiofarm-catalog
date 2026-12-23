@@ -205,7 +205,7 @@
 | **Powersoft** | **X4 DSP+D** | 믹서 · 단테 I/O | 4채널 · 5,200W@2Ω/ch · 1RU · DSP + Dante · 삼상 전원 대응 | 15,220,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960736058) |
 | **Powersoft** | **Quattrocanali 2404 DSP+D** | 믹서 · 단테 I/O | 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU | 5,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960736710) |
 | **Powersoft** | **WM TOUCH 4.3 WHITE** | 특수 자재 · AV 장비 | 4.3인치 LCD 16:9 300nits, PoE IEEE 802.3af, RJ45 100Mbps, WHITE | 680,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960737350) |
-| **Powersoft** | **NOTA 142** | 믹서 · 단테 I/O | 2채널 총 140W(PoE+), 70V/100V 하이임피던스·로우임피던스, AES67, USB-C, 온보드 DSP, PoE/PoE+ | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960737985) |
+| **Powersoft** | **NOTA 142** | 믹서 · 단테 I/O | 2채널 총 140W(PoE+), 70V/100V 하이임피던스·로우임피던스, AES67, USB-C, 온보드 DSP, PoE/PoE+ | 990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960737985) |
 | **Powersoft** | **T904 A** | 믹서 · 단테 I/O | 4채널 · 총 8000W · 2000W/ch @ 4Ω · 1600W/ch @ 8Ω · DSP | 8,030,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960738477) |
 | **Powersoft** | **Mezzo 324 AD** | 믹서 · 단테 I/O | 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · Dante/AES67 | 2,260,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960738849) |
 | **Powersoft** | **KIT MARITIME UNICA** | 특수 자재 · AV 장비 | 외부 AC 필터+페라이트, IEC 60945:2002, IACS UR E10, UNICA 플랫폼용 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960739224) |

@@ -546,7 +546,7 @@
 | **Seetronic** | **SL4FXX-PRO** | 스피커 · PA 시스템 | 스피커 4극 케이블 커넥터 30A · 연결 방식 Speaker · 성별(암/수) Female · 정격 전류 32A rms | 11,760원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961190684) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 150m · IP65 | 3,095,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961191525) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 2m · IP65 | 946,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961192359) |
-| **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM4 멀티모드 · 2m · IP65 | 940,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193103) |
+| **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM4 멀티모드 · 2m · IP65 | 950,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193103) |
 | **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · 싱글모드 · 2m · IP65 | 933,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193906) |
 | **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 4CH · OM3 멀티모드 · 150m · IP65 | 4,275,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961194566) |
 | **Seetronic** | **CNAC-FPX-20** | 특수 자재 · AV 장비 | SAC3FPX-20 전용 방수 커버 · 1개 | 2,740원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961196534) |

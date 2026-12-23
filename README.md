@@ -369,7 +369,7 @@
 | **MYFIX** | **DA-404** | 특수 자재 · AV 장비 | RMS 8Ω 400W x 4ch, RMS 4Ω 650W x 4ch, 7kg | 1,694,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961007944) |
 | **MYFIX** | **DA-406** | 특수 자재 · AV 장비 | RMS 8Ω 600W x 4ch, RMS 4Ω 950W x 4ch, 7kg | 2,090,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961008478) |
 | **MYFIX** | **MA-200** | 특수 자재 · AV 장비 | 8Ω RMS 200W x 2ch | 704,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961009004) |
-| **MYFIX** | **SURGE-2** | 스피커 · PA 시스템 | Stereo 300W+300W, Subwoofer 600W (4 / 최대출력) | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961009498) |
+| **MYFIX** | **SURGE-2** | 스피커 · PA 시스템 | Stereo 300W+300W, Subwoofer 600W (4 / 최대출력) | 748,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961009498) |
 | **MYFIX** | **Zone-410** | 특수 자재 · AV 장비 | 4 RMS / 400W x 4CH | 749,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961010292) |
 | **MYFIX** | **Zone-610** | 특수 자재 · AV 장비 | 4Ω 600W x 6CH RMS | 782,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961010847) |
 | **MYFIX** | **PM-120** | 특수 자재 · AV 장비 | RMS 215W, 6 zone, FM, Bluetooth, USB/SD | 1,155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961011345) |

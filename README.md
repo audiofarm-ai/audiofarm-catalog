@@ -494,7 +494,7 @@
 | **Seetronic** | **MT380-2** | 스피커 · PA 시스템 | RCA 플러그 레드 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC | 4,720원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961155932) |
 | **SoundKing** | **BD2500** | 믹서 · 단테 I/O | 2채널 · 500W@8Ω · 750W@4Ω · Ravenna DSP AES67 | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961157059) |
 | **Seetronic** | **MT390** | 스피커 · PA 시스템 | RCA 플러그 블랙 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC | 5,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961157825) |
-| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 300M 1롤** | 프로 음향 마이크 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 2,366,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961158335) |
+| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 300M 1롤** | 프로 음향 마이크 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 2,376,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961158335) |
 | **SoundKing** | **BD21200** | 믹서 · 단테 I/O | 2채널 · 1200W@8Ω · 1800W@4Ω · Ravenna DSP AES67 | 1,640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961158914) |
 | **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤** | 프로 음향 마이크 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,199,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961159390) |
 | **Seetronic** | **MTP3C** | 스피커 · PA 시스템 | 3.5mm 스테레오 플러그 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1000V DC | 6,040원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961159887) |

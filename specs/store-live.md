@@ -204,7 +204,7 @@
 | **Powersoft** | **Mezzo 322 A+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,870,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960750332) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T602 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960750808) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Quattrocanali 8804 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,330,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960751281) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Mezzo 322 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,607,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960751677) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Mezzo 322 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,617,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960751677) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T602 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,920,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960752117) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Quattrocanali 8804 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960752798) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T302 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960753344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

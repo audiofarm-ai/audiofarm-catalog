@@ -520,7 +520,7 @@
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 3,095,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961191525) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 946,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961192359) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 950,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193103) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 943,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 4,285,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961194566) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-FPX-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961196534) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **HD-SDI** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 720,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205781) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -786,6 +786,7 @@
 | **FLAMMAN** | **플라만 FPS-120 Max 120W 패션스피커 1개** | 스피커 · PA 시스템 | 6인치 Max 120W 스피커 (1개금액) 8옴전용 70V,100V,8Ohm | 300,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966776211) |
 | **FLAMMAN** | **플라만 SL-610 순차전원공급기** | 특수 자재 · AV 장비 | 6채널 순차전원공급기 총 10개 제품 연결가능 | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966776756) |
 | **EFUN** | **이펀 EL-YPS626U 6200lm 단초점 레이저 프로젝터 설치비 포함** | 레이저 빔프로젝터 | 6,200lm · 단초점 · 레이저 광원 · 고광량 프로젝터 · 설치비 포함 | 6,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966915774) |
+| **뷰소닉** | **ViewSonic TS48X 단초점 프로젝터 XGA** | 특수 자재 · AV 장비 | XGA 1024x768 · 투사비 0.616 단초점 · HDMI 2 · 내장 스피커 16W | 1,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971672287) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

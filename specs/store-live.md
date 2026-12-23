@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-23** · 총 **757종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-23** · 총 **758종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -762,6 +762,7 @@
 | **뷰소닉** | **ViewSonic TS48X 단초점 프로젝터 XGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971672287) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic HCW81 LED 단초점 프로젝터 WXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971673098) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic KL80HD-ST 레이저 단초점 FHD** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971673892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **뷰소닉** | **ViewSonic LS860WU 레이저 프로젝터 WUXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 10,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971675247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

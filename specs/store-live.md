@@ -393,7 +393,7 @@
 | **MYFIX** | **마이픽스 5Y-10 3.5mm 스테레오-6.35mm 모노 x2 Y케이블 10m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 38,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961043493) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RY-2** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 14,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044188) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RY-3** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 16,820원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961044694) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 1811A 8심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 3,875,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961045263) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 1811A 8심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 3,885,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961045263) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RY-5** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 22,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046110) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RY-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 36,950원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961046651) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 CY-1.5 2 RCA-C타입 오디오 케이블 1.5m** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 34,310원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961047299) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

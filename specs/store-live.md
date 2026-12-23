@@ -507,7 +507,7 @@
 | **Seetronic** | **SCHF3-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 9,340원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961182414) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA051** | 디지털/가전 > 음향가전 > 방송음향기기 | 59,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961183063) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCHM3-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 9,340원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961183514) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **SD220** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961184198) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **SD220** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961184198) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCMF3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 3,840원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961184705) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **SD200** | 디지털/가전 > 음향가전 > 방송음향기기 | 803,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961185383) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCMM3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 3,840원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961186176) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

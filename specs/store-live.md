@@ -334,7 +334,7 @@
 | **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960996864) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 AC Bridge Bracket 연결 브라켓** | 디지털/가전 > 음향가전 > 방송음향기기 | 32,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960997389) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **X-CUBE** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960999088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **WA-R8T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 353,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961002740) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **WA-R8T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 363,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961002740) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-R8** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 319,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961003745) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DA-204** | 디지털/가전 > 음향가전 > 방송음향기기 | 968,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961006507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DA-206** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961007019) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

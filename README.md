@@ -42,7 +42,7 @@
 | **YAMAHA** | **RIO3224-D3** | 단테 스테이지박스 | 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환. | 15,857,990원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13938106969) |
 | **FLAMMAN** | **플라만 FL2-5000 파워앰프 2채널 500W+500W** | 특수 자재 · AV 장비 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 2,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13947727391) |
 | **KANALS** | **MW-620** | 프로 음향 마이크 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 289,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949573714) |
-| **HMH** | **SQ12** | 스피커 · PA 시스템 | 12 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949582492) |
+| **HMH** | **SQ12** | 스피커 · PA 시스템 | 12 | 1,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13949582492) |
 | **SoundKing** | **사운드킹 ARTOS 1200A 컬럼 어레이 액티브 스피커 1통** | 스피커 · PA 시스템 | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13950087618) |
 | **MACKIE** | **ProFX16v3** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 139,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961312987) |
 | **ALTO** | **TMD16** | 믹서 · 단테 I/O | 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원 | 1,210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13952037085) |

@@ -157,7 +157,7 @@
 | **Powersoft** | **UNICA 4L 12K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 13,340,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960724764) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WMP SQUARE LEVEL White** | 디지털/가전 > 음향가전 > 방송음향기기 | 139,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960725138) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Ottocanali 4K4 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960725629) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Quattrocanali 1204 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960726265) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Quattrocanali 1204 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960726265) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Duecanali 804 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,420,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960726835) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WMP SQUARE 4POS SELECTOR White** | 디지털/가전 > 음향가전 > 방송음향기기 | 139,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960727456) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Ottocanali 4K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,910,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960727906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

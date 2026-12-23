@@ -329,7 +329,7 @@
 | **MYFIX** | **X-ear** | 프로 음향 마이크 | X-ear 900MHz 인이어 시스템 세트 (랙장착 가능) / 900MHz 송신기 (X-ear 900T) * 1개 / + 수신기 벨트팩 (X-ear 900B) * 1개 + | 385,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960949398) |
 | **MYFIX** | **CB-41** | 프로 음향 마이크 | 광대역 인이어 컴바이너 세트 / 4채널, 광대역 470~970MHz, 전원공급 | 1,496,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960949970) |
 | **MYFIX** | **XW-EA40** | 프로 음향 마이크 | 인이어 이어폰 (기본) / X-ear & DW 벨트팩 이어폰 | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960950612) |
-| **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 프로 음향 마이크 | 인이어 이어폰 (고급) / X-ear & DW 벨트팩 이어폰 (고급형) | 166,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960951211) |
+| **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 프로 음향 마이크 | 인이어 이어폰 (고급) / X-ear & DW 벨트팩 이어폰 (고급형) | 176,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960951211) |
 | **ALTO** | **TS15S** | 스피커 · PA 시스템 | 15인치 서브우퍼, 2500W 피크, Class D, EQ 튜닝·위상 정렬 지원 | 990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960952210) |
 | **MYFIX** | **ND-65** | 특수 자재 · AV 장비 | ND-65 전용 세로 설치형 브라켓 | 65,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960954080) |
 | **MYFIX** | **TD-112M** | 특수 자재 · AV 장비 | TD-112M 전용 소프트 케이스 / 1 Bag load 1 pcs TD-112M | 726,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960956250) |

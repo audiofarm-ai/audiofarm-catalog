@@ -52,7 +52,7 @@
 | **Electro-Voice** | **PXM-12MP** | 스피커 · PA 시스템 | 12인치 동축 · 700W Class-D · 최대 129dB · 64Hz-20kHz · 모니터각 55도 | 2,138,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13955236836) |
 | **Electro-Voice** | **EVOLVE30M** | 스피커 · PA 시스템 | 1500W · 최대 125dB · 10인치 서브우퍼 · 8채널 디지털 믹서 · 블루투스 TWS | 3,470,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957950676) |
 | **Electro-Voice** | **EVOLVE50** | 스피커 · PA 시스템 | 1500W · 최대 129dB · 12인치 서브우퍼 · 블루투스 TWS · QuickSmart 앱 제어 | 4,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957951495) |
-| **JTS** | **SIEM-111** | 프로 음향 마이크 | UHF PLL · 961채널 · 스테레오/모노 전환 · AA 12시간 이상 | 1,830,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957986586) |
+| **JTS** | **SIEM-111** | 프로 음향 마이크 | UHF PLL · 961채널 · 스테레오/모노 전환 · AA 12시간 이상 | 1,840,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957986586) |
 | **JTS** | **CM-502WT** | 프로 음향 마이크 | 슈퍼카디오이드 · 100~18,000Hz · 7.5m 케이블 · 화이트 | 190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957987012) |
 | **JTS** | **US-36G2** | 프로 음향 마이크 | UHF PLL 트루 다이버시티 · 36MHz · 1,441채널 · 오토스캔 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957987944) |
 | **JTS** | **RU8012DB** | 프로 음향 마이크 | 2채널 다이버시티 · 36MHz · REMOSET U 동기화 · 100m 운용 | 1,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957989542) |

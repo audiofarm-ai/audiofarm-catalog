@@ -121,7 +121,7 @@
 | **E&W** | **AF-200** | 특수 자재 · AV 장비 | E&W AF-200 | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003820) |
 | **MASTER** | **MPX8000** | 특수 자재 · AV 장비 | 400W+400W · MASTER SOUND MPX8000 | 690,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960017490) |
 | **FLAMMAN** | **FL2-11000** | 믹서 · 단테 I/O | 2000W + 2000W 출력 · 2채널 파워앰프 · 랙 장착형 | 2,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958039349) |
-| **E&W** | **EX-4595 조 단위** | 특수 자재 · AV 장비 | 조 단위 · E&W EX-4595 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960004468) |
+| **E&W** | **EX-4595 조 단위** | 특수 자재 · AV 장비 | 조 단위 · E&W EX-4595 | 800,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960004468) |
 | **E&W** | **BGM-200 BGM 앰프** | 믹서 · 단테 I/O | BGM 전용 앰프 · 데스크톱형 | 140,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958040991) |
 | **E&W** | **AD4595** | 특수 자재 · AV 장비 | E&W AD4595 | 600,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003018) |
 | **KODE** | **EZX-12P** | 스피커 · PA 시스템 | 컬럼 어레이 + 베이스 모듈 구성 · 블랙 캐비닛 | 1,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958042214) |

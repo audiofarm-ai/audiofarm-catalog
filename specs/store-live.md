@@ -493,7 +493,7 @@
 | **Seetronic** | **SAC3MPA-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961172741) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA046** | 디지털/가전 > 음향가전 > 방송음향기기 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961173500) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3MPB** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961174090) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8723 4심 22AWG 호일쉴드 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 538,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961175004) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8723 4심 22AWG 호일쉴드 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 548,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961175004) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA047** | 디지털/가전 > 음향가전 > 방송음향기기 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961175430) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3MPB-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961175928) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA048** | 디지털/가전 > 음향가전 > 방송음향기기 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961176546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

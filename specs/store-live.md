@@ -353,7 +353,7 @@
 | **MYFIX** | **RM-80** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,343,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961014999) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FX-312** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,079,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961015719) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FX-306** | 디지털/가전 > 음향가전 > 오디오믹서 | 716,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961016539) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **FX-308** | 디지털/가전 > 음향가전 > 오디오믹서 | 782,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961017541) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **FX-308** | 디지털/가전 > 음향가전 > 오디오믹서 | 792,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961017541) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FXP-308** | 디지털/가전 > 음향가전 > 오디오믹서 | 760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961018344) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FXP-508** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,266,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961019501) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BXP-310** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,078,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961020739) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

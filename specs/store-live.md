@@ -120,7 +120,7 @@
 | **HMH** | **SQ-8 스피커 RMS 200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960015237) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **FW900** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 700,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960012989) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KODE** | **SLT-440** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958059762) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **DA-216 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958060267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **DA-216 랙마운트 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958060267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ-6 스피커 150W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960014436) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FH-02S** | **헤드셋 마이크 스킨컬러** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960012032) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FCS-30W** | **천장형 실링 스피커 30W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958061983) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

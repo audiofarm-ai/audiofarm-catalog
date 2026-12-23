@@ -317,7 +317,7 @@
 | **MYFIX** | **AP-12** | 프로 음향 마이크 | 안테나 스플리터, 500MHz-1GHz | 242,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960940083) |
 | **MYFIX** | **AB-10** | 프로 음향 마이크 | 안테나 브라켓 _ 벽부형 | 25,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960940648) |
 | **MYFIX** | **AB-20** | 프로 음향 마이크 | 안테나 브라켓 _ 롱 벽부형 또는 스탠드 타입 | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941099) |
-| **ALTO** | **TS112C** | 스피커 · PA 시스템 | 1200W 피크/600W RMS, 12인치 서브+2.75인치 x8 컬럼, 블루투스, 전용 가방 포함 | 930,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941731) |
+| **ALTO** | **TS112C** | 스피커 · PA 시스템 | 1200W 피크/600W RMS, 12인치 서브+2.75인치 x8 컬럼, 블루투스, 전용 가방 포함 | 940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960941731) |
 | **MYFIX** | **AD-5** | 영상 · AV 장비 | 안테나 동축 케이블 5M 50 | 36,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960942416) |
 | **MYFIX** | **AO-50** | 영상 · AV 장비 | 안테나 동축 연장케이블 RG-58 50 / 0.5m | 26,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943060) |
 | **MYFIX** | **AD-15** | 영상 · AV 장비 | 안테나 동축 케이블 15M 50 | 73,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960943567) |

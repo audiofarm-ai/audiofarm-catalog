@@ -144,7 +144,7 @@
 | **Powersoft** | **UNICA 8M 2K8** | 디지털/가전 > 음향가전 > 리시버/앰프 | 9,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960718170) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 4T** | 디지털/가전 > 음향가전 > 리시버/앰프 | 21,340,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960718593) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 8M 1K8** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960719267) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Ottocanali 12K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 10,950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960719722) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Ottocanali 12K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 10,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960719722) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 8T** | 디지털/가전 > 음향가전 > 리시버/앰프 | 17,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960720231) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 4L 16K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 15,810,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960720927) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WMP SQUARE LEVEL Black** | 디지털/가전 > 음향가전 > 방송음향기기 | 139,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960721341) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

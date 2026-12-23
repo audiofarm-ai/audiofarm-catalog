@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-23",
-    "count":  755,
+    "count":  756,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11902,6 +11902,21 @@
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13971672287",
                          "summary":  "XGA 1024x768 · 투사비 0.616 단초점 · HDMI 2 · 내장 스피커 16W",
+                         "tags":  [
+                                      "단초점프로젝터",
+                                      "영상투사기"
+                                  ]
+                     },
+                     {
+                         "brand":  "뷰소닉",
+                         "model":  "ViewSonic HCW81 LED 단초점 프로젝터 WXGA",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1500000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13971673098",
+                         "summary":  "WXGA 1280x800 · LED 광원 · 투사비 0.49 단초점 · 4코너 조정",
                          "tags":  [
                                       "단초점프로젝터",
                                       "영상투사기"

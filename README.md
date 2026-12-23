@@ -358,7 +358,7 @@
 | **MYFIX** | **Stage215** | 스피커 · PA 시스템 | 스택형 액티브 스피커(Bluetooth, USB play, FIR필터, DSP장착) / Sub: 2EAx15", MF: 6EAx5.5", HF: 2EAx1.36", RMS | 968,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960989546) |
 | **MYFIX** | **FM-212A** | 프로 음향 마이크 | 충전식 포터블 액티브 스피커(무선마이크2개, Bluetooth, USB play) / Sub 12" Woofer, RMS200W, 배터리 12시간, UHF무선마이크2, B | 1,034,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960990445) |
 | **MYFIX** | **MD-206A** | 프로 음향 마이크 | 충전식 포터블 액티브 스피커(무선마이크1개, Bluetooth, USB play) / Sub 6.5" HF: 2EA x 2", RMS60W, 배터리 12시간, UHF무선마 | 76,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960991690) |
-| **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 특수 자재 · AV 장비 | 벽부형 브라켓(AC전용) | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960996864) |
+| **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 특수 자재 · AV 장비 | 벽부형 브라켓(AC전용) | 165,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960996864) |
 | **MYFIX** | **마이픽스 AC Bridge Bracket 연결 브라켓** | 특수 자재 · AV 장비 | 연결 브라켓(AC전용) | 32,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960997389) |
 | **MYFIX** | **X-CUBE** | 스피커 · PA 시스템 | 설치용 하이파이 패시브 스피커 (국내 하이파이 제작업체와 콜라보 제작) / 50W, 4ohm, full range speaker | 43,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960999088) |
 | **MYFIX** | **WA-R8T** | 스피커 · PA 시스템 | 실외용 코액시얼 방수 스피커 (하이 임피던스 전용) / 8" / 100V, 15W 320 x 340 x 240mm, 5.3kg | 363,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961002740) |

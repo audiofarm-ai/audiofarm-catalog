@@ -490,7 +490,7 @@
 | **Seetronic** | **MP3X-B** | 특수 자재 · AV 장비 | 6.35 스테레오 플러그 블랙 · 용도 케이블 제작용 폰 플러그 · 제조사 Seetronic · 판매 단위 1개 | 5,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961153240) |
 | **SoundKing** | **BA4600** | 믹서 · 단테 I/O | 4채널 · 600W@8Ω · 900W@4Ω · XLR/SPEAKON | 1,320,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961153995) |
 | **Seetronic** | **MT380** | 스피커 · PA 시스템 | RCA 플러그 블랙 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC | 4,720원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961154544) |
-| **SoundKing** | **BD2300** | 믹서 · 단테 I/O | 2채널 · 300W@8Ω · 450W@4Ω · Ravenna DSP AES67 | 925,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961155366) |
+| **SoundKing** | **BD2300** | 믹서 · 단테 I/O | 2채널 · 300W@8Ω · 450W@4Ω · Ravenna DSP AES67 | 935,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961155366) |
 | **Seetronic** | **MT380-2** | 스피커 · PA 시스템 | RCA 플러그 레드 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC | 4,720원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961155932) |
 | **SoundKing** | **BD2500** | 믹서 · 단테 I/O | 2채널 · 500W@8Ω · 750W@4Ω · Ravenna DSP AES67 | 980,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961157059) |
 | **Seetronic** | **MT390** | 스피커 · PA 시스템 | RCA 플러그 블랙 금접점 · 정격 전압 < 50 V · 접촉 저항 subject on mating connector · 내전압 1500 V DC | 5,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961157825) |

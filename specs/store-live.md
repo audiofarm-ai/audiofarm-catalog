@@ -138,7 +138,7 @@
 | **Powersoft** | **파워소프트 Duecanali 6404 DSP 2채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,970,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960699633) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **X4L DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 25,150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960700874) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **파워소프트 Quattrocanali 1204 DSP 4채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 3,950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960701451) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Duecanali 6404 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,820,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960716658) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Duecanali 6404 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960716658) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 8M 8K8** | 디지털/가전 > 음향가전 > 리시버/앰프 | 12,640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960717230) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 8M 4K8** | 디지털/가전 > 음향가전 > 리시버/앰프 | 10,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960717732) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 8M 2K8** | 디지털/가전 > 음향가전 > 리시버/앰프 | 9,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960718170) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

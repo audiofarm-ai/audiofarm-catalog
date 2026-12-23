@@ -453,7 +453,7 @@
 | **SoundKing** | **BA2500** | 디지털/가전 > 음향가전 > 리시버/앰프 | 760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961145972) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 536,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961146683) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MP2X** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961147185) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **BA21200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961147876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **BA21200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961147876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 262,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961148467) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MP3RX-BG** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 8,240원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961149507) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA4300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961150273) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

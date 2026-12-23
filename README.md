@@ -212,7 +212,7 @@
 | **Powersoft** | **Quattrocanali 2404 DSP+** | 믹서 · 단테 I/O | 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU | 5,230,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960739690) |
 | **Powersoft** | **X4 DSP+ETH** | 믹서 · 단테 I/O | 4채널 · 5,200W@2Ω/ch · 1RU · DSP + Ethernet · 삼상 전원 대응 | 13,550,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960740201) |
 | **Powersoft** | **T604 DSP+D** | 믹서 · 단테 I/O | 4채널 · 총 6000W · 1500W/ch @ 4Ω · 1250W/ch @ 8Ω · DSP · Dante | 7,290,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960740855) |
-| **Powersoft** | **Mezzo 324 A+** | 믹서 · 단테 I/O | 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · AES67 | 2,310,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960741472) |
+| **Powersoft** | **Mezzo 324 A+** | 믹서 · 단테 I/O | 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · AES67 | 2,320,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960741472) |
 | **Powersoft** | **VERSO GATEWAY** | 믹서 · 단테 I/O | 1/2 RU, 듀얼 기가비트 LAN, PoE, 12GB 스토리지, 최대 200대 앰프 | 1,080,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960741915) |
 | **Powersoft** | **Quattrocanali 4804 DSP** | 믹서 · 단테 I/O | 4채널 · 총 4800W · 채널당 1200W@8Ω · 1200W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 6,440,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960742605) |
 | **Powersoft** | **Mezzo 324 A** | 믹서 · 단테 I/O | 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP | 1,760,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960743098) |

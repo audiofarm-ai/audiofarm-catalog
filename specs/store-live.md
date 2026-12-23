@@ -124,7 +124,7 @@
 | **HMH** | **SQ-6 스피커 150W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960014436) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FH-02S** | **헤드셋 마이크 스킨컬러** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960012032) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FCS-30W** | **천장형 실링 스피커 30W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958061983) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ARENA** | **EXZ-15P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958062621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ARENA** | **EXZ-15P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958062621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SQ50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960015955) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **GD70 유선 보컬 마이크** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960016706) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **AVA056 마이크 하드케이스 세트** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 340,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958064516) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

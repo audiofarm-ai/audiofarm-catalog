@@ -79,7 +79,7 @@
 | **E&W** | **AMS-001B** | 스피커 · PA 시스템 | 강철 스탠드 · 설치높이 1050~2100mm · 길이 990mm | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003435) |
 | **E&W** | **SS-3U** | 특수 자재 · AV 장비 | 3U 랙선반 · 깊이 350mm · 블랙 | 39,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003865) |
 | **E&W** | **SS-2U** | 특수 자재 · AV 장비 | 2U 조립형 랙선반 · 깊이 350mm · 블랙 | 34,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004233) |
-| **E&W** | **KR-12UF** | 특수 자재 · AV 장비 | 12U · 앞뒤문 없음 · 바퀴 있음 · 실내설치용 | 240,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004765) |
+| **E&W** | **KR-12UF** | 특수 자재 · AV 장비 | 12U · 앞뒤문 없음 · 바퀴 있음 · 실내설치용 | 250,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004765) |
 | **E&W** | **PAS-1200** | 스피커 · PA 시스템 | 충전식 이동형 · 12인치 우퍼 · 무선 핸드마이크 · 유선마이크 사용 가능 | 2,490,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958005650) |
 | **E&W** | **PAS-800** | 스피커 · PA 시스템 | 250W 출력 · 무선 1개 · 블루투스 · USB/SD 재생 | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958006746) |
 | **E&W** | **GM-600** | 프로 음향 마이크 | 구즈넥 콘덴서 · 600mm · 단일지향성 · 50Hz-20kHz · 상태표시 LED | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958007140) |

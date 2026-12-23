@@ -25,7 +25,7 @@
 | **Electro-Voice** | **PXM-12MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236836) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE30M** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957950676) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957951495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **JTS** | **SIEM-111** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,830,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957986586) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **JTS** | **SIEM-111** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957986586) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **CM-502WT** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957987012) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **US-36G2** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957987944) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **RU8012DB** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957989542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

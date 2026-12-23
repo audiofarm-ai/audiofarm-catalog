@@ -106,7 +106,7 @@
 | **E&W** | **FC-2500 4채널 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958045871) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **HM205R** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 900,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958046483) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **RD4UA** | 디지털/가전 > 음향가전 > 방송음향기기 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960006737) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HMH** | **M10** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958047504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HMH** | **M10** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958047504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIPRO** | **ACT-5814A** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958048698) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **PL-AUDIO** | **F151PRO** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958049331) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **RD3UA** | 디지털/가전 > 음향가전 > 방송음향기기 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960005970) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

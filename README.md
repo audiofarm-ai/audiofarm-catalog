@@ -791,6 +791,7 @@
 | **뷰소닉** | **ViewSonic KL80HD-ST 레이저 단초점 FHD** | 특수 자재 · AV 장비 | Full HD 1920x1080 · 레이저 광원 · 투사비 0.5 단초점 · HDMI 2 | 2,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971673892) |
 | **뷰소닉** | **ViewSonic LS860WU 레이저 프로젝터 WUXGA** | 특수 자재 · AV 장비 | 5,000 ANSI · WUXGA 1920x1200 · 레이저 광원 · HDBaseT · 렌즈 시프트 | 10,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971675247) |
 | **뷰소닉** | **ViewSonic LSC600WU-ST 레이저 단초점 WUXGA** | 특수 자재 · AV 장비 | 6,000 ANSI · WUXGA 1920x1200 · 3LCD 레이저 · 투사비 0.44 단초점 | 5,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971675902) |
+| **뷰소닉** | **ViewSonic TS49W 단초점 프로젝터 WXGA** | 특수 자재 · AV 장비 | WXGA 1280x800 · 투사비 0.52 단초점 · HDMI 2 · 내장 스피커 16W | 1,300,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971682216) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

@@ -722,7 +722,7 @@
 - [BELDEN 벨덴 50979 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤 스피커 · PA 시스템 (750,200원)](https://smartstore.naver.com/audiofarm/products/13962257845): 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤 특수 자재 · AV 장비 (1,530,000원)](https://smartstore.naver.com/audiofarm/products/13962258350): 4C(4심), 127가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [BELDEN 벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 150M 1롤 영상 · AV 장비 (332,200원)](https://smartstore.naver.com/audiofarm/products/13962259000): 50Ω, RG-58A/U, 20AWG, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2
-- [BELDEN 벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤 영상 · AV 장비 (653,300원)](https://smartstore.naver.com/audiofarm/products/13962259542): 50Ω, RG-58A/U, 20AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
+- [BELDEN 벨덴 8219 50옴 RG-58A/U 20AWG 안테나 동축 300M 1롤 영상 · AV 장비 (663,300원)](https://smartstore.naver.com/audiofarm/products/13962259542): 50Ω, RG-58A/U, 20AWG, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2
 - [MACKIE 맥키 Big Knob Studio Plus 모니터 컨트롤러 스피커 · PA 시스템 (720,000원)](https://smartstore.naver.com/audiofarm/products/13962260073): Choose between 4 sources 및 3 모니터 pairs · 유연한 2x4 USB 녹음 interface · 고해상도 192kHz / 24-bit 녹음 및 재생
 - [MACKIE 맥키 ShowBox & Thump GO Battery (GB-100) 특수 자재 · AV 장비 (152,000원)](https://smartstore.naver.com/audiofarm/products/13962260670): 최대 12 시간 사용 시간 · ShowBox 및 Thump GO · Identical 배터리 포함 · ProFX10 GO
 - [MACKIE 맥키 Thrash GO Spare Battery (GB-200) 교체식 믹서 · 단테 I/O (152,000원)](https://smartstore.naver.com/audiofarm/products/13962261316): 충전식 교체용 배터리 용 Thrash212 GO 배터리-파워드 오디오 믹서 · 최대 10 시간 사용 시간 · Thrash212 GO · 최대 6 시간 사용 시간

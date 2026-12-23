@@ -498,7 +498,7 @@
 | **Seetronic** | **SAC3MPB-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961175928) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA048** | 디지털/가전 > 음향가전 > 방송음향기기 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961176546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3MPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 12,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961177064) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **AI520** | 디지털/가전 > 음향가전 > 방송음향기기 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961177941) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **AI520** | 디지털/가전 > 음향가전 > 방송음향기기 | 400,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961177941) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **AM413** | 디지털/가전 > 음향가전 > 방송음향기기 | 71,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961179124) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAUSB-W-B** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961179934) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **AM418** | 디지털/가전 > 음향가전 > 방송음향기기 | 69,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961180771) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

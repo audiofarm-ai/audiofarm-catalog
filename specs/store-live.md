@@ -97,7 +97,7 @@
 | **E&W** | **EX-4595 조 단위** | 디지털/가전 > 음향가전 > 방송음향기기 | 800,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960004468) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **BGM-200 BGM 앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958040991) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **AD4595** | 디지털/가전 > 음향가전 > 방송음향기기 | 600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960003018) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **KODE** | **EZX-12P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958042214) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **KODE** | **EZX-12P** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958042214) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **RF-1UA 1U 랙 선반** | 디지털/가전 > 음향가전 > 방송음향기기 | 29,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960011311) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **CL-800 파워앰프** | 디지털/가전 > 음향가전 > 리시버/앰프 | 900,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958043339) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **TMS-35** | 디지털/가전 > 음향가전 > 방송음향기기 | 49,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960007475) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

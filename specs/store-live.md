@@ -166,7 +166,7 @@
 | **Powersoft** | **Quattrocanali 1204 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960729497) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **UNICA 4L 9K4** | 디지털/가전 > 음향가전 > 리시버/앰프 | 11,460,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960730123) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WMP DECORA LEVEL BK+WH** | 디지털/가전 > 음향가전 > 방송음향기기 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960730813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Mezzo 604 AD** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960731366) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Mezzo 604 AD** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960731366) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WMP DECORA 4POS SELECTOR BK+WH** | 디지털/가전 > 음향가전 > 방송음향기기 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960731927) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **X8 DSP+ETH** | 디지털/가전 > 음향가전 > 리시버/앰프 | 21,720,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960732373) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Quattrocanali 2404 DSP** | 디지털/가전 > 음향가전 > 리시버/앰프 | 4,940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960732890) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

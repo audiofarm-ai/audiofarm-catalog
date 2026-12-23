@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-21** · 총 **836종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-23** · 총 **754종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -359,7 +359,7 @@
 | **MYFIX** | **BXP-310** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,068,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961020739) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **BXP-510** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,288,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961021669) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **SM-16** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,838,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961022399) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **AT-8080** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,266,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961023088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **AT-8080** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961023088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **DAP-4080** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,816,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961023952) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-840** | 디지털/가전 > 음향가전 > 방송음향기기 | 859,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961024583) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-2201** | 디지털/가전 > 음향가전 > 방송음향기기 | 551,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961025062) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -742,13 +742,6 @@
 | **FLAMMAN** | **플라만 FDI-ONE 다이렉트박스** | 디지털/가전 > 음향가전 > 방송음향기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966761797) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FDI-TWO 다이렉트박스** | 디지털/가전 > 음향가전 > 방송음향기기 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966762542) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FPW-48V 팬텀전원공급기** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 79,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966763088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 MCF-1.5M XLR 마이크케이블 1.5M** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 15,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966763638) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 MCF-5.0M XLR 마이크케이블 5M** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 20,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966764149) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 MCF-10.0M XLR 마이크케이블 10M** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 25,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966765037) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FBS-100B 마이크스탠드** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 80,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966765651) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FBS-200B 마이크스탠드** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 82,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966766197) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMT-002 모니터스피커스탠드** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 50,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966766664) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FPS-005B 스피커스탠드** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 50,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966767243) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FCE-20W 실링스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 150,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966767900) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FCE-30W/B 실링스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966768402) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FCE-80W 실링스피커** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966768968) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -765,82 +758,7 @@
 | **FLAMMAN** | **플라만 FPS-40 Max 40W 패션스피커 1개** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966775638) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FPS-120 Max 120W 패션스피커 1개** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966776211) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 SL-610 순차전원공급기** | 디지털/가전 > 음향가전 > 방송음향기기 | 380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966776756) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMC-4U 4U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 385,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966777268) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMC-6U 6U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 429,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966777795) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMC-9U 9U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966778259) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMC-12U 12U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 616,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966778812) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMC-16U 16U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 682,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966779492) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMC-20U 20U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 748,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966780369) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FDJ-12U 12U DJ케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 726,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966781188) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FDJ-16U 16U DJ케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 792,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966782012) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMF-4U 4U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966782813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMF-6U 6U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966783502) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMF-9U 9U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 418,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966784188) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMF-12U 12U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 462,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966784963) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMF-16U 16U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 495,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966785677) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMF-20U 20U 콤바인케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 539,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966786416) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-2U 2U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966787100) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-4U 4U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966787814) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-6U 6U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966788728) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-8U 8U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966789477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-10U 10U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 480,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966790130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-12U 12U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966790752) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-16U 16U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966791305) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAC-20U 20U 앰프랙케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 650,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966791821) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAF-4U 4U 인스톨케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 220,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966792355) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAF-6U 6U 인스톨케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966792872) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAF-9U 9U 인스톨케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966793483) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAF-12U 12U 인스톨케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966794238) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAF-16U 16U 인스톨케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 330,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966794929) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAF-20U 20U 인스톨케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966795459) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-4U 4U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 330,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966796452) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-6U 6U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966797006) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-9U 9U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966797643) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-12U 12U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 400,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966798269) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-16U 16U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 450,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966798919) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-20U 20U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966799579) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FAFC-24U 24U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966800297) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMFC-6U 6U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966801052) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMFC-9U 9U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 520,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966801618) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMFC-12U 12U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 570,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966802260) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMFC-16U 16U 아크릴도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 630,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966803027) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FEC-2U 2U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966803552) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FEC-4U 4U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966804054) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FEC-6U 6U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966804721) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FEC-8U 8U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 350,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966805222) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FEC-10U 10U 이펙터케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 370,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966805892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FLC-2U 2U 슬라이딩도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966806448) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FLC-4U 4U 슬라이딩도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 400,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966806966) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FLC-6U 6U 슬라이딩도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 410,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966807608) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FLC-9U 9U 슬라이딩도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966808137) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FLC-12U 12U 슬라이딩도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 630,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966808769) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FLC-16U 16U 슬라이딩도어케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 670,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966809374) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FJC-001 잡자재케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 583,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966809960) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FJC-002 잡자재케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 638,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966810697) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FJC-004 잡자재케이스** | 디지털/가전 > 음향가전 > 방송음향기기 | 473,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966811463) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-M12U 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 330,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966812117) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-X32 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966812909) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-X32CP 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966813576) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-X32PRO 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966814253) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-WING 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966814813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-WINGCP 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966815719) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-M32 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966816433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-M32R 믹서케이스** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966817049) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FWC-4U 4U 무선마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 250,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966817644) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FWC-6U 6U 무선마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 270,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966818280) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-ONE 마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 35,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966819013) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-12 마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 220,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966819772) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-16 마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966820480) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMX-24 마이크케이스** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966821306) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FL-Dolly 구루마** | 디지털/가전 > 음향가전 > 방송음향기기 | 110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966822202) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FL2-Dolly 구루마** | 디지털/가전 > 음향가전 > 방송음향기기 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966822756) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMG-001 랙공판넬** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966823295) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FMG-002 랙공판넬** | 디지털/가전 > 음향가전 > 방송음향기기 | 9,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966823720) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FS-001 랙선반** | 디지털/가전 > 음향가전 > 방송음향기기 | 33,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966830834) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FS-002 랙선반** | 디지털/가전 > 음향가전 > 방송음향기기 | 39,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966831754) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FSL-002 슬라이딩선반** | 디지털/가전 > 음향가전 > 방송음향기기 | 90,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966832357) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **FLAMMAN** | **플라만 FSL-003 슬라이딩선반** | 디지털/가전 > 음향가전 > 방송음향기기 | 95,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966833196) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **EFUN** | **이펀 EL-YPS626U 6200lm 단초점 레이저 프로젝터 설치비 포함** | 디지털/가전 > 음향가전 > 방송음향기기 | 6,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966915774) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **EFUN** | **이펀 EL-YPS626U 6200lm 단초점 레이저 프로젝터 설치비 포함** | 디지털/가전 > 영상가전 > 프로젝터 > LCoS/기타 | 6,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13966915774) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

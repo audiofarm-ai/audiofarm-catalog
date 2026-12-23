@@ -75,7 +75,7 @@
 | **JBL** | **AS3** | 프로 음향 마이크 | 2채널 UHF · 핸드형 2개 · 충전식 수신기 최대 6시간 · 6.3mm 출력 | 209,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998098) |
 | **미가엘** | **ES10** | 특수 자재 · AV 장비 | 7인치 LCD · HDMI 출력 · 복음성가 2,550곡 확장팩 · 오케스트라 반주 · 리모컨 포함 | 1,080,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998536) |
 | **미가엘** | **E9S** | 특수 자재 · AV 장비 | 7인치 터치 LCD · HDMI · 찬송가 1,761곡 · 복음성가 1,550곡 · 190x130x30mm | 880,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13957998950) |
-| **E&W** | **MIC-2** | 프로 음향 마이크 | T자형 붐 · 접이식 · 최대 170cm · 2kg | 90,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958002892) |
+| **E&W** | **MIC-2** | 프로 음향 마이크 | T자형 붐 · 접이식 · 최대 170cm · 2kg | 100,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958002892) |
 | **E&W** | **AMS-001B** | 스피커 · PA 시스템 | 강철 스탠드 · 설치높이 1050~2100mm · 길이 990mm | 49,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003435) |
 | **E&W** | **SS-3U** | 특수 자재 · AV 장비 | 3U 랙선반 · 깊이 350mm · 블랙 | 39,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958003865) |
 | **E&W** | **SS-2U** | 특수 자재 · AV 장비 | 2U 조립형 랙선반 · 깊이 350mm · 블랙 | 34,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958004233) |

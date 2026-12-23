@@ -544,7 +544,7 @@
 | **Seetronic** | **SE8FDYH-03** | 특수 자재 · AV 장비 | RJ45 D형 패널 IP65 피드스루 · 연결 방식 RJ45 · 성별(암/수) Female · 접촉 저항 < 10 mΩ | 24,960원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961188961) |
 | **Seetronic** | **SE8MC-B-1-NEW** | 특수 자재 · AV 장비 | RJ45 이더콘 케이블 커넥터 블랙 · 연결 방식 RJ45 · 성별(암/수) Male · 적용 케이블 외경 5-7mm | 5,160원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961189672) |
 | **Seetronic** | **SL4FXX-PRO** | 스피커 · PA 시스템 | 스피커 4극 케이블 커넥터 30A · 연결 방식 Speaker · 성별(암/수) Female · 정격 전류 32A rms | 11,760원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961190684) |
-| **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 150m · IP65 | 3,085,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961191525) |
+| **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 150m · IP65 | 3,095,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961191525) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 2m · IP65 | 936,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961192359) |
 | **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM4 멀티모드 · 2m · IP65 | 940,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193103) |
 | **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · 싱글모드 · 2m · IP65 | 933,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193906) |

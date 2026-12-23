@@ -62,7 +62,7 @@
 | **SHURE** | **ULXD4** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,850,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008984) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **ULXD2** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958009479) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SOUNDSATION** | **PSQ-250** | 디지털/가전 > 음향가전 > 방송음향기기 | 540,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958010220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SHURE** | **ULXD1** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958010669) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SHURE** | **ULXD1** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,400,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958010669) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS410** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 610,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958011392) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **QLXD1** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 800,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958011905) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **P3RA** | 디지털/가전 > 음향가전 > 방송음향기기 | 960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958012574) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -429,7 +429,7 @@
 | **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,268,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961129091) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-MC-02** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961129977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **HE-81** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 650,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961130868) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 629,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961131904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 639,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961131904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-MPAB** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961132593) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **FP208** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 353,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961133301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-MPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961133876) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

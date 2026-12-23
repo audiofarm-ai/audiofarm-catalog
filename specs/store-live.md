@@ -523,7 +523,7 @@
 | **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 933,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961193906) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 디지털/가전 > PC부품 > PC케이블 > 광케이블 | 4,275,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961194566) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **CNAC-FPX-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,740원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961196534) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **HD-SDI** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 710,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205781) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **HD-SDI** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 720,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961205781) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAHDMI-W** | 디지털/가전 > 영상가전 > 영상가전액세서리 > 기타액세서리 | 25,180원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961199557) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCSF3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961201126) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SCSM3** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,060원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961202432) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

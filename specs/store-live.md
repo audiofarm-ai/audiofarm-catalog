@@ -349,7 +349,7 @@
 | **MYFIX** | **PM-250** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,507,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961011898) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PM-350** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,815,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961012757) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **PS-120** | 디지털/가전 > 음향가전 > 방송음향기기 | 748,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961013633) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **PS-240** | 디지털/가전 > 음향가전 > 방송음향기기 | 848,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961014327) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **PS-240** | 디지털/가전 > 음향가전 > 방송음향기기 | 858,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961014327) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **RM-80** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,343,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961014999) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FX-312** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,089,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961015719) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FX-306** | 디지털/가전 > 음향가전 > 오디오믹서 | 726,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961016539) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

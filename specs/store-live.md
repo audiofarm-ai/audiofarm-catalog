@@ -489,7 +489,7 @@
 | **Seetronic** | **IP65** | 디지털/가전 > 음향가전 > 방송음향기기 | 18,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961198176) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **MIX02-AU** | 디지털/가전 > 음향가전 > 오디오믹서 | 176,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961170621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3MPA** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961171212) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **MIX04-AU** | 디지털/가전 > 음향가전 > 오디오믹서 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961172239) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **MIX04-AU** | 디지털/가전 > 음향가전 > 오디오믹서 | 198,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961172239) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3MPA-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961172741) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **CXA046** | 디지털/가전 > 음향가전 > 방송음향기기 | 119,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961173500) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3MPB** | 디지털/가전 > 음향가전 > 방송음향기기 | 7,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961174090) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

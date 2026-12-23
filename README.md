@@ -375,7 +375,7 @@
 | **MYFIX** | **PM-120** | 특수 자재 · AV 장비 | RMS 215W, 6 zone, FM, Bluetooth, USB/SD | 1,155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961011345) |
 | **MYFIX** | **PM-250** | 특수 자재 · AV 장비 | RMS 550W, 6 zone, FM, Bluetooth, USB/SD | 1,507,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961011898) |
 | **MYFIX** | **PM-350** | 특수 자재 · AV 장비 | RMS 850W, 6 zone, FM, Bluetooth, USB/SD | 1,815,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961012757) |
-| **MYFIX** | **PS-120** | 특수 자재 · AV 장비 | RMS 120W, 2 zone, FM, Bluetooth, USB/SD | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961013633) |
+| **MYFIX** | **PS-120** | 특수 자재 · AV 장비 | RMS 120W, 2 zone, FM, Bluetooth, USB/SD | 748,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961013633) |
 | **MYFIX** | **PS-240** | 특수 자재 · AV 장비 | RMS 240W, 2 zone, FM, Bluetooth, USB/SD | 848,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961014327) |
 | **MYFIX** | **RM-80** | 특수 자재 · AV 장비 | 8 channel, with rack mount | 1,343,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961014999) |
 | **MYFIX** | **FX-312** | 프로 음향 마이크 | 12채널 Mixer (랙날개 포함) / 10Mic 콤보짹, 개별 팬텀, 2AUX SEND, 2 MAIN OUT, 1 MONO OUT / 향상된 DSP, 그래픽이퀄라이져, | 1,089,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961015719) |

@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-23",
-    "count":  758,
+    "count":  759,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11948,6 +11948,21 @@
                                       "WUXGA",
                                       "영상투사기",
                                       "레이저프로젝터"
+                                  ]
+                     },
+                     {
+                         "brand":  "뷰소닉",
+                         "model":  "ViewSonic LSC600WU-ST 레이저 단초점 WUXGA",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  5000000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13971675902",
+                         "summary":  "6,000 ANSI · WUXGA 1920x1200 · 3LCD 레이저 · 투사비 0.44 단초점",
+                         "tags":  [
+                                      "WUXGA",
+                                      "단초점프로젝터"
                                   ]
                      }
                  ]

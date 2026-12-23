@@ -73,7 +73,7 @@
 | **MIDAS** | **M32** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **SM58S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015497) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX315** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 458,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **JTS** | **ST-5000T** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 380,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958016446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **JTS** | **ST-5000T** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958016446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX312** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 695,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017072) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **Tio1608-D2** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX310** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 486,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017862) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

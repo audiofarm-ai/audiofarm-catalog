@@ -459,7 +459,7 @@
 | **SoundKing** | **BA4300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961150273) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5200UP 2심 16AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 179,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961150996) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MP3X** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961151875) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **BA4450** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961152512) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **BA4450** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961152512) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MP3X-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153240) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MT380** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961154544) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

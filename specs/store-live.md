@@ -85,7 +85,7 @@
 | **TURBOSOUND** | **TCI53-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958021495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **베링거 WING RACK 디지털믹서 48채널 랙형** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022107) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **TURBOSOUND** | **TCI52-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958022575) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Behringer** | **베링거 WING BK 블랙 디지털믹서 48채널** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,110,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958023048) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Behringer** | **베링거 WING BK 블랙 디지털믹서 48채널** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958023048) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **TURBOSOUND** | **TCI32-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958023441) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **X32** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,050,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958026441) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CG-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958024645) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

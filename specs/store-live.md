@@ -77,7 +77,7 @@
 | **ALTO** | **TX312** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 695,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017072) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **Tio1608-D2** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX310** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 486,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958017862) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **YAMAHA** | **DM3** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,860,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958018465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **YAMAHA** | **DM3** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,870,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958018465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Alto** | **ALTO TX308** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 404,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958018900) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **S32** | 디지털/가전 > 음향가전 > 방송음향기기 | 895,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958019417) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Allen&Heath** | **CQ-20B** | 디지털/가전 > 음향가전 > 오디오믹서 | 1,723,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958020309) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -22,7 +22,7 @@
 | **HELVIA** | **PSQ200NET** | 디지털/가전 > 음향가전 > 방송음향기기 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13952090770) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIPRO** | **ACT5801** | 프로 AV · 음향 장비 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947798134) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **헬비아 SONIX 4800F DSP 스피커프로세서 4in 8out** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236104) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Electro-Voice** | **PXM-12MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,138,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236836) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Electro-Voice** | **PXM-12MP** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,148,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13955236836) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE30M** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,470,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957950676) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Electro-Voice** | **EVOLVE50** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 4,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957951495) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **SIEM-111** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,840,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957986586) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -719,7 +719,7 @@
 | **MYFIX** | **VC-06** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962283820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-100** | 디지털/가전 > 음향가전 > 방송음향기기 | 198,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962284431) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-12** | 디지털/가전 > 음향가전 > 방송음향기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962284972) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **VC-24** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962285621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **VC-24** | 디지털/가전 > 음향가전 > 방송음향기기 | 165,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962285621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288071) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200W 우드 3-WAY 액티브 컬럼어레이 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288642) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 STRATOS 8000 3-WAY 액티브 포터블 1조** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 5,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962289285) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

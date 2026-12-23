@@ -571,7 +571,7 @@
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,659,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218088) |
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 546,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218892) |
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,797,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961219619) |
-| **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 592,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961220144) |
+| **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 602,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961220144) |
 | **BELDEN** | **벨덴 9841 RS통신 DMX 조명 케이블 300M 1롤** | 특수 자재 · AV 장비 | RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 860,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961220731) |
 | **BELDEN** | **벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤** | 특수 자재 · AV 장비 | RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,019,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961221372) |
 | **MACKIE** | **Mix5** | 믹서 · 단테 I/O | 1 Mic/Line Input 및 2 스테레오 Line Inputs · 2-Band EQ · 5-채널 컴팩트 믹서 · proven 고헤드룸, 저노이즈 성능 · 1 마이크/line 입력 | 138,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961222034) |

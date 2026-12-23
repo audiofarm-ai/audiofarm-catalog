@@ -547,7 +547,7 @@
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 150m · IP65 | 3,095,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961191525) |
 | **Seetronic** | **SOM-SOM-2CH-OM3-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM3 멀티모드 · 2m · IP65 | 946,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961192359) |
 | **Seetronic** | **SOM-SOM-2CH-OM4-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · OM4 멀티모드 · 2m · IP65 | 950,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193103) |
-| **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · 싱글모드 · 2m · IP65 | 933,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193906) |
+| **Seetronic** | **SOM-SOM-2CH-SM-5A-2-B-2** | 특수 자재 · AV 장비 | SO2M · 2CH · 싱글모드 · 2m · IP65 | 943,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961193906) |
 | **Seetronic** | **SOM-SOM-4CH-OM3-5A-150-R-2** | 특수 자재 · AV 장비 | SO2M · 4CH · OM3 멀티모드 · 150m · IP65 | 4,285,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961194566) |
 | **Seetronic** | **CNAC-FPX-20** | 특수 자재 · AV 장비 | SAC3FPX-20 전용 방수 커버 · 1개 | 2,740원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961196534) |
 | **BELDEN** | **HD-SDI** | 영상 · AV 장비 | HD-SDI, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 720,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961205781) |

@@ -36,7 +36,7 @@
 | **E&W** | **PR12A** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 590,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957992021) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **DM3S** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,426,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957992578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **AUDIX** | **ADX51** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 373,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993047) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **AUDIX** | **D6X** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 488,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **AUDIX** | **D6X** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 498,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **AVA-0620** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993878) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **ZEUS604X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957994323) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **EPX-2000** | 디지털/가전 > 음향가전 > 오디오믹서 | 690,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957994886) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

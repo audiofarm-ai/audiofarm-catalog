@@ -55,7 +55,7 @@
 | **E&W** | **KR-12UF** | 디지털/가전 > 음향가전 > 방송음향기기 | 240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958004765) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **PAS-1200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958005650) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **PAS-800** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958006746) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **GM-600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007140) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **GM-600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007140) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **NC-800** | 디지털/가전 > 음향가전 > 방송음향기기 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007506) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **CDP-1000** | 디지털/가전 > 음향가전 > CD플레이어 | 300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **CM-300** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -226,7 +226,7 @@
 | **Powersoft** | **Mezzo 602 A** | 믹서 · 단테 I/O | 2채널 · 총 600W · 채널당 300W @ 4Ω · 70V 300W/100V 250W · 내장 DSP | 1,950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960747612) |
 | **Powersoft** | **T902 DSP+D** | 믹서 · 단테 I/O | 2채널 · 총 8000W · 3200W/ch @ 4Ω · 1800W/ch @ 8Ω · DSP · Dante | 7,660,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960748092) |
 | **Powersoft** | **Quattrocanali 8804 DSP** | 믹서 · 단테 I/O | 4채널 · 총 9600W · 채널당 1600W@8Ω · 2400W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU | 7,800,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960748631) |
-| **Powersoft** | **Mezzo 322 AD** | 믹서 · 단테 I/O | 2채널 · 총 320W · 채널당 160W @ 4Ω · 70V 160W/100V 160W · 내장 DSP · Dante/AES67 | 1,940,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960749175) |
+| **Powersoft** | **Mezzo 322 AD** | 믹서 · 단테 I/O | 2채널 · 총 320W · 채널당 160W @ 4Ω · 70V 160W/100V 160W · 내장 DSP · Dante/AES67 | 1,950,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960749175) |
 | **Powersoft** | **T902 A** | 믹서 · 단테 I/O | 2채널 · 총 8000W · 3200W/ch @ 4Ω · 1800W/ch @ 8Ω · DSP | 7,070,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960749815) |
 | **Powersoft** | **Mezzo 322 A+** | 믹서 · 단테 I/O | 2채널 · 총 320W · 채널당 160W @ 4Ω · 70V 160W/100V 160W · 내장 DSP · AES67 | 1,880,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960750332) |
 | **Powersoft** | **T602 DSP+D** | 믹서 · 단테 I/O | 2채널 · 총 6000W · 2500W/ch @ 4Ω · 1300W/ch @ 8Ω · DSP · Dante | 6,210,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960750808) |

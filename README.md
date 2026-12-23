@@ -727,7 +727,7 @@
 | **BELDEN** | **벨덴 4694R 12G 4K UHD 4.6C 동축 케이블 300M 1롤** | 영상 · AV 장비 | 12G, 4K UHD, 4.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,314,500원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254274) |
 | **BELDEN** | **벨덴 4731R 12G 4K UHD 7C 동축 케이블 차폐 300M 1롤** | 영상 · AV 장비 | 12G, 4K UHD, 7C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 3,289,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962254801) |
 | **BELDEN** | **벨덴 4855R 12G 4K UHD 2.6C 동축 케이블 300M 1롤** | 영상 · AV 장비 | 12G, 4K UHD, 2.6C, 동축 차폐율 95% 이상, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 891,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962255604) |
-| **BELDEN** | **벨덴 50977 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 492,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962256274) |
+| **BELDEN** | **벨덴 50977 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 502,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962256274) |
 | **BELDEN** | **벨덴 50978 4심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 4C(4심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 823,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962257033) |
 | **BELDEN** | **벨덴 50979 2심 2.5sqmm 77가닥 플렉시블 스피커 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 77가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 740,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962257845) |
 | **BELDEN** | **벨덴 50980 4심 4.0sqmm 127가닥 플렉시블 100M 1롤** | 특수 자재 · AV 장비 | 4C(4심), 127가닥, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,520,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962258350) |

@@ -58,7 +58,7 @@
 | **E&W** | **GM-600** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007140) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **NC-800** | 디지털/가전 > 음향가전 > 방송음향기기 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958007506) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **CDP-1000** | 디지털/가전 > 음향가전 > CD플레이어 | 300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **CM-300** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 130,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **CM-300** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 140,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008504) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **ULXD4** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 2,850,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958008984) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **ULXD2** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958009479) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SOUNDSATION** | **PSQ-250** | 디지털/가전 > 음향가전 > 방송음향기기 | 540,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958010220) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -537,7 +537,7 @@
 | **BELDEN** | **벨덴 9913 50옴 RG-8 10AWG 안테나 동축 케이블 150M 1롤** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 1,168,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961211136) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **Cat6A** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 493,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961214271) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **CI6522** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 459,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215034) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **Cat6** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 228,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **Cat6** | 디지털/가전 > PC부품 > PC케이블 > 랜케이블 | 238,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961215820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **AP700009** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216363) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **AP700008** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216819) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **AP100008** | 디지털/가전 > 음향가전 > 방송음향기기 | 47,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961217411) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

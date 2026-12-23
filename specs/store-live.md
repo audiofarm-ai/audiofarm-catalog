@@ -302,7 +302,7 @@
 | **MYFIX** | **X-ear** | 디지털/가전 > 음향가전 > 방송음향기기 | 385,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960949398) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CB-41** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,496,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960949970) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **XW-EA40** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960950612) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 디지털/가전 > 음향가전 > 방송음향기기 | 166,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960951211) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **마이픽스 XW-EA40(고급) 인이어 이어폰** | 디지털/가전 > 음향가전 > 방송음향기기 | 176,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960951211) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS15S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960952210) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **ND-65** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960954080) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **TD-112M** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 726,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960956250) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -38,7 +38,7 @@
 | **AUDIX** | **ADX51** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 373,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993047) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **AUDIX** | **D6X** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 498,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993465) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **AVA-0620** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957993878) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **HELVIA** | **ZEUS604X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957994323) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **HELVIA** | **ZEUS604X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,800,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957994323) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **EPX-2000** | 디지털/가전 > 음향가전 > 오디오믹서 | 700,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957994886) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **LD** | **Systems ICOA 12 A BT 12인치 액티브 동축 스피커 블루투스 1200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 803,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957995652) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **ZEUS404X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996182) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

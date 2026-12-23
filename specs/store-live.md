@@ -328,7 +328,7 @@
 | **MYFIX** | **Stage1** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960984806) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Stage2** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960986391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Stage3** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960988301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **Stage215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 958,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960989546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **Stage215** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 968,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960989546) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FM-212A** | 디지털/가전 > 음향가전 > 스피커 > 휴대용스피커 | 1,034,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960990445) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MD-206A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960991690) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 AC Wall Bracket 벽부형 브라켓** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960996864) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

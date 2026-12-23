@@ -47,7 +47,7 @@
 | **E&W** | **QD-400** | 디지털/가전 > 음향가전 > 리시버/앰프 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JBL** | **AS3** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 219,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998098) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **미가엘** | **ES10** | 디지털/가전 > 음향가전 > 노래반주기 | 1,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998536) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **미가엘** | **E9S** | 디지털/가전 > 음향가전 > 노래반주기 | 880,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998950) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **미가엘** | **E9S** | 디지털/가전 > 음향가전 > 노래반주기 | 890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998950) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **MIC-2** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 100,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958002892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **AMS-001B** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 49,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958003435) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **SS-3U** | 디지털/가전 > 음향가전 > 방송음향기기 | 39,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958003865) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

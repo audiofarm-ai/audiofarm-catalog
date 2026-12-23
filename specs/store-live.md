@@ -274,7 +274,7 @@
 | **MYFIX** | **마이픽스 MH-40 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960929310) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WE-40 이어셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960929850) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-40B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960930447) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TRUEMIX800FX** | 디지털/가전 > 음향가전 > 오디오믹서 | 242,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931059) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TRUEMIX800FX** | 디지털/가전 > 음향가전 > 오디오믹서 | 252,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931059) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 WP-40 타이 핀마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960931773) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 MH-10 헤드셋 마이크** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960932415) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WP-10B** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 65,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960932885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

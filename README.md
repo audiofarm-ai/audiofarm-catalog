@@ -520,7 +520,7 @@
 | **Seetronic** | **SAC3MPA-N-W** | 특수 자재 · AV 장비 | IP65 파워인 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ | 7,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961172741) |
 | **SoundKing** | **CXA046** | 특수 자재 · AV 장비 | 입력 4xXLR-M+출력 4xXLR-F · RJ45 · 팬텀 지원 | 119,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961173500) |
 | **Seetronic** | **SAC3MPB** | 특수 자재 · AV 장비 | 파워아웃 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ | 7,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961174090) |
-| **BELDEN** | **벨덴 8723 4심 22AWG 호일쉴드 케이블 300M 1롤** | 특수 자재 · AV 장비 | 4C(4심), 호일쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 538,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961175004) |
+| **BELDEN** | **벨덴 8723 4심 22AWG 호일쉴드 케이블 300M 1롤** | 특수 자재 · AV 장비 | 4C(4심), 호일쉴드, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 548,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961175004) |
 | **SoundKing** | **CXA047** | 특수 자재 · AV 장비 | 입력: 8 x XLR male · RJ45 · 팬텀 지원 | 119,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961175430) |
 | **Seetronic** | **SAC3MPB-N-W** | 특수 자재 · AV 장비 | IP65 파워아웃 샤시 커넥터 20A/250V · 정격 전류 20A IEC/20A UL · 정격 전압 250V AC IEC/300V AC UL · 접촉 저항 ≤ 5 mΩ | 7,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961175928) |
 | **SoundKing** | **CXA048** | 특수 자재 · AV 장비 | 출력: 8 x XLR female · RJ45 · 팬텀 지원 | 119,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961176546) |

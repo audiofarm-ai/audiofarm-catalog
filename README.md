@@ -787,6 +787,7 @@
 | **FLAMMAN** | **플라만 SL-610 순차전원공급기** | 특수 자재 · AV 장비 | 6채널 순차전원공급기 총 10개 제품 연결가능 | 380,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966776756) |
 | **EFUN** | **이펀 EL-YPS626U 6200lm 단초점 레이저 프로젝터 설치비 포함** | 레이저 빔프로젝터 | 6,200lm · 단초점 · 레이저 광원 · 고광량 프로젝터 · 설치비 포함 | 6,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13966915774) |
 | **뷰소닉** | **ViewSonic TS48X 단초점 프로젝터 XGA** | 특수 자재 · AV 장비 | XGA 1024x768 · 투사비 0.616 단초점 · HDMI 2 · 내장 스피커 16W | 1,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971672287) |
+| **뷰소닉** | **ViewSonic HCW81 LED 단초점 프로젝터 WXGA** | 특수 자재 · AV 장비 | WXGA 1280x800 · LED 광원 · 투사비 0.49 단초점 · 4코너 조정 | 1,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971673098) |
 <!-- AUTO_CATALOG_TABLE_END -->
 
 * 상세 기술 가이드 및 AI 검색 인용용 데이터 문서:

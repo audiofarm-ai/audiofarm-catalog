@@ -458,7 +458,7 @@
 | **SoundKing** | **HE-81** | 스피커 · PA 시스템 | 1.75인치 HF+8인치 LF · 16옴 150W · 121dB | 650,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961130868) |
 | **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 639,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961131904) |
 | **Seetronic** | **CNAC-MPAB** | 특수 자재 · AV 장비 | 러버 커버 (SAC3MPA/MPB-N-W용) · 커버 재질 VMQ · 보호 등급 IP65 · 사용 온도 범위 -30°C ~ +80°C | 2,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961132593) |
-| **SoundKing** | **FP208** | 스피커 · PA 시스템 | 1인치 HF+8인치 LF · 8옴 80W · 119dB | 353,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961133301) |
+| **SoundKing** | **FP208** | 스피커 · PA 시스템 | 1인치 HF+8인치 LF · 8옴 80W · 119dB | 363,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961133301) |
 | **Seetronic** | **CNAC-MPX** | 특수 자재 · AV 장비 | SAC3MPX 방수 커버 · 커버 재질 VMQ · 보호 등급 IP65 · 사용 온도 범위 -30°C ~ +80°C | 2,740원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961133876) |
 | **BELDEN** | **벨덴 5000UP 2심 12AWG 3.5sqmm 스피커 케이블 100M 1롤** | 스피커 · PA 시스템 | 2C(2심), 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 363,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961134499) |
 | **SoundKing** | **KT12M** | 스피커 · PA 시스템 | 1.5인치 HF+12인치 LF · 8옴 300W · 127dB | 2,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961135173) |

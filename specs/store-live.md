@@ -282,7 +282,7 @@
 | **MYFIX** | **WI-10** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960933907) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WD-908F** | 디지털/가전 > 음향가전 > 방송음향기기 | 759,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960935113) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WD-916F** | 디지털/가전 > 음향가전 > 방송음향기기 | 913,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960937005) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TS108C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960936446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TS108C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960936446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-901** | 디지털/가전 > 음향가전 > 방송음향기기 | 308,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960937691) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-801** | 디지털/가전 > 음향가전 > 방송음향기기 | 308,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960938418) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-701** | 디지털/가전 > 음향가전 > 방송음향기기 | 286,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960938942) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

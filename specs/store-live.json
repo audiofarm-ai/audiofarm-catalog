@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-23",
-    "count":  756,
+    "count":  757,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11921,6 +11921,18 @@
                                       "단초점프로젝터",
                                       "영상투사기"
                                   ]
+                     },
+                     {
+                         "brand":  "뷰소닉",
+                         "model":  "ViewSonic KL80HD-ST 레이저 단초점 FHD",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  2500000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13971673892",
+                         "summary":  "Full HD 1920x1080 · 레이저 광원 · 투사비 0.5 단초점 · HDMI 2",
+                         "tags":  "단초점프로젝터"
                      }
                  ]
 }

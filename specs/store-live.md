@@ -402,7 +402,7 @@
 | **MYFIX** | **MP-75** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 71,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961049754) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MP-110** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 78,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961050477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **MP-95** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 74,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051147) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,918,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 50954 4심 11AWG 4.0sqmm 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,928,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961051813) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **ST-67** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 178,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961052478) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **ST-72** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 254,100원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961066578) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **SB-76** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 310,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961067172) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

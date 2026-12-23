@@ -570,7 +570,7 @@
 | **BELDEN** | **AP100008** | 특수 자재 · AV 장비 | UTP Tool, Cat6 & 6A, 1EA, 1개 | 47,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961217411) |
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,659,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218088) |
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 546,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961218892) |
-| **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,797,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961219619) |
+| **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,807,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961219619) |
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 특수 자재 · AV 장비 | 악기용 모노, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 602,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961220144) |
 | **BELDEN** | **벨덴 9841 RS통신 DMX 조명 케이블 300M 1롤** | 특수 자재 · AV 장비 | RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 860,100원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961220731) |
 | **BELDEN** | **벨덴 9829 RS통신 DMX 조명 케이블 300M 1롤** | 특수 자재 · AV 장비 | RS통신, DMX, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,019,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961221372) |

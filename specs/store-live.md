@@ -290,7 +290,7 @@
 | **MYFIX** | **AP-12** | 디지털/가전 > 음향가전 > 방송음향기기 | 242,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960940083) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AB-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960940648) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AB-20** | 디지털/가전 > 음향가전 > 방송음향기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960941099) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TS112C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 930,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960941731) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TS112C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960941731) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AD-5** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 36,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960942416) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AO-50** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 26,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943060) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AD-15** | 디지털/가전 > 영상가전 > 영상가전액세서리 > AV케이블 | 73,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960943567) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

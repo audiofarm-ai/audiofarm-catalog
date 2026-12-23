@@ -483,7 +483,7 @@
 | **SoundKing** | **사운드킹 KG08+RM 8채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 387,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961165792) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FCB-N-W** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961166938) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HMH** | **SoundKing 사운드킹 KG10+RM 10채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 463,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961167531) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9451 2심 22AWG 랙배선 호일쉴드 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 315,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9451 2심 22AWG 랙배선 호일쉴드 케이블 300M 1롤** | 디지털/가전 > 음향가전 > 방송음향기기 | 325,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168301) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **SAC3FPX** | 디지털/가전 > 음향가전 > 방송음향기기 | 13,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961168792) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 KG12+RM 12채널 아날로그 믹서 (랙마운트 포함)** | 디지털/가전 > 음향가전 > 오디오믹서 | 551,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961169302) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **IP65** | 디지털/가전 > 음향가전 > 방송음향기기 | 18,360원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961198176) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

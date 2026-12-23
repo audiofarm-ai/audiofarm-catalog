@@ -43,7 +43,7 @@
 | **LD** | **Systems ICOA 12 A BT 12인치 액티브 동축 스피커 블루투스 1200W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 803,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957995652) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **HELVIA** | **ZEUS404X** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996182) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **LD** | **Systems MAUI 28 G2 컬럼어레이 스피커 2000W 블루투스 믹서내장** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,430,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957996738) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **E&W** | **SP-900 9채널 순차전원공급기** | 디지털/가전 > 음향가전 > 방송음향기기 | 940,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997200) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **E&W** | **SP-900 9채널 순차전원공급기** | 디지털/가전 > 음향가전 > 방송음향기기 | 950,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997200) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **QD-400** | 디지털/가전 > 음향가전 > 리시버/앰프 | 500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957997641) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JBL** | **AS3** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 209,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998098) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **미가엘** | **ES10** | 디지털/가전 > 음향가전 > 노래반주기 | 1,080,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13957998536) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

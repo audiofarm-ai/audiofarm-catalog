@@ -469,7 +469,7 @@
 | **Seetronic** | **MT390** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961157825) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 2,366,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961158335) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD21200** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961158914) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,189,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 8412 2심 20AWG 고급형 마이크 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,199,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159390) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MTP3C** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 6,040원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961159887) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD4300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961160558) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 50974 2심 23AWG 고급 특허쉴드 마이크 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 651,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961161058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

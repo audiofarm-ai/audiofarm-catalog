@@ -744,7 +744,7 @@
 | **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 특수 자재 · AV 장비 | 6.5" 더블 패시브 라인어레이 스피커 / MF: 2EA x 6.5" HF: 1EA x 1.75" / 16Ω RMS 300W, SPL 130dB, 120° x 15° / | 2,025,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962279016) |
 | **MYFIX** | **마이픽스 LX-118S/LX-118SW (Black & White) 18** | 스피커 · PA 시스템 | 18" 싱글 패시브 라인어레이 서브우퍼 (러시아산 자작나무 인클로져) / Sub 18"(네오디윰), 8Ω RMS 800W, SPL 138dB | 5,039,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962279776) |
 | **MYFIX** | **VC-06** | 특수 자재 · AV 장비 | 6W Volume control switch 80*80mm | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962283820) |
-| **MYFIX** | **VC-100** | 특수 자재 · AV 장비 | 100W Volume control switch 114*64*70mm | 188,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284431) |
+| **MYFIX** | **VC-100** | 특수 자재 · AV 장비 | 100W Volume control switch 114*64*70mm | 198,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284431) |
 | **MYFIX** | **VC-12** | 특수 자재 · AV 장비 | 12W Volume control switch 80*80mm | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284972) |
 | **MYFIX** | **VC-24** | 특수 자재 · AV 장비 | 24W Volume control switch 80*80mm | 155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962285621) |
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 스피커 · PA 시스템 | TOP 1x1인치+6x3인치 · SUB 12인치 · 300W+300W · 122dB | 2,790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962288071) |

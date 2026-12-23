@@ -461,7 +461,7 @@
 | **Seetronic** | **MP3X** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961151875) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BA4450** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961152512) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MP3X-B** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 5,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153240) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **SoundKing** | **BA4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,310,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **SoundKing** | **BA4600** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961153995) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MT380** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961154544) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **BD2300** | 디지털/가전 > 음향가전 > 리시버/앰프 | 925,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961155366) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Seetronic** | **MT380-2** | 디지털/가전 > 음향가전 > 오디오 > 오디오액세서리 | 4,720원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961155932) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -713,7 +713,7 @@
 | **MYFIX** | **마이픽스 5Y-1.5 3.5mm 스테레오-6.35mm 모노 x2 Y케이블** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 13,190원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962262553) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FA310W** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,518,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962275161) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 HC715B/HC715W (Black & White) HC 시리즈** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,630,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962276986) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **LS-15SW** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,367,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962278092) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **LS-15SW** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 3,377,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962278092) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,025,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279016) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 LX-118S/LX-118SW (Black & White) 18** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,039,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279776) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-06** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962283820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

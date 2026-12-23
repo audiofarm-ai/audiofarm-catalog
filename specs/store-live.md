@@ -314,7 +314,7 @@
 | **ALTO** | **TS412** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 645,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960962194) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Mighty5** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960969319) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS415** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 693,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960968224) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CPA12** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 738,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960970851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CPA12** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 748,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960970851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX212S** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 955,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960972336) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CPA10** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 176,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960975855) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CPA18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 826,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960973779) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

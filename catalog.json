@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-23",
-    "count":  759,
+    "count":  760,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11963,6 +11963,21 @@
                          "tags":  [
                                       "WUXGA",
                                       "단초점프로젝터"
+                                  ]
+                     },
+                     {
+                         "brand":  "뷰소닉",
+                         "model":  "ViewSonic TS49W 단초점 프로젝터 WXGA",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1300000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13971682216",
+                         "summary":  "WXGA 1280x800 · 투사비 0.52 단초점 · HDMI 2 · 내장 스피커 16W",
+                         "tags":  [
+                                      "단초점프로젝터",
+                                      "영상투사기"
                                   ]
                      }
                  ]

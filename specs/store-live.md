@@ -717,7 +717,7 @@
 | **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,025,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279016) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 LX-118S/LX-118SW (Black & White) 18** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 5,039,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962279776) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-06** | 디지털/가전 > 음향가전 > 방송음향기기 | 98,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962283820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **VC-100** | 디지털/가전 > 음향가전 > 방송음향기기 | 188,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962284431) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **VC-100** | 디지털/가전 > 음향가전 > 방송음향기기 | 198,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962284431) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-12** | 디지털/가전 > 음향가전 > 방송음향기기 | 131,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962284972) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **VC-24** | 디지털/가전 > 음향가전 > 방송음향기기 | 155,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962285621) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **사운드킹 ARTOS 1200R 리버브 탑재 3-WAY 액티브 1조** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13962288071) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

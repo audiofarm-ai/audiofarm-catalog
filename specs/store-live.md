@@ -311,7 +311,7 @@
 | **MYFIX** | **마이픽스 COVER Mighty M12 Mighty M12 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960958885) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **마이픽스 COVER Mighty M15 Mighty M15 전용 소프트 케이스** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 109,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960959663) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Mighty6** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 858,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960961540) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **ALTO** | **TS412** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 645,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960962194) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **ALTO** | **TS412** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 655,500원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960962194) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **Mighty5** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 87,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960969319) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TS415** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 703,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960968224) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CPA12** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 748,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960970851) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -178,7 +178,7 @@
 | **Powersoft** | **X4 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 15,220,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960736058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Quattrocanali 2404 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960736710) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WM TOUCH 4.3 WHITE** | 디지털/가전 > 음향가전 > 방송음향기기 | 680,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960737350) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **NOTA 142** | 디지털/가전 > 음향가전 > 리시버/앰프 | 980,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960737985) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **NOTA 142** | 디지털/가전 > 음향가전 > 리시버/앰프 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960737985) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T904 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,030,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960738477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 324 AD** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960738849) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **KIT MARITIME UNICA** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960739224) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

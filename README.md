@@ -704,7 +704,7 @@
 | **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 특수 자재 · AV 장비 | 4CH, 24AWG, 접지선 내장, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 469,600원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962238080) |
 | **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 100M 1롤** | 특수 자재 · AV 장비 | 2CH, 24AWG, 접지선 내장, 100M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 239,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962238857) |
 | **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 특수 자재 · AV 장비 | 2CH, 24AWG, 접지선 내장, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 709,400원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962239774) |
-| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 특수 자재 · AV 장비 | 2CH, 24AWG, 접지선 내장, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 355,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962240851) |
+| **BELDEN** | **벨덴 1509C 2채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 특수 자재 · AV 장비 | 2CH, 24AWG, 접지선 내장, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 365,200원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962240851) |
 | **BELDEN** | **벨덴 1192A 4심 24AWG StarQuad 편조쉴드 150M 1롤** | 특수 자재 · AV 장비 | 4C(4심), StarQuad, 편조쉴드, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 536,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962241805) |
 | **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 150M 1롤** | 특수 자재 · AV 장비 | 4CH, 24AWG, 접지선 내장, 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 610,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962242628) |
 | **BELDEN** | **벨덴 1510C 4채널 24AWG 아날로그 멀티 케이블 300M 1롤** | 특수 자재 · AV 장비 | 4CH, 24AWG, 접지선 내장, 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,417,800원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962243344) |

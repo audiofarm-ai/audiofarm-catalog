@@ -185,7 +185,7 @@
 | **Powersoft** | **WMP SQUARE LEVEL White** | 특수 자재 · AV 장비 | Square, White, 로터리 레벨, GPI, 10kΩ, 최대 100m | 139,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960725138) |
 | **Powersoft** | **Ottocanali 4K4 DSP+D** | 믹서 · 단테 I/O | 8채널 · 총 4,000W @ 4Ω · 채널당 500W @ 4Ω · 70V/100V Hi-Z 500W · DSP+D Dante/AES67 | 7,710,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960725629) |
 | **Powersoft** | **Quattrocanali 1204 DSP+D** | 믹서 · 단테 I/O | 4채널 · 총 1200W · 채널당 300W@8Ω · 300W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU | 4,310,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960726265) |
-| **Powersoft** | **Duecanali 804 DSP+D** | 믹서 · 단테 I/O | 2채널 · 총 800W · 채널당 400W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU | 3,410,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960726835) |
+| **Powersoft** | **Duecanali 804 DSP+D** | 믹서 · 단테 I/O | 2채널 · 총 800W · 채널당 400W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU | 3,420,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960726835) |
 | **Powersoft** | **WMP SQUARE 4POS SELECTOR White** | 특수 자재 · AV 장비 | Square, White, 4포지션 로터리 스위치, GPI, 10kΩ, 최대 100m | 139,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960727456) |
 | **Powersoft** | **Ottocanali 4K4** | 믹서 · 단테 I/O | 8채널 · 총 4,000W @ 4Ω · 채널당 500W @ 4Ω · 70V/100V Hi-Z 500W · 메인/보조 입력 전환 | 7,900,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960727906) |
 | **Powersoft** | **X8 DSP+D** | 믹서 · 단테 I/O | 8채널 · 5,200W@2Ω/ch · 2RU · DSP + Dante · 삼상 전원 대응 | 23,480,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960728363) |

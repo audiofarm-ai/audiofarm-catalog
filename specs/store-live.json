@@ -19,7 +19,7 @@
                                   ]
               },
     "updated":  "2026-12-23",
-    "count":  760,
+    "count":  759,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -1643,26 +1643,6 @@
                                       "모니터스피커",
                                       "PA스피커",
                                       "동축스피커"
-                                  ]
-                     },
-                     {
-                         "brand":  "MIPRO",
-                         "model":  "ACT-5814A",
-                         "category":  "프로 음향 마이크",
-                         "origin":  null,
-                         "priceKRW":  1960000,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13958048698",
-                         "summary":  "ISM 5.8GHz · 4채널 쿼드 수신기 · True Diversity · OLED 디스플레이 · 모델명 ACT-5814A 추정",
-                         "tags":  [
-                                      "프로마이크",
-                                      "공연용마이크",
-                                      "회의용마이크",
-                                      "강의용마이크",
-                                      "교회마이크",
-                                      "강대상마이크",
-                                      "오디오팜"
                                   ]
                      },
                      {

@@ -70,7 +70,7 @@
 | **SHURE** | **P3T** | 디지털/가전 > 음향가전 > 방송음향기기 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958013554) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MIDAS** | **M32R** | 디지털/가전 > 음향가전 > 오디오믹서 | 3,600,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014199) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **K&M** | **21020B 210/2 붐 마이크스탠드 블랙 독일** | 디지털/가전 > 음향가전 > 마이크 > 마이크주변기기 | 170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958014614) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MIDAS** | **M32** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MIDAS** | **M32** | 디지털/가전 > 음향가전 > 오디오믹서 | 5,170,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015011) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SHURE** | **SM58S** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 180,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015497) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **ALTO** | **TX315** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 458,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958015969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **JTS** | **ST-5000T** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 390,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958016446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

@@ -541,7 +541,7 @@
 | **BELDEN** | **AP700009** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 76,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216363) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **AP700008** | 디지털/가전 > 네트워크장비 > 기타네트워크장비 | 56,200원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961216819) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **AP100008** | 디지털/가전 > 음향가전 > 방송음향기기 | 47,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961217411) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,659,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 9778 악기 모노 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,669,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218088) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9778 악기 모노 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 546,600원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961218892) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,807,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961219619) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 9395 악기 모노 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 602,800원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961220144) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

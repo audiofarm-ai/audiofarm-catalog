@@ -131,7 +131,7 @@
 | **HMH** | **HM12PRO** | 스피커 · PA 시스템 | 12인치 · 웨지형 스테이지 모니터 · 블랙 | 2,750,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958044654) |
 | **E&W** | **PAS650** | 스피커 · PA 시스템 | 이동식 앰프스피커 · 무선 핸드마이크 포함 · 일체형 PA | 450,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960010650) |
 | **E&W** | **FC-2500 4채널 파워앰프** | 믹서 · 단테 I/O | 4채널 파워앰프 · 랙 장착형 | 4,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958045871) |
-| **HMH** | **HM205R** | 스피커 · PA 시스템 | 설치형 컬럼 스피커 · 블랙/화이트 · U브라켓 설치 | 890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958046483) |
+| **HMH** | **HM205R** | 스피커 · PA 시스템 | 설치형 컬럼 스피커 · 블랙/화이트 · U브라켓 설치 | 900,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958046483) |
 | **E&W** | **RD4UA** | 특수 자재 · AV 장비 | E&W RD4UA | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960006737) |
 | **HMH** | **M10** | 스피커 · PA 시스템 | 모니터 웨지형 스피커 | 1,590,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958047504) |
 | **MIPRO** | **ACT-5814A** | 프로 음향 마이크 | ISM 5.8GHz · 4채널 쿼드 수신기 · True Diversity · OLED 디스플레이 · 모델명 ACT-5814A 추정 | 1,960,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958048698) |

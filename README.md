@@ -116,7 +116,7 @@
 | **TURBOSOUND** | **TCI32-T** | 스피커 · PA 시스템 | 3.5인치 2웨이 · 1조 구성 · 120° 와이드 커버리지 | 640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958023441) |
 | **Behringer** | **X32** | 믹서 · 단테 I/O | 40입력 25버스 · 32 Midas 프리앰프 · 25 모터 페이더 | 2,050,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958026441) |
 | **MYFIX** | **CG-920R** | 프로 음향 마이크 | 2채널 UHF 925MHz대 · 핸드형 2개 · 충전 도킹 스테이션 | 1,190,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958024645) |
-| **MYFIX** | **CG-910R** | 프로 음향 마이크 | 1채널 UHF 925MHz대 · 충전식 핸드마이크 · AUTO SCAN | 740,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958025841) |
+| **MYFIX** | **CG-910R** | 프로 음향 마이크 | 1채널 UHF 925MHz대 · 충전식 핸드마이크 · AUTO SCAN | 750,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958025841) |
 | **MBHO** | **MBNM160E** | 프로 음향 마이크 | MBHO MBNM160E | 990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960018058) |
 | **E&W** | **AF-200** | 특수 자재 · AV 장비 | E&W AF-200 | 120,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960003820) |
 | **MASTER** | **MPX8000** | 특수 자재 · AV 장비 | 400W+400W · MASTER SOUND MPX8000 | 700,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13960017490) |

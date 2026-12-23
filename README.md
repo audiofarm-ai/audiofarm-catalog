@@ -514,7 +514,7 @@
 | **Seetronic** | **SAC3FPX** | 특수 자재 · AV 장비 | IP65 파워 암 샤시 커넥터 · 정격 전류 16A TUV RH(20A UL) · 정격 전압 250V AC TUV RH (300V AC UL) · 접촉 저항 ≤ 5 mΩ | 13,300원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961168792) |
 | **SoundKing** | **사운드킹 KG12+RM 12채널 아날로그 믹서 (랙마운트 포함)** | 믹서 · 단테 I/O | Mono 8+Stereo 2+AUX 1 · 이펙터 · SD/USB 플레이어 | 551,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961169302) |
 | **Seetronic** | **IP65** | 특수 자재 · AV 장비 | IP65 파워 암 케이블 커넥터 · 정격 전류 16A TUV RH(20A UL) · 정격 전압 250V AC TUV RH (300V AC UL) · 접촉 저항 ≤ 5 mΩ | 18,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961198176) |
-| **SoundKing** | **MIX02-AU** | 믹서 · 단테 I/O | Mono 2+Stereo 2+AUX 1 · TRS 출력 · USB 오디오 | 166,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961170621) |
+| **SoundKing** | **MIX02-AU** | 믹서 · 단테 I/O | Mono 2+Stereo 2+AUX 1 · TRS 출력 · USB 오디오 | 176,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961170621) |
 | **Seetronic** | **SAC3MPA** | 특수 자재 · AV 장비 | 파워인 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ | 7,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961171212) |
 | **SoundKing** | **MIX04-AU** | 믹서 · 단테 I/O | Mono 4+Stereo 2+AUX 1 · TRS 출력 · USB 오디오 | 188,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961172239) |
 | **Seetronic** | **SAC3MPA-N-W** | 특수 자재 · AV 장비 | IP65 파워인 샤시 커넥터 20A/250V · 정격 전류 20 A · 정격 전압 250V AC · 접촉 저항 ≤ 5 mΩ | 7,360원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961172741) |

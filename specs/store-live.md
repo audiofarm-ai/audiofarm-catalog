@@ -89,7 +89,7 @@
 | **TURBOSOUND** | **TCI32-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 640,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958023441) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Behringer** | **X32** | 디지털/가전 > 음향가전 > 오디오믹서 | 2,050,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958026441) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **CG-920R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958024645) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **CG-910R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 740,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958025841) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **CG-910R** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 750,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13958025841) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MBHO** | **MBNM160E** | 디지털/가전 > 음향가전 > 마이크 > 전문가용마이크 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960018058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **E&W** | **AF-200** | 디지털/가전 > 음향가전 > 방송음향기기 | 120,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960003820) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MASTER** | **MPX8000** | 디지털/가전 > 음향가전 > 방송음향기기 | 700,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960017490) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

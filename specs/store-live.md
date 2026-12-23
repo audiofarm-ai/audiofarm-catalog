@@ -285,7 +285,7 @@
 | **ALTO** | **TS108C** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960936446) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-901** | 디지털/가전 > 음향가전 > 방송음향기기 | 298,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960937691) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **WA-801** | 디지털/가전 > 음향가전 > 방송음향기기 | 298,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960938418) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **WA-701** | 디지털/가전 > 음향가전 > 방송음향기기 | 276,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960938942) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **WA-701** | 디지털/가전 > 음향가전 > 방송음향기기 | 286,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960938942) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AP-1** | 디지털/가전 > 음향가전 > 방송음향기기 | 198,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960939462) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AP-12** | 디지털/가전 > 음향가전 > 방송음향기기 | 242,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960940083) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **AB-10** | 디지털/가전 > 음향가전 > 방송음향기기 | 25,400원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960940648) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

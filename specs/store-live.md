@@ -320,7 +320,7 @@
 | **MYFIX** | **CPA18S** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 836,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960973779) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LS-206** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,452,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960977403) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **LS-208** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,518,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960978293) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **MYFIX** | **LX-208** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,453,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960979562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **MYFIX** | **LX-208** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 1,463,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960979562) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FD-208A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960981433) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FD-210A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 43,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982082) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **MYFIX** | **FD-212A** | 디지털/가전 > 음향가전 > 스피커 > 스피커액세서리 | 54,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960982881) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

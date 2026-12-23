@@ -372,7 +372,7 @@
 | **MYFIX** | **SURGE-2** | 스피커 · PA 시스템 | Stereo 300W+300W, Subwoofer 600W (4 / 최대출력) | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961009498) |
 | **MYFIX** | **Zone-410** | 특수 자재 · AV 장비 | 4 RMS / 400W x 4CH | 749,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961010292) |
 | **MYFIX** | **Zone-610** | 특수 자재 · AV 장비 | 4Ω 600W x 6CH RMS | 782,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961010847) |
-| **MYFIX** | **PM-120** | 특수 자재 · AV 장비 | RMS 215W, 6 zone, FM, Bluetooth, USB/SD | 1,145,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961011345) |
+| **MYFIX** | **PM-120** | 특수 자재 · AV 장비 | RMS 215W, 6 zone, FM, Bluetooth, USB/SD | 1,155,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961011345) |
 | **MYFIX** | **PM-250** | 특수 자재 · AV 장비 | RMS 550W, 6 zone, FM, Bluetooth, USB/SD | 1,507,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961011898) |
 | **MYFIX** | **PM-350** | 특수 자재 · AV 장비 | RMS 850W, 6 zone, FM, Bluetooth, USB/SD | 1,805,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961012757) |
 | **MYFIX** | **PS-120** | 특수 자재 · AV 장비 | RMS 120W, 2 zone, FM, Bluetooth, USB/SD | 738,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961013633) |

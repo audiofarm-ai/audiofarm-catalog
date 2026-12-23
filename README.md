@@ -91,7 +91,7 @@
 | **SOUNDSATION** | **PSQ-250** | 특수 자재 · AV 장비 | 8포트 순차 제어 · 터치스크린 · 타이머 · 전압 보호 | 540,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958010220) |
 | **SHURE** | **ULXD1** | 프로 음향 마이크 | TA4M 입력 · 24bit/48kHz · AES256 · 최대 100m | 1,390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958010669) |
 | **ALTO** | **TS410** | 스피커 · PA 시스템 | 10인치 2웨이 · 2000W Peak · 블루투스 · 앱 제어 | 610,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958011392) |
-| **SHURE** | **QLXD1** | 프로 음향 마이크 | TA4M 입력 · 24bit/48kHz · AES256 · 최대 100m | 790,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958011905) |
+| **SHURE** | **QLXD1** | 프로 음향 마이크 | TA4M 입력 · 24bit/48kHz · AES256 · 최대 100m | 800,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958011905) |
 | **SHURE** | **P3RA** | 프로 음향 마이크 | PSM300용 · 스테레오 · EQ/리미터 · 최대 90m | 960,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958012574) |
 | **ALTO** | **TS408** | 스피커 · PA 시스템 | 8인치 2웨이 · 2000W Peak · 9.4kg · 블루투스 | 530,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958013103) |
 | **SHURE** | **P3T** | 프로 음향 마이크 | 스테레오 송신 · 최대 90m · IR 동기화 · 하프랙 | 760,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958013554) |

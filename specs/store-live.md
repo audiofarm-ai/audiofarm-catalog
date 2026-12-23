@@ -417,7 +417,7 @@
 | **BELDEN** | **벨덴 50955 4심 13AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 625,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961075817) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,802,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961076714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5102UP 4심 14AWG 스피커 케이블 100M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 564,300원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961077769) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,042,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961078573) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 1,052,700원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961078573) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **GL26A-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961079384) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 150M 1롤** | 디지털/가전 > PC부품 > PC케이블 > 오디오케이블 | 516,900원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961080023) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **SoundKing** | **GL26SA-T** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,890,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13961080858) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |

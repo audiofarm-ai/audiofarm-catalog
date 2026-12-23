@@ -447,7 +447,7 @@
 | **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 4C(4심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,052,700원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961078573) |
 | **SoundKing** | **GL26A-T** | 스피커 · PA 시스템 | 8x1인치 HF+2x6.5인치 LF · 400W+150W · 최대129dB · 8.5kg | 2,200,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961079384) |
 | **BELDEN** | **벨덴 5202UP 4심 16AWG 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 4C(4심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 526,900원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961080023) |
-| **SoundKing** | **GL26SA-T** | 스피커 · PA 시스템 | 15인치 우퍼 · 1200W · 최대130dB · 41kg | 2,890,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961080858) |
+| **SoundKing** | **GL26SA-T** | 스피커 · PA 시스템 | 15인치 우퍼 · 1200W · 최대130dB · 41kg | 2,900,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961080858) |
 | **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 300M 1롤** | 스피커 · PA 시스템 | 2C(2심), 300M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 1,826,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961125774) |
 | **SoundKing** | **P118** | 스피커 · PA 시스템 | TOP 16x1인치+4x5인치 · SUB 18인치 · 800W+800W · 132dB | 7,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961126333) |
 | **BELDEN** | **벨덴 5T00UP 2심 10AWG 5.5sqmm 스피커 케이블 150M 1롤** | 스피커 · PA 시스템 | 2C(2심), 150M 1롤, 수직 난연 IEC(KC) 60332-1-2 | 795,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13961126805) |

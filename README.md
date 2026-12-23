@@ -97,7 +97,7 @@
 | **SHURE** | **P3T** | 프로 음향 마이크 | 스테레오 송신 · 최대 90m · IR 동기화 · 하프랙 | 750,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958013554) |
 | **MIDAS** | **M32R** | 믹서 · 단테 I/O | 40입력 · 16프리앰프 · 듀얼 SD 32채널 녹음 · AES50 | 3,600,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958014199) |
 | **K&M** | **21020B 210/2 붐 마이크스탠드 블랙 독일** | 프로 음향 마이크 | 고정 붐 · 접이식 다리 · 아연 다이캐스트 베이스 · 블랙 | 170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958014614) |
-| **MIDAS** | **M32** | 믹서 · 단테 I/O | 40입력 · 32프리앰프 · 25모터페이더 · 듀얼 SD 녹음 | 5,160,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015011) |
+| **MIDAS** | **M32** | 믹서 · 단테 I/O | 40입력 · 32프리앰프 · 25모터페이더 · 듀얼 SD 녹음 | 5,170,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015011) |
 | **SHURE** | **SM58S** | 프로 음향 마이크 | 카디오이드 · 50Hz–15kHz · 온오프 스위치 · XLR | 180,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015497) |
 | **ALTO** | **TX315** | 스피커 · PA 시스템 | 15인치 2웨이 · 700W Peak · 121dB · 모니터 겸용 | 458,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958015969) |
 | **JTS** | **ST-5000T** | 프로 음향 마이크 | 카디오이드 콘덴서 · 로우컷/패드 · 팬텀 36–52V | 390,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13958016446) |

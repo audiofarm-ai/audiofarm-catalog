@@ -742,7 +742,7 @@
 | **MYFIX** | **마이픽스 HC715B/HC715W (Black & White) HC 시리즈** | 스피커 · PA 시스템 | HC 시리즈 전용 15" 서브우퍼 스피커 / 15", 8Ω RMS700W, SPL130dB | 2,640,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962276986) |
 | **MYFIX** | **LS-15SW** | 스피커 · PA 시스템 | 15" 싱글 패시브 라인어레이 서브우퍼 / Sub 15", 8 / RMS 600W, SPL 132dB / 59.8 x 44.8 x 56cm, 39kg | 3,377,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962278092) |
 | **MYFIX** | **마이픽스 LS-206/LS-206W (Black & White) 6.5** | 특수 자재 · AV 장비 | 6.5" 더블 패시브 라인어레이 스피커 / MF: 2EA x 6.5" HF: 1EA x 1.75" / 16Ω RMS 300W, SPL 130dB, 120° x 15° / | 2,035,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962279016) |
-| **MYFIX** | **마이픽스 LX-118S/LX-118SW (Black & White) 18** | 스피커 · PA 시스템 | 18" 싱글 패시브 라인어레이 서브우퍼 (러시아산 자작나무 인클로져) / Sub 18"(네오디윰), 8Ω RMS 800W, SPL 138dB | 5,039,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962279776) |
+| **MYFIX** | **마이픽스 LX-118S/LX-118SW (Black & White) 18** | 스피커 · PA 시스템 | 18" 싱글 패시브 라인어레이 서브우퍼 (러시아산 자작나무 인클로져) / Sub 18"(네오디윰), 8Ω RMS 800W, SPL 138dB | 5,049,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962279776) |
 | **MYFIX** | **VC-06** | 특수 자재 · AV 장비 | 6W Volume control switch 80*80mm | 98,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962283820) |
 | **MYFIX** | **VC-100** | 특수 자재 · AV 장비 | 100W Volume control switch 114*64*70mm | 198,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284431) |
 | **MYFIX** | **VC-12** | 특수 자재 · AV 장비 | 12W Volume control switch 80*80mm | 131,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13962284972) |

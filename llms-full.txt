@@ -27,8 +27,6 @@
 - [MBHO MBNM 350E 플래그십 구즈넥 (1,050,000원)](https://smartstore.naver.com/audiofarm/products/13936529258): 독일 현지 수작업 최상급 구즈넥. 고급 회색 넥스텔 마감, 80Hz–20kHz, 대형 교회 본당 및 방송 송출 최적화.
 - [RCF 알씨에프 EVOX J8 액티브 컬럼 어레이 스피커 설치비 무료 포터블 라인어레이 (2,657,000원)](https://smartstore.naver.com/audiofarm/products/13929362904): 1400W Peak(700W RMS), Max SPL 128dB, 120°×30° 커버리지, 12" 우퍼 + 8×2" 어레이, FiRPHASE DSP, 23.8kg.
 - [오디오팜 라이다 센서 커버 특수 자재](https://smartstore.naver.com/audiofarm/products/13926012130): 전시·미디어아트·인터랙티브 공간에서 활용되는 라이다(LiDAR) 센서 전용 커버.
-- [AUDIX FP7 드럼 마이크 7피스](https://smartstore.naver.com/audiofarm/products/13925198977): f5(스네어), f2×3(탐), f6(킥), f9×2(오버헤드) + 림 마운트 클립 및 알루미늄 하드 케이스 올인원 패키지.
-- [Apollo UF-5 음향 기기](https://smartstore.naver.com/audiofarm/products/13924977108): 상세 구성 및 판매 조건은 조선제일상점 오디오팜 스마트스토어 상품 페이지에서 확인하세요.
 - [YAMAHA RIO3224-D3 단테 스테이지박스 (15,857,990원)](https://smartstore.naver.com/audiofarm/products/13938106969): 3세대 Dante I/O 랙. 아날로그 32 In / 16 Out + AES/EBU 8ch, 96kHz, 듀얼 전원, 컨트롤 분리 포트. DM7/CL/QL 호환.
 - [FLAMMAN 플라만 FL2-5000 파워앰프 2채널 500W+500W 특수 자재 · AV 장비 (2,200,000원)](https://smartstore.naver.com/audiofarm/products/13947727391): 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원
 - [KANALS MW-620 프로 음향 마이크 (289,000원)](https://smartstore.naver.com/audiofarm/products/13949573714): 프로 음향 현장 검증 정품 · 설치 및 세팅 상담 지원
@@ -193,18 +191,18 @@
 - [Powersoft T904 DSP+D 믹서 · 단테 I/O (9,090,000원)](https://smartstore.naver.com/audiofarm/products/13960735116): 4채널 · 총 8000W · 2000W/ch @ 4Ω · 1600W/ch @ 8Ω · DSP · Dante
 - [Powersoft Mezzo 604 A 믹서 · 단테 I/O (2,260,000원)](https://smartstore.naver.com/audiofarm/products/13960735582): 4채널 · 총 600W · 채널당 150W @ 4Ω · 70V 150W/100V 125W · 내장 DSP
 - [Powersoft X4 DSP+D 믹서 · 단테 I/O (15,220,000원)](https://smartstore.naver.com/audiofarm/products/13960736058): 4채널 · 5,200W@2Ω/ch · 1RU · DSP + Dante · 삼상 전원 대응
-- [Powersoft Quattrocanali 2404 DSP+D 믹서 · 단테 I/O (5,200,000원)](https://smartstore.naver.com/audiofarm/products/13960736710): 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU
+- [Powersoft Quattrocanali 2404 DSP+D 믹서 · 단테 I/O (5,210,000원)](https://smartstore.naver.com/audiofarm/products/13960736710): 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU
 - [Powersoft WM TOUCH 4.3 WHITE 특수 자재 · AV 장비 (680,000원)](https://smartstore.naver.com/audiofarm/products/13960737350): 4.3인치 LCD 16:9 300nits, PoE IEEE 802.3af, RJ45 100Mbps, WHITE
 - [Powersoft NOTA 142 믹서 · 단테 I/O (990,000원)](https://smartstore.naver.com/audiofarm/products/13960737985): 2채널 총 140W(PoE+), 70V/100V 하이임피던스·로우임피던스, AES67, USB-C, 온보드 DSP, PoE/PoE+
 - [Powersoft T904 A 믹서 · 단테 I/O (8,030,000원)](https://smartstore.naver.com/audiofarm/products/13960738477): 4채널 · 총 8000W · 2000W/ch @ 4Ω · 1600W/ch @ 8Ω · DSP
 - [Powersoft Mezzo 324 AD 믹서 · 단테 I/O (2,260,000원)](https://smartstore.naver.com/audiofarm/products/13960738849): 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · Dante/AES67
 - [Powersoft KIT MARITIME UNICA 특수 자재 · AV 장비 (1,190,000원)](https://smartstore.naver.com/audiofarm/products/13960739224): 외부 AC 필터+페라이트, IEC 60945:2002, IACS UR E10, UNICA 플랫폼용
-- [Powersoft Quattrocanali 2404 DSP+ 믹서 · 단테 I/O (5,230,000원)](https://smartstore.naver.com/audiofarm/products/13960739690): 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
+- [Powersoft Quattrocanali 2404 DSP+ 믹서 · 단테 I/O (5,240,000원)](https://smartstore.naver.com/audiofarm/products/13960739690): 4채널 · 총 2400W · 채널당 600W@8Ω · 600W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
 - [Powersoft X4 DSP+ETH 믹서 · 단테 I/O (13,550,000원)](https://smartstore.naver.com/audiofarm/products/13960740201): 4채널 · 5,200W@2Ω/ch · 1RU · DSP + Ethernet · 삼상 전원 대응
 - [Powersoft T604 DSP+D 믹서 · 단테 I/O (7,290,000원)](https://smartstore.naver.com/audiofarm/products/13960740855): 4채널 · 총 6000W · 1500W/ch @ 4Ω · 1250W/ch @ 8Ω · DSP · Dante
 - [Powersoft Mezzo 324 A+ 믹서 · 단테 I/O (2,320,000원)](https://smartstore.naver.com/audiofarm/products/13960741472): 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP · AES67
 - [Powersoft VERSO GATEWAY 믹서 · 단테 I/O (1,080,000원)](https://smartstore.naver.com/audiofarm/products/13960741915): 1/2 RU, 듀얼 기가비트 LAN, PoE, 12GB 스토리지, 최대 200대 앰프
-- [Powersoft Quattrocanali 4804 DSP 믹서 · 단테 I/O (6,440,000원)](https://smartstore.naver.com/audiofarm/products/13960742605): 4채널 · 총 4800W · 채널당 1200W@8Ω · 1200W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
+- [Powersoft Quattrocanali 4804 DSP 믹서 · 단테 I/O (6,450,000원)](https://smartstore.naver.com/audiofarm/products/13960742605): 4채널 · 총 4800W · 채널당 1200W@8Ω · 1200W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
 - [Powersoft Mezzo 324 A 믹서 · 단테 I/O (1,760,000원)](https://smartstore.naver.com/audiofarm/products/13960743098): 4채널 · 총 320W · 채널당 80W @ 4Ω · 70V 80W/100V 80W · 내장 DSP
 - [Powersoft T604 A 믹서 · 단테 I/O (7,030,000원)](https://smartstore.naver.com/audiofarm/products/13960743616): 4채널 · 총 6000W · 1500W/ch @ 4Ω · 1250W/ch @ 8Ω · DSP
 - [Powersoft Mezzo 602 AD 믹서 · 단테 I/O (2,160,000원)](https://smartstore.naver.com/audiofarm/products/13960744169): 2채널 · 총 600W · 채널당 300W @ 4Ω · 70V 300W/100V 250W · 내장 DSP · Dante/AES67
@@ -212,7 +210,7 @@
 - [Powersoft Quattrocanali 4804 DSP+D 믹서 · 단테 I/O (6,560,000원)](https://smartstore.naver.com/audiofarm/products/13960745254): 4채널 · 총 4800W · 채널당 1200W@8Ω · 1200W@4Ω · Lo-Z/70V/100V 겸용 · Dante · 1RU
 - [Powersoft Mezzo 602 A+ 믹서 · 단테 I/O (2,230,000원)](https://smartstore.naver.com/audiofarm/products/13960745761): 2채널 · 총 600W · 채널당 300W @ 4Ω · 70V 300W/100V 250W · 내장 DSP · AES67
 - [Powersoft T304 A 믹서 · 단테 I/O (5,510,000원)](https://smartstore.naver.com/audiofarm/products/13960746345): 4채널 · 총 3000W · 750W/ch @ 4Ω · 750W/ch @ 8Ω · DSP
-- [Powersoft Quattrocanali 4804 DSP+ 믹서 · 단테 I/O (6,780,000원)](https://smartstore.naver.com/audiofarm/products/13960746934): 4채널 · 총 4800W · 채널당 1200W@8Ω · 1200W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
+- [Powersoft Quattrocanali 4804 DSP+ 믹서 · 단테 I/O (6,790,000원)](https://smartstore.naver.com/audiofarm/products/13960746934): 4채널 · 총 4800W · 채널당 1200W@8Ω · 1200W@4Ω · Lo-Z/70V/100V 겸용 · AES67 · 1RU
 - [Powersoft Mezzo 602 A 믹서 · 단테 I/O (1,960,000원)](https://smartstore.naver.com/audiofarm/products/13960747612): 2채널 · 총 600W · 채널당 300W @ 4Ω · 70V 300W/100V 250W · 내장 DSP
 - [Powersoft T902 DSP+D 믹서 · 단테 I/O (7,660,000원)](https://smartstore.naver.com/audiofarm/products/13960748092): 2채널 · 총 8000W · 3200W/ch @ 4Ω · 1800W/ch @ 8Ω · DSP · Dante
 - [Powersoft Quattrocanali 8804 DSP 믹서 · 단테 I/O (7,800,000원)](https://smartstore.naver.com/audiofarm/products/13960748631): 4채널 · 총 9600W · 채널당 1600W@8Ω · 2400W@4Ω · Lo-Z/70V/100V 겸용 · DSP · 1RU
@@ -781,6 +779,12 @@
 - [뷰소닉 ViewSonic LS860WU 레이저 프로젝터 WUXGA 경기도 설치비 포함 특수 자재 · AV 장비 (10,000,000원)](https://smartstore.naver.com/audiofarm/products/13971675247): 5,000 ANSI · WUXGA 1920x1200 · 레이저 광원 · HDBaseT · 렌즈 시프트
 - [뷰소닉 ViewSonic LSC600WU-ST 레이저 단초점 WUXGA 경기도설치포함 특수 자재 · AV 장비 (5,000,000원)](https://smartstore.naver.com/audiofarm/products/13971675902): 6,000 ANSI · WUXGA 1920x1200 · 3LCD 레이저 · 투사비 0.44 단초점
 - [뷰소닉 ViewSonic TS49W 단초점 프로젝터 WXGA 경기도 설치비 포함 특수 자재 · AV 장비 (1,300,000원)](https://smartstore.naver.com/audiofarm/products/13971682216): WXGA 1280x800 · 투사비 0.52 단초점 · HDMI 2 · 내장 스피커 16W
+- [오디오팜 AF-CAFE-S 스피커 · PA 시스템 (990,000원)](https://smartstore.naver.com/audiofarm/products/13976074189): 벽부형 스피커 2대 + 2채널 멀티앰프 · 설치 포함
+- [오디오팜 AF-CAFE-STD 스피커 · PA 시스템 (1,490,000원)](https://smartstore.naver.com/audiofarm/products/13976075648): 벽부형 스피커 4대 + 4채널 멀티앰프 · 설치 포함
+- [오디오팜 AF-CAFE-L 스피커 · PA 시스템 (2,290,000원)](https://smartstore.naver.com/audiofarm/products/13976076262): 벽부형 스피커 8대 + 4채널 멀티앰프 · 설치 포함
+- [오디오팜 AF-ACA-PJ1 특수 자재 · AV 장비 (2,000,000원)](https://smartstore.naver.com/audiofarm/products/13976076894): 뷰소닉 KL37W 프로젝터 · 설치 포함
+- [오디오팜 AF-ACA-PJ2 특수 자재 · AV 장비 (6,000,000원)](https://smartstore.naver.com/audiofarm/products/13976077582): 이펀 EL-YPS626U 6200lm 단초점 레이저 · 설치 포함
+- [오디오팜 AF-WMIC-2CH 프로 음향 마이크 (1,280,000원)](https://smartstore.naver.com/audiofarm/products/13976078295): 마이픽스 HW-920R 2채널 무선마이크 · 설치 포함
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ---

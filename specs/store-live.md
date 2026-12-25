@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-23** · 총 **759종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-25** · 총 **763종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -10,8 +10,6 @@
 | **MBHO** | **MBNM 350E** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 1,050,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13936529258) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **RCF** | **EVOX J8** | 디지털/가전 > 음향가전 > 스피커 > 스피커단품 | 2,657,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13929362904) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **오디오팜** | **라이다 센서 커버** | 디지털/가전 > 영상가전 > 프로젝터주변기기 > 기타프로젝터주변기기 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13926012130) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **AUDIX** | **FP7** | 디지털/가전 > 음향가전 > 마이크 > 유선마이크 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13925198977) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Apollo** | **UF-5** | 디지털/가전 > 음향가전 > 마이크 > PC마이크 | 스토어 확인 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13924977108) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **YAMAHA** | **RIO3224-D3** | 디지털/가전 > 음향가전 > 방송음향기기 | 15,857,990원 | 무료배송 (설치비 별도) | [구매](https://smartstore.naver.com/audiofarm/products/13938106969) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **FLAMMAN** | **플라만 FL2-5000 파워앰프 2채널 500W+500W** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13947727391) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **KANALS** | **MW-620** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 289,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13949573714) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -176,18 +174,18 @@
 | **Powersoft** | **T904 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 9,090,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960735116) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 604 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960735582) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **X4 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 15,220,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960736058) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Quattrocanali 2404 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,200,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960736710) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Quattrocanali 2404 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,210,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960736710) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **WM TOUCH 4.3 WHITE** | 디지털/가전 > 음향가전 > 방송음향기기 | 680,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960737350) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **NOTA 142** | 디지털/가전 > 음향가전 > 리시버/앰프 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960737985) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T904 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 8,030,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960738477) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 324 AD** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,260,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960738849) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **KIT MARITIME UNICA** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,190,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960739224) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Quattrocanali 2404 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960739690) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Quattrocanali 2404 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,240,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960739690) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **X4 DSP+ETH** | 디지털/가전 > 음향가전 > 리시버/앰프 | 13,550,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960740201) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T604 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960740855) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 324 A+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,320,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960741472) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **VERSO GATEWAY** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,080,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960741915) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Quattrocanali 4804 DSP** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,440,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960742605) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Quattrocanali 4804 DSP** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,450,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960742605) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 324 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,760,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960743098) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T604 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,030,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960743616) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 602 AD** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,160,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960744169) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -195,7 +193,7 @@
 | **Powersoft** | **Quattrocanali 4804 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,560,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960745254) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 602 A+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 2,230,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960745761) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T304 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 5,510,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960746345) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **Powersoft** | **Quattrocanali 4804 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,780,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960746934) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **Powersoft** | **Quattrocanali 4804 DSP+** | 디지털/가전 > 음향가전 > 리시버/앰프 | 6,790,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960746934) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Mezzo 602 A** | 디지털/가전 > 음향가전 > 리시버/앰프 | 1,960,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960747612) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **T902 DSP+D** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,660,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960748092) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **Powersoft** | **Quattrocanali 8804 DSP** | 디지털/가전 > 음향가전 > 리시버/앰프 | 7,800,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13960748631) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
@@ -764,6 +762,12 @@
 | **뷰소닉** | **ViewSonic LS860WU 레이저 프로젝터 WUXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 10,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971675247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic LSC600WU-ST 레이저 단초점 WUXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971675902) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic TS49W 단초점 프로젝터 WXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,300,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971682216) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **AF-CAFE-S** | 디지털/가전 > 음향가전 > 스피커 > 스피커세트 | 990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976074189) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **AF-CAFE-STD** | 디지털/가전 > 음향가전 > 스피커 > 스피커세트 | 1,490,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976075648) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **AF-CAFE-L** | 디지털/가전 > 음향가전 > 스피커 > 스피커세트 | 2,290,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976076262) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **AF-ACA-PJ1** | 네이버 지정 카테고리 50002135 | 2,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976076894) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **AF-ACA-PJ2** | 네이버 지정 카테고리 50002135 | 6,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976077582) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
+| **오디오팜** | **AF-WMIC-2CH** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976078295) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 
 ---
 - 💬 비공개 견적 · 도면 상담: [카카오톡 1:1 상담](https://pf.kakao.com/_xmHHSX/chat)

@@ -18,8 +18,8 @@
                                       "프로 음향 정품 유통 (네이버 스마트스토어)"
                                   ]
               },
-    "updated":  "2026-12-23",
-    "count":  759,
+    "updated":  "2026-12-25",
+    "count":  763,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -108,40 +108,6 @@
                          "tags":  [
                                       "센서커버",
                                       "라이다보호커버"
-                                  ]
-                     },
-                     {
-                         "brand":  "AUDIX",
-                         "model":  "FP7",
-                         "category":  "드럼 마이크 7피스",
-                         "origin":  null,
-                         "priceKRW":  null,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13925198977",
-                         "summary":  "f5(스네어), f2×3(탐), f6(킥), f9×2(오버헤드) + 림 마운트 클립 및 알루미늄 하드 케이스 올인원 패키지.",
-                         "tags":  [
-                                      "드럼마이크",
-                                      "악기용마이크",
-                                      "마이크음향",
-                                      "음향수음"
-                                  ]
-                     },
-                     {
-                         "brand":  "Apollo",
-                         "model":  "UF-5",
-                         "category":  "음향 기기",
-                         "origin":  null,
-                         "priceKRW":  null,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13924977108",
-                         "summary":  "상세 구성 및 판매 조건은 조선제일상점 오디오팜 스마트스토어 상품 페이지에서 확인하세요.",
-                         "tags":  [
-                                      "방송마이크",
-                                      "콘덴서마이크",
-                                      "음향수음",
-                                      "USB마이크"
                                   ]
                      },
                      {
@@ -2746,7 +2712,7 @@
                          "model":  "Quattrocanali 2404 DSP+D",
                          "category":  "믹서 · 단테 I/O",
                          "origin":  null,
-                         "priceKRW":  5200000,
+                         "priceKRW":  5210000,
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960736710",
@@ -2842,7 +2808,7 @@
                          "model":  "Quattrocanali 2404 DSP+",
                          "category":  "믹서 · 단테 I/O",
                          "origin":  null,
-                         "priceKRW":  5230000,
+                         "priceKRW":  5240000,
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960739690",
@@ -2925,7 +2891,7 @@
                          "model":  "Quattrocanali 4804 DSP",
                          "category":  "믹서 · 단테 I/O",
                          "origin":  null,
-                         "priceKRW":  6440000,
+                         "priceKRW":  6450000,
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960742605",
@@ -3055,7 +3021,7 @@
                          "model":  "Quattrocanali 4804 DSP+",
                          "category":  "믹서 · 단테 I/O",
                          "origin":  null,
-                         "priceKRW":  6780000,
+                         "priceKRW":  6790000,
                          "availability":  "InStock",
                          "delivery":  "무료배송",
                          "url":  "https://smartstore.naver.com/audiofarm/products/13960746934",
@@ -11965,6 +11931,94 @@
                                       "영상투사기"
                                   ],
                          "title":  "뷰소닉 ViewSonic TS49W 단초점 프로젝터 WXGA 경기도 설치비 포함"
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "AF-CAFE-S",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  990000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13976074189",
+                         "summary":  "벽부형 스피커 2대 + 2채널 멀티앰프 · 설치 포함",
+                         "tags":  [
+                                      "스피커시스템",
+                                      "설치형스피커"
+                                  ]
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "AF-CAFE-STD",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  1490000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13976075648",
+                         "summary":  "벽부형 스피커 4대 + 4채널 멀티앰프 · 설치 포함",
+                         "tags":  [
+                                      "스피커시스템",
+                                      "설치형스피커"
+                                  ]
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "AF-CAFE-L",
+                         "category":  "스피커 · PA 시스템",
+                         "origin":  null,
+                         "priceKRW":  2290000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13976076262",
+                         "summary":  "벽부형 스피커 8대 + 4채널 멀티앰프 · 설치 포함",
+                         "tags":  [
+                                      "스피커시스템",
+                                      "설치형스피커"
+                                  ]
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "AF-ACA-PJ1",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  2000000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13976076894",
+                         "summary":  "뷰소닉 KL37W 프로젝터 · 설치 포함",
+                         "tags":  "영상투사기"
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "AF-ACA-PJ2",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  6000000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13976077582",
+                         "summary":  "이펀 EL-YPS626U 6200lm 단초점 레이저 · 설치 포함",
+                         "tags":  [
+                                      "단초점프로젝터",
+                                      "영상투사기"
+                                  ]
+                     },
+                     {
+                         "brand":  "오디오팜",
+                         "model":  "AF-WMIC-2CH",
+                         "category":  "프로 음향 마이크",
+                         "origin":  null,
+                         "priceKRW":  1280000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13976078295",
+                         "summary":  "마이픽스 HW-920R 2채널 무선마이크 · 설치 포함",
+                         "tags":  [
+                                      "마이크음향",
+                                      "음향수음",
+                                      "무선음향"
+                                  ]
                      }
                  ]
 }

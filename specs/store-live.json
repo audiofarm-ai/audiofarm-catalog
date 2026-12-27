@@ -18,8 +18,8 @@
                                       "프로 음향 정품 유통 (네이버 스마트스토어)"
                                   ]
               },
-    "updated":  "2026-12-25",
-    "count":  763,
+    "updated":  "2026-12-27",
+    "count":  764,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -12018,6 +12018,21 @@
                                       "마이크음향",
                                       "음향수음",
                                       "무선음향"
+                                  ]
+                     },
+                     {
+                         "brand":  "뷰소닉",
+                         "model":  "ViewSonic KL37W 단초점 LED 프로젝터 4500안시 설치비 협의 가능",
+                         "category":  "특수 자재 · AV 장비",
+                         "origin":  null,
+                         "priceKRW":  1190000,
+                         "availability":  "InStock",
+                         "delivery":  "무료배송",
+                         "url":  "https://smartstore.naver.com/audiofarm/products/13979062688",
+                         "summary":  "4,500안시 · WXGA 1280x800 · LED 30,000시간 · 투사비 0.49:1 단초점",
+                         "tags":  [
+                                      "단초점프로젝터",
+                                      "영상투사기"
                                   ]
                      }
                  ]

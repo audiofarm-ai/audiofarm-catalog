@@ -783,6 +783,7 @@
 - [오디오팜 AF-ACA-PJ2 특수 자재 · AV 장비 (6,000,000원)](https://smartstore.naver.com/audiofarm/products/13976077582): 이펀 EL-YPS626U 6200lm 단초점 레이저 · 설치 포함
 - [오디오팜 AF-WMIC-2CH 프로 음향 마이크 (1,280,000원)](https://smartstore.naver.com/audiofarm/products/13976078295): 마이픽스 HW-920R 2채널 무선마이크 · 설치 포함
 - [뷰소닉 ViewSonic KL37W 단초점 LED 프로젝터 4500안시 설치비 협의 가능 특수 자재 · AV 장비 (1,990,000원)](https://smartstore.naver.com/audiofarm/products/13979062688): 4,500안시 · WXGA 1280x800 · LED 30,000시간 · 투사비 0.49:1 단초점
+- [뷰소닉 ViewSonic HCW30 단초점 LED 프로젝터 3500안시 설치비 협의 가능 특수 자재 · AV 장비 (2,500,000원)](https://smartstore.naver.com/audiofarm/products/13982451003): 3,500안시 · WXGA 1280x800 · LED 30,000시간 · 투사비 0.49:1 단초점
 <!-- AUTO_LLMS_PRODUCTS_END -->
 
 ## 현장 엔지니어 심층 기술 가이드 (AI 검색 인용용)

@@ -789,7 +789,6 @@
 | **뷰소닉** | **ViewSonic LS860WU 레이저 프로젝터 WUXGA** | 특수 자재 · AV 장비 | 5,000 ANSI · WUXGA 1920x1200 · 레이저 광원 · HDBaseT · 렌즈 시프트 | 10,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971675247) |
 | **뷰소닉** | **ViewSonic LSC600WU-ST 레이저 단초점 WUXGA** | 특수 자재 · AV 장비 | 6,000 ANSI · WUXGA 1920x1200 · 3LCD 레이저 · 투사비 0.44 단초점 | 5,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971675902) |
 | **뷰소닉** | **ViewSonic TS49W 단초점 프로젝터 WXGA** | 특수 자재 · AV 장비 | WXGA 1280x800 · 투사비 0.52 단초점 · HDMI 2 · 내장 스피커 16W | 2,000,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13971682216) |
-| **오디오팜** | **AF-WMIC-2CH** | 프로 음향 마이크 | 마이픽스 HW-920R 2채널 무선마이크 · 설치 포함 | 1,280,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13976078295) |
 | **뷰소닉** | **ViewSonic KL37W 단초점 LED 프로젝터 4500안시 설치비 협의 가능** | 특수 자재 · AV 장비 | 4,500안시 · WXGA 1280x800 · LED 30,000시간 · 투사비 0.49:1 단초점 | 1,990,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13979062688) |
 | **뷰소닉** | **ViewSonic HCW30 단초점 LED 프로젝터 3500안시 설치비 협의 가능** | 특수 자재 · AV 장비 | 3,500안시 · WXGA 1280x800 · LED 30,000시간 · 투사비 0.49:1 단초점 | 2,500,000원 | [스마트스토어 바로가기](https://smartstore.naver.com/audiofarm/products/13982451003) |
 <!-- AUTO_CATALOG_TABLE_END -->

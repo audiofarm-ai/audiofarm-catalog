@@ -18,8 +18,8 @@
                                       "프로 음향 정품 유통 (네이버 스마트스토어)"
                                   ]
               },
-    "updated":  "2026-12-29",
-    "count":  765,
+    "updated":  "2026-12-30",
+    "count":  761,
     "products":  [
                      {
                          "brand":  "MBHO",
@@ -11931,63 +11931,6 @@
                                       "영상투사기"
                                   ],
                          "title":  "뷰소닉 ViewSonic TS49W 단초점 프로젝터 WXGA 경기도 설치비 포함"
-                     },
-                     {
-                         "brand":  "오디오팜",
-                         "model":  "AF-CAFE-S",
-                         "category":  "스피커 · PA 시스템",
-                         "origin":  null,
-                         "priceKRW":  990000,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13976074189",
-                         "summary":  "벽부형 스피커 2대 + 2채널 멀티앰프 · 설치 포함",
-                         "tags":  [
-                                      "스피커시스템",
-                                      "설치형스피커"
-                                  ]
-                     },
-                     {
-                         "brand":  "오디오팜",
-                         "model":  "AF-CAFE-STD",
-                         "category":  "스피커 · PA 시스템",
-                         "origin":  null,
-                         "priceKRW":  1490000,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13976075648",
-                         "summary":  "벽부형 스피커 4대 + 4채널 멀티앰프 · 설치 포함",
-                         "tags":  [
-                                      "스피커시스템",
-                                      "설치형스피커"
-                                  ]
-                     },
-                     {
-                         "brand":  "오디오팜",
-                         "model":  "AF-CAFE-L",
-                         "category":  "스피커 · PA 시스템",
-                         "origin":  null,
-                         "priceKRW":  2290000,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13976076262",
-                         "summary":  "벽부형 스피커 8대 + 4채널 멀티앰프 · 설치 포함",
-                         "tags":  [
-                                      "스피커시스템",
-                                      "설치형스피커"
-                                  ]
-                     },
-                     {
-                         "brand":  "오디오팜",
-                         "model":  "AF-ACA-PJ1",
-                         "category":  "특수 자재 · AV 장비",
-                         "origin":  null,
-                         "priceKRW":  2000000,
-                         "availability":  "InStock",
-                         "delivery":  "무료배송",
-                         "url":  "https://smartstore.naver.com/audiofarm/products/13976076894",
-                         "summary":  "뷰소닉 KL37W 프로젝터 · 설치 포함",
-                         "tags":  "영상투사기"
                      },
                      {
                          "brand":  "오디오팜",

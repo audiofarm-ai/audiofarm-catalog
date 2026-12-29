@@ -1,6 +1,6 @@
 # 조선제일상점 오디오팜 — 실시간 스마트스토어 상품 목록
 
-> 자동 동기화 일자: **2026-12-30** · 총 **761종** 공개 판매 중
+> 자동 동기화 일자: **2026-12-30** · 총 **760종** 공개 판매 중
 > 전체 스토어 바로가기: [https://smartstore.naver.com/audiofarm](https://smartstore.naver.com/audiofarm)
 
 | 브랜드 | 모델명 | 분류 | 판매가 (KRW) | 배송 | 정품 구매 / B2B 견적 |
@@ -762,7 +762,6 @@
 | **뷰소닉** | **ViewSonic LS860WU 레이저 프로젝터 WUXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 10,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971675247) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic LSC600WU-ST 레이저 단초점 WUXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 5,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971675902) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic TS49W 단초점 프로젝터 WXGA** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13971682216) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
-| **오디오팜** | **AF-ACA-PJ2** | 네이버 지정 카테고리 50002135 | 6,000,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976077582) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **오디오팜** | **AF-WMIC-2CH** | 디지털/가전 > 음향가전 > 마이크 > 무선마이크 | 1,280,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13976078295) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic KL37W 단초점 LED 프로젝터 4500안시 설치비 협의 가능** | 디지털/가전 > 음향가전 > 방송음향기기 | 1,990,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13979062688) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
 | **뷰소닉** | **ViewSonic HCW30 단초점 LED 프로젝터 3500안시 설치비 협의 가능** | 디지털/가전 > 음향가전 > 방송음향기기 | 2,500,000원 | 무료배송 | [구매](https://smartstore.naver.com/audiofarm/products/13982451003) · [B2B견적](https://pf.kakao.com/_xmHHSX/chat) |
